@@ -10573,7 +10573,10 @@
     "description": "A large leporinus from the coastal rivers of the Guianas and Venezuela, easily identified by the vivid red-orange coloration around its lips. Fast-moving and active; requires a very large tank (210 cm / 7 ft minimum). Primarily a herbivore and benthic grazer — avoid high-protein diets. Best kept singly or with similarly large, robust tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A fast, boisterous and rather aggressive characin that nips the fins and scales of slower tankmates and squabbles with its own kind; it grows large, forms a hierarchy and needs a big tank with open swimming room.",
+    "reproduction": "An open-water egg-layer; distinct pairs spawn among dense vegetation.",
+    "dimorphism": "Females grow larger and more robust than males, the biggest reaching around 40 cm."
   },
   {
     "id": "striped-anostomus",
@@ -10632,7 +10635,10 @@
     "description": "A smaller, slender anostomus from the Orinoco, Amazon, and Guiana river systems that shares the characteristic head-down posture of its relatives. Very quarrelsome with conspecifics — keep singly or in groups of 6 or more only. Primarily a herbivore; provide plant-based foods and algae-based wafers alongside occasional live or frozen items.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "The most peaceful of the headstanders, swimming head-down to graze algae from rocks; keep it either singly or in a group of eight or more introduced together, as small groups turn nippy.",
+    "reproduction": "Distinct pairs spawn among dense vegetation, scattering eggs over plants and the bottom.",
+    "dimorphism": "Mature females are rounder in the belly; the dark body band, wavy-edged in juveniles, may stay wavy in some adults as a possible sex difference."
   },
   {
     "id": "marbled-headstander",
@@ -10764,7 +10770,10 @@
     "description": "A relatively peaceful Distichodus that tolerates group housing unlike many of its larger relatives. May nip fins of slow-moving or long-finned tankmates. Not plant-safe; furnish with driftwood and robust species such as Anubias or Bolbitis rather than soft-leaved plants.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "Unusually sociable for a Distichodus, this active fish does best in a shoal of six or more; it is fairly peaceful but will eat very small tankmates and soft-leaved plants, and needs a long tank.",
+    "reproduction": "Rarely bred in captivity; it is a non-guarding egg-scatterer.",
+    "dimorphism": "Poorly known; mature females are simply rounder in the belly."
   },
   {
     "id": "dwarf-distichodus",
@@ -10786,7 +10795,9 @@
     "priceRange": "$$",
     "description": "The smallest member of the Distichodus genus, reaching just 7.5 cm. Rarely encountered in the hobby, it shares the family's herbivorous tendencies and will graze on soft-leaved plants. Best kept in small groups in a Congo-biotope setup with soft, slightly acidic water.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A small, shoaling Distichodus that grazes mainly on vegetation along with small bottom invertebrates; keep it as a group in a roomy, planted tank.",
+    "dimorphism": "Shows no obvious sexual dimorphism or colour difference between the sexes."
   },
   {
     "id": "african-darter-tetra",
@@ -10813,7 +10824,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "dimorphism": "Males are smaller (around 4.5 cm) and develop yellow and red coloration in the fins; females reach up to 6.5 cm and are plainer.",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "An easy-going characin that mixes well with similarly sized peaceful community fish, though it may nip long, fancy fins.",
+    "reproduction": "An egg-scatterer that spawns at dawn, dropping its eggs among fine plants or spawning mops in soft, acidic water; the parents are then removed and the eggs hatch in about 30-36 hours."
   },
   {
     "id": "ansorge-neolebias",
@@ -10837,7 +10850,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "dimorphism": "Males display blue-violet iridescence and red-orange fin coloration; females are plainer and slightly larger.",
-    "lifeExpectancyYears": 3
+    "lifeExpectancyYears": 3,
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "An exceptionally shy dwarf characin for a dimly lit, densely planted blackwater-style tank with floating cover; keep it in a group, ideally in a species setup.",
+    "reproduction": "Breeds only rarely in aquaria; a female scatters 100-300 eggs over a mesh base in soft, acidic water, the parents are removed, and the eggs hatch in about a day."
   },
   {
     "id": "african-moon-tetra",
@@ -10860,7 +10876,10 @@
     "description": "A Congo basin tetra named for the distinctive crescent marking at the base of its tail. Peaceful and shoaling; best kept in groups of six or more in a well-planted aquarium with soft to neutral water and gentle flow. A natural choice for Congo biotope setups alongside species such as Congo tetras and butterfly cichlids.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, somewhat timid shoaling tetra that gathers near structures and beneath floating plants; keep it in a group of six or more with calm, similarly sized tankmates rather than large boisterous ones.",
+    "reproduction": "A group spawner: with roughly equal numbers of each sex it scatters eggs over java moss or spawning mops, after which the parents are removed and the eggs hatch within a few days.",
+    "dimorphism": "Males show a larger red spot beneath the dorsal fin, while the deeper-bodied females are fuller in the belly."
   },
   {
     "id": "nurse-tetra",
@@ -10883,7 +10902,9 @@
     "priceRange": "$$$",
     "description": "A large West African tetra reaching 25 cm, distributed across the Niger, Chad, and Nile basins. Rarely seen in the hobby due to its size demands; needs a very spacious aquarium and benefits from the company of five or more conspecifics alongside robust, similarly sized tankmates.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A large, active, open-water characin that lives in shoals and needs plenty of length to cruise; best kept as a group in a spacious tank.",
+    "dimorphism": "The sexes differ in the shape of the anal fin."
   },
   {
     "id": "spotted-metynnis",
@@ -10908,7 +10929,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "dimorphism": "The male's anal fin is more elongated than the female's and may carry a red tinge."
+    "dimorphism": "The male's anal fin is more elongated than the female's and may carry a red tinge.",
+    "behavior": "A timid but peaceable schooling fish best kept in a group of six or more; it is active in the middle and upper water and makes a good dither fish for shyer species, but grazes soft plants.",
+    "reproduction": "A prolific group spawner with little parental care: the males become active and territorial first, then the fish scatter their eggs broadly over fine-leaved plants and the substrate."
   },
   {
     "id": "schreitmullers-metynnis",
@@ -10959,7 +10982,10 @@
     "description": "A large, disc-shaped serrasalmid reaching 40 cm, identifiable by a distinctive black vertical bar on its flank. Despite its piranha family membership, it is omnivorous rather than predatory, though it will consume small fish and invertebrates. Only suitable for very large aquariums; keep in groups of five or more with similarly sized, robust tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A tightly shoaling silver dollar that forms a social hierarchy and is easily spooked; keep it in a group and never with small, prey-sized or aggressive tankmates.",
+    "reproduction": "Seldom bred in aquaria; like other silver dollars it is an egg-scattering group spawner, the males colouring up strongly in breeding condition.",
+    "dimorphism": "Males develop a bilobed anal fin and elongated dorsal-fin rays; females are rounder-bellied and more robust, especially when in spawning condition."
   },
   {
     "id": "hardbelly-silver-dollar",
@@ -10983,7 +11009,9 @@
     "description": "A rounded, deep-bodied silver dollar from the Amazon and Orinoco basins. Peaceful and gregarious; keep in groups of five or more. Omnivorous with strong herbivorous tendencies; supplement with fresh vegetables, and do not expect soft-leaved aquarium plants to survive.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A peaceful schooling silver dollar that spends most of its time in the middle and upper water; keep it in a group with similarly sized, non-aggressive tankmates.",
+    "reproduction": "An egg-scatterer that spawns near the bottom in soft, warm, dimly lit water, a female releasing on the order of 2,000 eggs that are left unguarded."
   },
   {
     "id": "disk-pacu",
@@ -11007,7 +11035,8 @@
     "description": "A disc-shaped silver dollar from the Paraguay, Paraná, and Uruguay river systems, somewhat more cold-tolerant than Amazon relatives. Peaceful and gregarious; keep in groups of five or more with robust tankmates. Not plant-safe; feeds primarily on fruits, seeds, and vegetable matter in nature.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A generally peaceful, schooling serrasalmid that may nonetheless intimidate smaller or slower tankmates; a fruit- and seed-eater in the wild, it browses soft plants in the aquarium."
   },
   {
     "id": "redbellied-pacu",
