@@ -11142,7 +11142,10 @@
     "description": "The largest Pygocentrus piranha, endemic to Brazil's isolated São Francisco River basin. Extremely aggressive; suitable only for very large dedicated specimen tanks or public aquariums. Rarely available in the hobby and considered one of the most demanding piranha species to maintain.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 15
+    "lifeExpectancyYears": 15,
+    "behavior": "The largest of the piranhas, usually kept singly: in aquaria it stays fairly inactive except for explosive, aggressive feeding bouts and forms a loose dominance hierarchy, so it suits only experienced keepers.",
+    "reproduction": "Like other Pygocentrus it is a substrate spawner that lays eggs in a cleared patch and guards them, though it is rarely bred in home aquaria.",
+    "dimorphism": "Not reliably sexed externally; any differences are subtle, with ripe females simply fuller-bodied."
   },
   {
     "id": "pike-piranha",
@@ -11191,7 +11194,9 @@
     "description": "One of the largest piranha species, regularly exceeding 40 cm. Extremely aggressive; adults will fight to the death with conspecifics and must be kept in strict isolation. Only suited to very large dedicated aquaria of 1,200+ litres and exclusively for experienced piranha keepers.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 15
+    "lifeExpectancyYears": 15,
+    "behavior": "A large, aggressive and territorial piranha that must be kept singly - housing two is impractical without an enormous tank - and is strictly a fish for experienced predator keepers.",
+    "reproduction": "Not bred in captivity; aquarium fish are wild-caught."
   },
   {
     "id": "gery-piranha",
@@ -11215,7 +11220,10 @@
     "description": "A medium-sized piranha from Brazil's Tocantins basin with a notably wide temperature tolerance. Like all Serrasalmus, it must be kept strictly alone and is unsuitable for community aquariums. Suitable for the dedicated piranha enthusiast with a well-filtered 450-litre dedicated setup.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A solitary fin-eater that, unusually for the genus, can sometimes be kept with its own kind, though it stays aggressive and unpredictable and is safest housed singly.",
+    "reproduction": "Spawns in shallow water and has occasionally been bred by experienced aquarists.",
+    "dimorphism": "Shows no sexual dimorphism - males and females look alike."
   },
   {
     "id": "compressus-piranha",
@@ -11238,7 +11246,8 @@
     "description": "A rarely traded Serrasalmus piranha from the Rio Madeira in the Amazon basin. Like all congeners, it must be kept in strict isolation — no tankmates of any kind. Care requirements follow the genus: well-oxygenated, slightly acidic water with efficient filtration and a sandy substrate.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "An aggressive piranha that turns on both other species and its own kind; like most of its genus it is best kept singly by experienced predator keepers."
   },
   {
     "id": "spotted-piranha",
@@ -11264,7 +11273,8 @@
     "lifeExpectancyYears": 10,
     "adultSizeMinCm": 18,
     "reproduction": "One of the easiest piranhas to breed in aquaria, having been spawned successfully though it demands ample space and experience.",
-    "dimorphism": "There are no reliable external differences between the sexes, though females in spawning condition look plumper."
+    "dimorphism": "There are no reliable external differences between the sexes, though females in spawning condition look plumper.",
+    "behavior": "An aggressive, unpredictable fin-biter that is nonetheless one of the more manageable piranhas; unusually for the genus it can sometimes be kept in a group, but only in a large, heavily decorated tank and only by experienced keepers."
   },
   {
     "id": "ruby-red-piranha",
@@ -11362,7 +11372,10 @@
     "description": "The larger of the two commonly kept Boulengerella species, reaching 42 cm. A surface-oriented ambush predator that requires enormous, public-aquarium-scale facilities. Best kept in groups of four or more; a tight-fitting, heavy lid is essential as this species is an exceptional jumper.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "lifeExpectancyYears": 12
+    "lifeExpectancyYears": 12,
+    "behavior": "A slender, surface-hugging ambush predator that is skittish and easily startled, especially in cramped tanks; it eats any fish small enough to swallow and bolts when alarmed, so it needs a long, well-covered aquarium.",
+    "reproduction": "Not known to have been bred in captivity, and reproduction in the aquarium is considered impractical.",
+    "dimorphism": "Very difficult to sex, with no reliable external differences between males and females."
   },
   {
     "id": "african-tigerfish",
@@ -11487,7 +11500,9 @@
     "description": "A slender, pike-like predatory characin with a bold black spot at the base of the caudal peduncle. Despite its modest adult size, this highly active open-water swimmer requires an enormous aquarium. Peaceful toward fish too large to swallow; best kept in matched groups of four or more to reduce cannibalism.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "An active, semi-aggressive 'freshwater barracuda' that hunts the upper water and swallows any fish small enough to fit its mouth; it feels secure only in a group of its own kind and is a determined jumper, so a tight lid is essential.",
+    "reproduction": "Only very rarely bred in captivity, apparently needing the seasonal water-condition changes of its native rivers."
   },
   {
     "id": "spotted-cachorro",
@@ -11511,7 +11526,9 @@
     "description": "The larger of the two commonly kept Acestrorhynchus species, distinguished by spotted body patterning. A highly active open-water predator requiring an enormous dedicated setup of at least 2,000 litres. Best maintained in groups of four or more similarly sized individuals.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A powerful, pelagic 'freshwater barracuda' that hunts smaller fish and insects in open water; a shoaling predator that grows stressed if kept alone and an explosive jumper, so it needs a large, securely covered tank and tankmates too big to eat.",
+    "reproduction": "Not known to be bred in aquaria."
   },
   {
     "id": "black-ruby-barb",
@@ -11622,7 +11639,10 @@
     "description": "A tiny, subtly beautiful barb from the Indian subcontinent, rarely exceeding 5 cm. Very peaceful and ideally suited to nano or species-specific setups; can be outcompeted by boisterous tankmates due to its small size. Keep in groups of eight or more in a well-planted aquarium.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 4
+    "lifeExpectancyYears": 4,
+    "behavior": "A peaceful schooling barb that should be kept in a group of at least six (eight to ten is better); kept in twos and threes it turns timid and pale, while a good shoal brings out its colour and confidence.",
+    "reproduction": "An egg-scatterer that drops its eggs over fine-leaved plants, often as the first morning light hits the tank; the parents are removed afterwards, and the tiny fry are difficult to raise.",
+    "dimorphism": "Males are slimmer and more intensely coloured, with reddish fins when breeding; females are a little larger and rounder-bellied with plainer colours."
   },
   {
     "id": "stoliczka-barb",
@@ -11646,7 +11666,10 @@
     "description": "A small, peaceful barb from the Irrawaddy, Salween, and upper Mekong basins. Hardy and adaptable; tolerates cooler water down to 18°C, making it suitable for temperate or subtropical setups. A good choice for peaceful community aquariums or nano tanks with other small, similarly sized species.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful barb that sheds its shyness in a group of eight to ten; rival males spar by butting and tail-slapping and colour up strongly during courtship.",
+    "reproduction": "A ready spawner that lays its eggs on the substrate rather than on plants; they hatch in about 30-36 hours and the fry are free-swimming two days later.",
+    "dimorphism": "Breeding males have a red dorsal fin marked with a black margin and two rows of black spots, which females lack."
   },
   {
     "id": "cuming-barb",
@@ -11752,7 +11775,9 @@
     "description": "A rare barb endemic to the hill streams of Kanyakumari District, Tamil Nadu, India — listed as Vulnerable by the IUCN. Closely related to the Arulius Barb and has similar care requirements; prefers cool, well-oxygenated water. Very uncommon in the trade; specimens are typically wild-caught or from specialist breeders.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "A social, rather skittish and jumpy barb that needs a group of six or more (larger is better) in a covered tank; rival males chase one another, so it helps to keep more females than males.",
+    "dimorphism": "Breeding males show a red flush on the flanks, head tubercles and elongated, filamentous dorsal-fin rays and are more intensely coloured, while females are larger and more thickset; in some populations both sexes grow dorsal filaments."
   },
   {
     "id": "clown-barb",
@@ -11804,7 +11829,9 @@
     "description": "A robust, wide-ranging barb from the Malay Peninsula, Sumatra, and Borneo, identified by its distinctive T-shaped or spanner-like markings. Adults can reach 15 cm and become boisterous; best kept with similarly sized, robust species. Provide a large tank of at least 150 cm length and keep in groups of six or more to distribute aggression.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A large, active barb from clear, rocky hill streams that needs plenty of swimming room; lively and boisterous, it can bully much smaller tankmates as it grows.",
+    "reproduction": "An egg-scatterer that drops its eggs over the substrate and then abandons them."
   },
   {
     "id": "dunckers-barb",
