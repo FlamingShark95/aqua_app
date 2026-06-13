@@ -9320,7 +9320,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, sociable shoaling tetra that shows its best colour in a group of six or more alongside other small, calm community fish.",
+    "reproduction": "An egg-scattering free spawner with no parental care; a conditioned pair scatters eggs over fine-leaved plants or spawning mesh in soft, acidic water and is then removed.",
+    "dimorphism": "Males are slimmer and slightly smaller with a deeper red anal fin; ripe females are noticeably fuller and rounder-bodied."
   },
   {
     "id": "coffee-bean-tetra",
@@ -9348,7 +9351,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 4
+    "lifeExpectancyMaxYears": 4,
+    "behavior": "A calm, peaceful shoaling characin for mature soft-water tanks; keep it in a group of six or more with small, gentle tankmates.",
+    "reproduction": "An egg-scatterer with no parental care, only rarely bred in aquaria; it spawns over java moss or mesh in very soft, acidic water, and the light-sensitive eggs hatch in about 24-36 hours.",
+    "dimorphism": "Mature females are rounder-bellied and more robust, while males are slimmer with slightly more intense fin colour."
   },
   {
     "id": "red-base-tetra",
@@ -9408,7 +9414,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A lively but peaceful tetra that is naturally a little shy and settles only in a group of at least six, preferably ten or more.",
+    "reproduction": "An egg-scattering free spawner that breeds readily in groups or pairs; the eggs hatch in roughly 24-36 hours and the fry are free-swimming a few days later.",
+    "dimorphism": "Males are slimmer, with the swim bladder tapering to a point when backlit; females are rounder-bodied and slightly larger."
   },
   {
     "id": "gold-tetra",
@@ -9469,7 +9478,10 @@
     "description": "The Brilliant Rummynose Tetra (formerly Hemigrammus bleheri) has the most vivid red headband of the three rummynose species, extending well past the gill plate onto the body. Native to the Negro and Meta river systems, it is more demanding than typical community tetras — requiring stable, soft, slightly acidic water. Shows its best colours and schooling behaviour in large groups of 10 or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A very peaceful, almost constantly swimming shoaling tetra that should be kept in a group of ten or more and away from boisterous or much larger tankmates.",
+    "reproduction": "An egg-scatterer whose adhesive eggs are laid in soft, acidic water and hatch in about 24-36 hours, with the fry free-swimming a few days later.",
+    "dimorphism": "Mature females are noticeably rounder in the body than the slimmer males."
   },
   {
     "id": "costello-tetra",
@@ -9593,7 +9605,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A very active schooling tetra that is unusually nippy and aggressive toward similar-sized, smaller or slow-moving fish, so it is an unreliable community fish; keep it in a group of six or more of its own kind.",
+    "reproduction": "An egg-scattering free spawner with no parental care."
   },
   {
     "id": "glass-bloodfin-tetra",
@@ -9710,7 +9724,10 @@
     "description": "A large, deep-bodied silver tetra from the Orinoco river system and the coastal rivers of the Guianas. More active and boisterous than most tetras; best kept with other robust, fast-moving species. Needs adequate space, a school of 6 or more, and a well-covered tank — it is an active jumper.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A robust, boisterous and constantly active schooler that feeds voraciously; best kept in a group with similarly sized, active tankmates rather than small or delicate fish.",
+    "reproduction": "A prolific egg-scatterer: a female may release around 2,000 eggs, which hatch in roughly 50-70 hours.",
+    "dimorphism": "Males show a red flush in the rear part of the anal fin that females lack."
   },
   {
     "id": "bucktooth-tetra",
@@ -9770,7 +9787,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "Generally peaceful but a known fin-nipper, especially in too-small groups or when stressed; keep this active swimmer in a group of six or more with open space.",
+    "reproduction": "Eggs are laid on the undersides of broad leaves in soft, acidic water; the parents eat their own eggs and should be removed after spawning.",
+    "dimorphism": "Sexes are hard to tell apart: females are slightly fuller-bodied while males carry a little more colour."
   },
   {
     "id": "ruby-tetra",
@@ -9798,7 +9818,10 @@
     "description": "A tiny, jewel-red nano tetra from the blackwater headwaters of the upper Meta River in Colombia. Requires very soft, acidic water (pH 4–6.5) and benefits from daily small live or frozen foods (Artemia nauplii, Daphnia, Moina) rather than dried food alone. Not suitable for a typical community tank due to its small size and specialist water requirements; best kept in groups of 8 or more in a dedicated blackwater nano setup.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 3
+    "lifeExpectancyYears": 3,
+    "behavior": "A tiny, peaceful and gregarious characin that is loosely social rather than tightly schooling; it shows best in a group of ten or more, though males may squabble mildly.",
+    "reproduction": "An egg-scatterer that matures at around five to seven months; a spawning pair embraces briefly as the eggs are released and scatter to the substrate.",
+    "dimorphism": "Females are slightly larger and plumper, while males are slimmer, a touch more colourful, and have more pointed dorsal and anal fins."
   },
   {
     "id": "tucano-tetra",
@@ -9854,7 +9877,10 @@
     "description": "A small, round-bodied characin from the forest streams of Sierra Leone, West Africa — one of the very few African characins kept in the hobby. Prefers soft, slightly acidic water and benefits from daily portions of small live or frozen foods (brine shrimp nauplii, Daphnia, Moina) alongside dry food. Keep in groups of 8 or more in a planted nano tank with similarly small, peaceful tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 3
+    "lifeExpectancyYears": 3,
+    "behavior": "A peaceful, gregarious and tightly schooling tetra that should be kept in a group of ten or more, where it shoals at mid-water and near the surface.",
+    "reproduction": "An egg-scatterer that spawns among fine-leaved plants in soft, acidic water; the eggs hatch in about 24-36 hours and the parents are best removed, as they will eat eggs and fry.",
+    "dimorphism": "Males are slimmer and more active with the anal fin extended into a bright red lobe; females are rounder-bodied with a straight, only faintly red anal fin."
   },
   {
     "id": "african-redeye-tetra",
@@ -9918,7 +9944,8 @@
     "lifeExpectancyMaxYears": 5,
     "adultSizeMinCm": 5,
     "reproduction": "An egg scatterer with no parental care; the eggs are removed and hatched away from the adults.",
-    "dimorphism": "Males are more vividly coloured and develop extended, white-tipped dorsal, ventral, anal and caudal fins that females lack."
+    "dimorphism": "Males are more vividly coloured and develop extended, white-tipped dorsal, ventral, anal and caudal fins that females lack.",
+    "behavior": "A peaceful but rather skittish shoaling tetra best kept in a group of six or more; its long fins tempt fin-nippers, and it may itself nip slow, long-finned tankmates such as angelfish."
   },
   {
     "id": "african-longfin-tetra",
@@ -9947,7 +9974,9 @@
     "description": "A large, fast-swimming schooler from the Atlantic-draining rivers of West and Central Africa (Gambia to the Congo basin). Males develop spectacular elongated fin filaments. Boisterous and an active feeder, it will predate fish small enough to fit in its mouth — best kept with other large robust African species. Keep in groups of 6 or more in a spacious, well-covered tank. Also sold as Brycinus longipinnis.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A vigorous, fast-moving schooling characin that competes keenly for food and needs a group of six or more with plenty of open water for cruising.",
+    "reproduction": "Not easily bred in aquaria; a conditioned pair scatters 200-300 eggs in soft, acidic, well-planted water, after which the parents are removed and the eggs hatch in roughly four to six days."
   },
   {
     "id": "splash-tetra",
@@ -10040,7 +10069,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A small, fairly peaceful lebiasinid that spends much of its time near the surface among plants; males hold small territories, particularly when breeding.",
+    "reproduction": "A substrate spawner rather than a scatterer: the eggs are laid on a leaf or similar surface and guarded by the male alone for about a day until they hatch."
   },
   {
     "id": "sailfin-tetra",
