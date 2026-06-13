@@ -12454,7 +12454,10 @@
     "description": "A small danio from fast-flowing, clear streams of northern Myanmar, distinguished by vivid orange fins. Closely related to and sometimes confused with the Glowlight Danio. Tolerates cool water down to 16°C; an excellent choice for subtropical or unheated setups. Peaceful and active; keep in groups of eight or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, active shoaling danio that should be kept in a group of six or more, where males show their brightest colours competing for females.",
+    "reproduction": "An easy egg-scatterer that spawns in the early morning over a marble or java-moss base into which the eggs fall, out of reach of the egg-eating parents.",
+    "dimorphism": "Males are slimmer with red-flushed fins; females are larger, deeper-bodied and duller with clearer fins."
   },
   {
     "id": "tinwini-danio",
@@ -12479,7 +12482,10 @@
     "description": "A tiny nano danio from the Mogaung Chaung drainage of northern Myanmar, barely reaching 3 cm. Often sold as 'Gold Ring Danio' in the trade due to a series of golden rings along the body. Peaceful and adaptable; suitable for nano aquariums. Keep in groups of eight or more alongside other small, peaceful species.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 4
+    "lifeExpectancyYears": 4,
+    "behavior": "An active, peaceful and highly social danio best kept in a group of eight or more; rival males circle, nip and flare their fins at one another.",
+    "reproduction": "A prolific egg-scatterer whose small, non-adhesive eggs hatch in about 24-48 hours; the adults eat eggs and fry, so a separate breeding tank is needed.",
+    "dimorphism": "Males have more heavily spotted dorsal and anal fins, edged with gold when in breeding condition."
   },
   {
     "id": "dwarf-spotted-danio",
@@ -12558,7 +12564,10 @@
     "description": "A softly colored danio with rosy-pink iridescence, native to rivers and streams of the Mekong basin in northern Thailand, Laos, and Myanmar. Hardy and peaceful; one of the more muted members of the Danio genus yet appealing in groups. Keep in groups of eight or more alongside other small, peaceful community fish.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, active danio that uses every part of the tank and jumps well, so keep it covered and in a group of six or more.",
+    "reproduction": "An egg-scatterer best bred with about three females to each male over a marble base; the pair's spawning runs can yield a hundred or more eggs, which the parents would otherwise eat.",
+    "dimorphism": "Females are larger and stockier, fuller when carrying eggs, while breeding males deepen to an intense rosy colour."
   },
   {
     "id": "kerrs-danio",
@@ -12583,7 +12592,10 @@
     "description": "A subtly beautiful danio from the peninsular Thailand, Peninsular Malaysia, and adjacent islands, notable for its electric blue lateral stripe. Closely resembles the Blue Danio in appearance. Peaceful and hardy; tolerates a wide temperature range (18-26°C) and neutral to slightly acidic water. Keep in groups of eight or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, active danio that is rather skittish unless kept in a group of eight or more, where males display their best blue as they compete for females.",
+    "reproduction": "An egg-scatterer that spawns at first morning light, scattering up to several hundred eggs; the parents give no care and are removed afterwards to spare the eggs.",
+    "dimorphism": "Males are slimmer and more vividly coloured, while mature females are fuller in the belly."
   },
   {
     "id": "malabar-danio",
@@ -12636,7 +12648,10 @@
     "description": "A small, rarely seen devario from mountain streams of the Ping River basin in northern Thailand, sometimes called Fire Bar Danio in the trade. Feeds primarily on terrestrial insects in the wild; readily accepts quality dried foods supplemented with small live or frozen invertebrates. Peaceful and active; keep in groups of eight or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A fast, active danio that swims in synchronised shoals; keep it in a group of eight to twelve or more so any chasing is spread across the school.",
+    "reproduction": "An egg-scatterer with no parental care; conditioned adults spawn over mops, fine plants or marbles that protect the eggs, which hatch in about 24-48 hours.",
+    "dimorphism": "Males are slimmer and more vivid, while females are deeper-bodied, larger and more muted."
   },
   {
     "id": "flying-barb",
@@ -12791,7 +12806,9 @@
     "description": "A streamlined African labeo from rocky, fast-flowing rivers of the Zambezi, Limpopo, and Congo basins. Named for its vivid red eye. Grazes on diatoms and algae scraped from rocks; will also accept plant matter and quality dried foods. Can be territorial toward conspecifics and similarly shaped bottom dwellers; usually kept as a single specimen.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A rock-grazing algae-eater of clear, running rivers that becomes territorial as it matures, growing aggressive toward similar-shaped or similar-sized fish, so it is usually kept singly.",
+    "reproduction": "A migratory spawner that runs upstream in numbers to breed, even climbing wet barrier rocks; it is essentially not bred in home aquaria, needing migration triggers it cannot get there."
   },
   {
     "id": "harlequin-shark",
@@ -12814,7 +12831,9 @@
     "description": "A boldly patterned African labeo from the Congo and Ogowe river basins, recognized by its dark-spotted or marbled body. Territorial and aggressive toward conspecifics and similarly shaped species; must be kept singly. Grazes on algae and aufwuchs; will also eat small invertebrates and quality sinking foods. Only wild-caught specimens are available.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A highly aggressive, strictly solitary 'shark' that holds a territory around a cave or piece of wood and relentlessly bullies bottom-dwellers and similar-shaped fish; only one can ever be kept per tank.",
+    "reproduction": "Not bred in the home aquarium."
   },
   {
     "id": "false-siamese-algae-eater",
@@ -12893,7 +12912,10 @@
     "description": "A cold-water garra from the rivers and springs of Turkey, Syria, Jordan, and the Middle East — famous for use in 'fish spa' treatments where it nibbles dead skin. Requires cool, well-oxygenated water (14-20°C) that most tropical setups cannot provide. Tolerates a wide pH range but not tolerant of conspecifics; keep in small groups of three or four with good water flow.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A peaceful but mildly territorial grazer that forms a pecking order in cramped tanks, so it needs space and broken sight-lines; a boisterous feeder famous for nibbling loose skin, it can leave slow fish short of food.",
+    "reproduction": "A prolonged, continuous spawner: courting males nudge and display to females, and the eggs are scattered over rocks and gravel and left unguarded.",
+    "dimorphism": "Females are noticeably thicker-bodied, while breeding males grow tubercle patches on the head and snout, with slimmer bodies, longer fins and brighter colour."
   },
   {
     "id": "reticulated-siamese-algea-eater",
@@ -12917,7 +12939,10 @@
     "description": "A large, algae-eating cyprinid from the Mekong and Chao Phraya basins, valued for its appetite for tough algae types including black beard algae. Tolerates cool water down to 16°C. Strictly a herbivore — avoid high-protein foods. Peaceful when kept in groups of six or more; individual specimens can become territorial. Requires a long tank of at least 180 cm.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A peaceful algae-grazer that shoals loosely and forms a pecking order; kept singly or in twos it turns shy and skittish, so keep it in a group of six or more.",
+    "reproduction": "Now produced commercially for the aquarium trade, though its spawning behaviour is not well documented.",
+    "dimorphism": "Mature females are thicker-bodied than males, but young fish cannot be sexed externally."
   },
   {
     "id": "mad-barb",
@@ -12941,7 +12966,9 @@
     "description": "A massive SE Asian barb reaching 1 m in length, native to Borneo, Sumatra, and the Malay Peninsula. The common name comes from the intoxicating effect of its flesh when eaten after the fish has ingested fermenting plant matter. Peaceful toward similarly-sized tankmates but will consume smaller fish. Suitable only for public aquariums or very large specialist installations.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 15
+    "lifeExpectancyYears": 15,
+    "behavior": "A fast, active open-water cyprinid that grows to around a metre and is far too big for home aquaria; broadly peaceful, but it readily eats any fish small enough to swallow.",
+    "reproduction": "A large-river, migratory spawner that is not bred in home aquaria."
   },
   {
     "id": "hampala-barb",
@@ -12965,7 +12992,9 @@
     "description": "A large, powerful predatory barb from the Mekong, Chao Phraya, Malay Peninsula, Borneo, Java, and Sumatra, capable of reaching 70 cm. Primarily a piscivore that feeds on smaller fish, insects, and crustaceans. Becomes increasingly dominant with age; juveniles are more tolerant. Suitable only for public aquariums or very large specialist setups. Keep in groups of five.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 15
+    "lifeExpectancyYears": 15,
+    "behavior": "A large, active visual predator that hunts smaller fish and invertebrates with ambushes and bursts of speed; gregarious, it forms a pecking order and pack-feeds in a group, but switches between shoaling and solitary hunting.",
+    "reproduction": "A big-river species essentially not bred in home aquaria."
   },
   {
     "id": "bonylip-barb",
@@ -12989,7 +13018,9 @@
     "description": "A large, peaceful herbivore widely distributed across the Mekong and Chao Phraya basins, Peninsular Malaysia, Sumatra, Java, and Borneo. Named for its characteristic thick, bony lips used for scraping algae and plant matter. Occasionally appears in the aquarium trade. Peaceful with most species; needs a large tank with ample herbivore-friendly foods.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 12
+    "lifeExpectancyYears": 12,
+    "behavior": "A large, peaceful, plant-grazing cyprinid of slow streams and floodplains that browses aquatic plants, roots and algae; an active shoaler that needs a big tank and may nibble soft plants.",
+    "reproduction": "A seasonal, highly fecund open spawner that breeds in the rains, a single female releasing many thousands of eggs in one batch."
   },
   {
     "id": "red-spot-hill-trout",
