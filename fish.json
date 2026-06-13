@@ -11855,7 +11855,9 @@
     "description": "A medium-sized barb from clear streams and acidic swamps of Peninsular Malaysia and formerly Singapore, now listed as Endangered by the IUCN. Wild populations have declined severely; most trade specimens are farm-raised. Care is similar to the Clown Barb; peaceful and best kept in groups of six or more in a well-planted aquarium.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "An active, peaceful schooling barb with bold colours; a lively swimmer that needs a roomy tank and the company of its own kind.",
+    "reproduction": "An egg-scatterer that is fairly easy to breed: in the morning the female scatters small, non-adhesive eggs over fine-leaved plants or a spawning mop and the male fertilises them."
   },
   {
     "id": "striped-barb",
@@ -11880,7 +11882,10 @@
     "description": "A strikingly patterned barb from river shallows, streams, and ditches across the Malay Peninsula, Sumatra, and Borneo. Wild individuals reach 12 cm but aquarium specimens typically top out at 10 cm. Keep in groups of eight or more in a large, well-planted setup; prefers soft, slightly acidic to neutral water.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "An active schooling barb best kept in a shoal of six or more in soft, acidic, dimly lit water; rival males display their best colours competing for females, and the juvenile bars give way to adult stripes.",
+    "reproduction": "A moderately tricky egg-scatterer: the female scatters her eggs and the male follows to fertilise them; they hatch in about 24-36 hours, the fry free-swimming a few days later.",
+    "dimorphism": "Males stay smaller with darker bands, while mature females grow noticeably larger."
   },
   {
     "id": "snakeskin-barb",
@@ -11931,7 +11936,9 @@
     "description": "A small, vividly banded barb from the blackwater streams and peat swamps of the Malay Peninsula, Sumatra, and Borneo. Often confused in the trade with the five-band barb (*Desmopuntius pentazona*); best distinguished by the absence of a dorsal-fin spot. Needs soft, acidic water and live or frozen invertebrate foods. Keep in groups of eight or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, gregarious little barb of shaded, acidic blackwater swamps; it shoals in the lower and middle water and does best in soft, dim, gently flowing conditions.",
+    "reproduction": "Little documented; it is presumed to scatter its eggs among fine-leaved plants much as its close relatives do."
   },
   {
     "id": "butterfly-barb",
@@ -11954,7 +11961,10 @@
     "description": "A tiny, attractively marked African barb from slow-moving, forested waters of the Congo River basin in the Democratic Republic of Congo. Rarely exceeds 3.5 cm; best suited to a species-specific or West/Central African biotope nano setup. Requires stable, soft, slightly acidic water within a narrow temperature range; feed on small live and frozen invertebrates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 4
+    "lifeExpectancyYears": 4,
+    "behavior": "A shy, retiring shoaling barb that forms a male pecking order; keep it in a group of eight or more in a tank big enough for weaker fish to escape dominant males, and away from boisterous tankmates that will outcompete it.",
+    "reproduction": "It buries its eggs in the substrate and, like killifish, the eggs hatch over a variable period; it is reputedly tricky to keep and very difficult to breed.",
+    "dimorphism": "Easily sexed: males carry bright yellow flashes in the dorsal and anal fins."
   },
   {
     "id": "jae-barb",
@@ -11978,7 +11988,10 @@
     "description": "One of the smallest barbs in the hobby, from slow-moving, shaded rainforest streams and swamps of West and Central Africa (Cameroon to Congo). Feeds naturally on insect larvae and small crustaceans; accepts appropriately sized live and frozen foods. Demands very soft, acidic water and benefits from a biotope-style setup with leaf litter and subdued lighting.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 4
+    "lifeExpectancyYears": 4,
+    "behavior": "A peaceful but timid, highly social shoaling barb that develops a male pecking order; keep it in a group of eight or more, ideally in a quiet species tank where weaker fish can escape dominant males.",
+    "reproduction": "An egg-scattering continuous spawner with no parental care; it breeds seasonally, in two spells a year, even among aquarium-bred fish.",
+    "dimorphism": "Males glow bright red with vivid fins, while the larger, bulkier females are a plain beige-brown."
   },
   {
     "id": "asian-rummynose",
@@ -12086,7 +12099,10 @@
     "description": "A tiny, reddish-pink nano rasbora from the lower Tapi River drainage of southern Thailand. Closely related to other Boraras species; distinguished by a black spot on the flank. Tolerates slightly less acidic water than some relatives (pH 5.0-7.0) but still needs soft conditions and small live or frozen invertebrate foods. Suitable only for nano or species-specific setups.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 4
+    "lifeExpectancyYears": 4,
+    "behavior": "A peaceful but slightly timid micro-rasbora that schools beautifully; keep it in a group of twelve or more, where males colour up vividly as they compete for attention.",
+    "reproduction": "A continuous spawner that scatters a few eggs daily among fine plants and gives no parental care, readily eating its own eggs; breeders use a dim tank and a mesh base to save the eggs.",
+    "dimorphism": "Males are slimmer and far more vivid; females are larger and rounder with muted colour, and the front body blotch is a small circle in females but a large oval in males."
   },
   {
     "id": "micros-rasbora",
@@ -12109,7 +12125,10 @@
     "description": "One of the smallest vertebrates kept in the aquarium hobby, rarely exceeding 1.5 cm. Endemic to northeastern Thailand in the Mekong basin. Very peaceful but easily intimidated; strictly a nano or species-only fish. Requires small live or frozen invertebrates and soft-to-neutral water. Impressive in groups of eight or more against a dark substrate.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 3
+    "lifeExpectancyYears": 3,
+    "behavior": "A peaceable micro-rasbora best kept in a group of twelve or more; dominant males glow with colour and hold small territories, sparring in harmless head-to-head and circling displays, while females and lesser males shoal loosely.",
+    "reproduction": "A continuous spawner that lays a few eggs daily, scattered over plants in a large, well-planted group; deliberate captive breeding is rarely if ever documented.",
+    "dimorphism": "Strongly dimorphic: males are a bright lemon-yellow with clear fins, while the slightly larger females are fuller-bodied and show little colour."
   },
   {
     "id": "blackline-rasbora",
@@ -12243,7 +12262,9 @@
     "description": "A medium-sized rasbora with a distinctive yellow tinge to the tail, native to blackwater streams, rivers, and forest ditches of Sumatra, Peninsular Malaysia, and Borneo. Tolerates very acidic water down to pH 4.0. Peaceful and active; provide a long tank with ample swimming space and keep in groups of six or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 6
+    "lifeExpectancyYears": 6,
+    "behavior": "A large, active, open-water rasbora that swims in fast-moving shoals; keep it in good numbers and a long tank to settle its nerves and bring out a natural display.",
+    "reproduction": "A non-guarding egg-scatterer; the eggs hatch in roughly one to two days and the fry are free-swimming a day or two after that."
   },
   {
     "id": "porthole-rasbora",
@@ -12267,7 +12288,10 @@
     "description": "A medium-large rasbora from forested streams and peat swamps of Peninsular Malaysia, Sumatra, and Borneo, now extirpated from Singapore. Identified by a series of bold dark spots ('portholes') along the lateral line. Peaceful and suitable for a spacious community with robust, similarly sized fish. Keep in groups of six or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "A hardy, active and peaceful large rasbora that shows its colours best in a shoal of six or more of its own kind.",
+    "reproduction": "A non-guarding egg-scatterer that spawns readily when in good condition; breeders use a dim tank with a mesh or bare base so the eggs fall out of the adults' reach.",
+    "dimorphism": "Mature females are rounder-bellied and a little larger than the slimmer, smaller males."
   },
   {
     "id": "elegant-rasbora",
@@ -12291,7 +12315,9 @@
     "description": "One of the largest rasboras in the hobby, reaching 15 cm in a spacious aquarium. Native to peat swamps, forest streams, and slow-moving rivers of Peninsular Malaysia, Singapore, Sumatra, and Borneo. Despite its size it is very peaceful; can, however, intimidate smaller, shyer companions. Keep in groups of six or more in a large, well-planted setup.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "A large, powerful rasbora that needs plenty of open swimming room; an active shoaling fish that leaves plants alone and is best kept in a group in a long tank.",
+    "reproduction": "A non-guarding egg-scatterer that spawns among plants and gives the eggs no care."
   },
   {
     "id": "glowlight-rasbora",
@@ -12345,7 +12371,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "dimorphism": "Males develop intense iridescent blue-green coloration; females are more subdued and rounder-bodied."
+    "dimorphism": "Males develop intense iridescent blue-green coloration; females are more subdued and rounder-bodied.",
+    "behavior": "An extremely peaceful, shy blackwater fish best kept in a group of eight to ten; rival males spar through the day and can even make faint audible sounds during disputes.",
+    "reproduction": "A non-guarding egg-scatterer that lays among fine-leaved plants in soft, acidic water; it is tricky to breed, and the adults must be removed to stop them eating the eggs."
   },
   {
     "id": "red-dwarf-rasbora",
@@ -12369,7 +12397,10 @@
     "description": "A tiny, rosy-red nano fish endemic to Inle Lake in Myanmar — listed as Endangered by the IUCN. Unlike most nano fish that prefer acidic water, Inle Lake is alkaline, so this species requires neutral to hard water (pH 6.0-8.0) and cooler temperatures (20-24°C). Very shy; best kept in a species-specific setup or with other small Inle Lake endemics.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 4
+    "lifeExpectancyYears": 4,
+    "behavior": "A shoaling dwarf cyprinid best kept in a group of eight to ten, where males display and spar for female attention; good numbers settle its nerves and bring out the colour.",
+    "reproduction": "It scatters its eggs among plants with no parental care and spawns readily when well fed, so a few fry may appear unaided in a mature, planted tank.",
+    "dimorphism": "Males are compact and intensely red, while females are noticeably larger, deeper-bodied and far less colourful."
   },
   {
     "id": "glowlight-danio",
