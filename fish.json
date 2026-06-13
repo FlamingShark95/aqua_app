@@ -10133,7 +10133,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, bottom-hugging darter characin from fast, oxygen-rich streams; it perches and forages on the substrate against the current and is a determined jumper, so the tank needs a tight cover.",
+    "reproduction": "Can be spawned in the aquarium over clumps of java moss or coarse gravel, into which the eggs are scattered and then left.",
+    "dimorphism": "Males carry a row of dark spots around the base of the dorsal fin, which is clear in females."
   },
   {
     "id": "coral-red-pencilfish",
@@ -10194,7 +10197,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "Best kept in a large group: dominant males spar quite fiercely, so plenty of plants and visual barriers are needed to let weaker fish retreat.",
+    "reproduction": "Bred only occasionally in aquaria; it needs very soft, acidic water below pH 6 over a marble or mesh substrate with fine-leaved plants and subdued lighting.",
+    "dimorphism": "Males flush bright red-purple between the dark stripes and have thickened anal-fin rays; females stay much paler and are told apart by their differently shaped anal fin."
   },
   {
     "id": "diptail-pencilfish",
@@ -10226,7 +10232,8 @@
     "lifeExpectancyMaxYears": 5,
     "adultSizeMinCm": 2.5,
     "reproduction": "Deposits its eggs in single batches on the undersides of plant leaves, the fry becoming free-swimming within 5-6 days; the parents eat the eggs if not removed.",
-    "dimorphism": "Adult males are more colourful and slimmer than females and have an enlarged anal fin."
+    "dimorphism": "Adult males are more colourful and slimmer than females and have an enlarged anal fin.",
+    "behavior": "Best known for resting and swimming at a pronounced 45-degree, head-up angle near the surface; a peaceful, timid and notably long-lived pencilfish that needs calm tankmates, as boisterous fish stress it into hiding."
   },
   {
     "id": "oneline-pencilfish",
@@ -10255,7 +10262,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A timid pencilfish that hovers nose-up at an oblique angle among plants and leaf litter and switches to a vertically barred pattern at night; males chase and nip rivals and females.",
+    "reproduction": "An egg-scatterer with external fertilisation: courting males flash their colours and females scatter eggs among fine plants, though captive spawning is rarely if ever recorded.",
+    "dimorphism": "Males are brighter and, in most populations, have a slightly elongated, modified anal fin used in display; females are plainer."
   },
   {
     "id": "espes-pencilfish",
@@ -10284,7 +10294,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful pencilfish that shoals loosely rather than schooling tightly and is best kept in a group of ten or more.",
+    "dimorphism": "Males are slightly slimmer and noticeably more colourful than the fuller, plainer females."
   },
   {
     "id": "harrison-pencilfish",
@@ -10312,7 +10324,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful shoaling pencilfish, the largest in its genus, that swims in a normal horizontal posture and, like its relatives, switches to a cryptic vertically barred pattern at night.",
+    "reproduction": "Captive breeding is achievable (it is one of the few pencilfish raised commercially for the trade); like other Nannostomus it scatters its eggs among fine-leaved plants and gives no parental care.",
+    "dimorphism": "Males have a more colourful, red-marked anal fin than the plainer females."
   },
   {
     "id": "twoline-pencilfish",
@@ -10340,7 +10355,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A gregarious shoaling pencilfish whose rival males spar through the day - nipped fins within the group are common, though this rarely extends to other tankmates - and which adopts a vertically barred pattern at night.",
+    "reproduction": "An egg-scatterer that gives no parental care, dropping its eggs among fine-leaved plants in soft, acidic water.",
+    "dimorphism": "Adult males are slimmer and more intensely coloured, with a conspicuously enlarged, extended anal fin used in courtship."
   },
   {
     "id": "blackwing-hatchetfish",
@@ -10369,7 +10387,10 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A shy, peaceful surface-schooling hatchetfish that needs a group of six or more (ideally ten) and a tightly covered tank, as it can leap and 'fly' clear of the water; keep it with mid- and bottom-dwellers that stay out of its way.",
+    "reproduction": "Not bred in home aquaria; in the wild it migrates into flooded forest during the rains to spawn, probably scattering eggs much as the related marbled hatchetfish does.",
+    "dimorphism": "Hard to sex outside spawning: mature females are only marginally fuller-bodied, and obviously so only when gravid with eggs."
   },
   {
     "id": "pygmy-hatchetfish",
@@ -10397,7 +10418,10 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, top-dwelling hatchetfish that shoals tightly and is happiest in a group of eight or more; it jumps when startled, so a tight cover is essential.",
+    "reproduction": "Not bred in home aquaria; after a courtship of fin-flaring and synchronised swimming, the pair deposits adhesive eggs on the undersides of floating or submerged plants.",
+    "dimorphism": "Very hard to sex: males are at most slightly smaller and more slender, and females are usually obvious only when swollen with eggs."
   },
   {
     "id": "spotted-hatchetfish",
@@ -10425,7 +10449,10 @@
     "description": "A large hatchetfish from the rivers of Panama and northwestern Colombia — the most westerly-distributed hatchetfish regularly available in the hobby. Like all hatchetfish it hugs the surface and can leap powerfully; a tight-fitting lid is essential. Peaceful and best kept in groups of 6 or more in a long, well-covered tank with plenty of surface area.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, surface-dwelling schooler that lives in shoals organised around a hierarchy; a strong jumper, so the aquarium must be well covered.",
+    "reproduction": "Rarely if ever bred in captivity; after a lengthy courtship the eggs are laid on floating or surface-growing plants.",
+    "dimorphism": "Subtle: females are slightly rounder and fuller (best seen from above), while spawning males show more intense colour and some display."
   },
   {
     "id": "giant-hatchetfish",
@@ -10453,7 +10480,10 @@
     "description": "The largest hatchetfish commonly kept in the hobby, from across the Amazon basin. Its enormous pectoral fins generate the power to leap clear of the water surface — a tight-fitting lid is absolutely essential. Peaceful and best kept in groups of 6 or more in a spacious, well-covered tank; sensitive to poor water quality and elevated nitrates.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful but shy hatchetfish that needs a group of at least six, dense surface cover and a tightly closed tank to contain its powerful jumping.",
+    "reproduction": "Not known to breed in captivity, and little is documented about its reproduction; it is considered difficult.",
+    "dimorphism": "Difficult to sex, with mature females at most marginally more robust when gravid with eggs."
   },
   {
     "id": "banded-leporinus",
@@ -10513,7 +10543,10 @@
     "description": "A large, black-banded leporinus from the Amazon basin closely related to L. fasciatus, reaching up to 30 cm. Like other large Leporinus it will decimate aquatic plants and can be quarrelsome toward conspecifics; best kept singly or in groups of 6 or more in a very large, plant-free aquarium. Suited only to experienced keepers with robust filtration and tanks of 400 litres or more.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 10
+    "lifeExpectancyYears": 10,
+    "behavior": "A boisterous, plant-eating characin that is peaceful toward other species but grows increasingly aggressive toward its own kind, so it is usually kept singly; it is also a powerful jumper.",
+    "reproduction": "An egg-laying species that spawns among dense submerged vegetation; it is essentially not bred in home aquaria.",
+    "dimorphism": "The sexes look alike, with no reliable external differences."
   },
   {
     "id": "lipstick-leporinus",
