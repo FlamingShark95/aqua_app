@@ -14851,7 +14851,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A secretive, nocturnal woodcat that hides among driftwood and roots by day; more comfortable and active in a small group; peaceful toward tankmates too large to swallow.",
+    "reproduction": "Internal fertilisation; mature males develop an elongated dorsal spine and a modified anal fin used during copulation; females can store sperm and deposit fertile eggs in the absence of males; has been bred in aquaria.",
+    "dimorphism": "Mature males develop a greatly elongated dorsal spine and a hook-like extension of the anal fin; females are plainer-finned and broader-bodied."
   },
   {
     "id": "ornate-pim",
@@ -14877,7 +14880,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A timid, skittish shoaling pim that schools tightly regardless of age; most active at dusk and dawn, but will venture out during the day once settled; secretes toxic mucus from its pectoral spines so handle with care.",
+    "reproduction": "Not documented in home aquaria; wild fish are seasonal spawners triggered by flood conditions that cannot be replicated in captivity.",
+    "dimorphism": "Females are broader-bodied when gravid; the sexes are otherwise difficult to distinguish externally."
   },
   {
     "id": "spotted-pim",
@@ -14904,7 +14910,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
-    "reproduction": "No reports of successful breeding in the hobby, as this migratory species needs environmental cues that are hard to replicate in an aquarium."
+    "reproduction": "No reports of successful breeding in the hobby, as this migratory species needs environmental cues that are hard to replicate in an aquarium.",
+    "behavior": "A peaceful, dimly-lit schooling pim that is most active at dusk; tolerant of conspecifics and best kept in a small group in a spacious tank with plenty of open swimming space."
   },
   {
     "id": "duckbill-catfish",
@@ -14931,7 +14938,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
-    "reproduction": "Little is documented about captive breeding; in nature it spawns at the onset of the rainy season."
+    "reproduction": "Little is documented about captive breeding; in nature it spawns at the onset of the rainy season.",
+    "behavior": "A nocturnal ambush predator that aggregates with conspecifics in the wild, resting together among grass thickets or submerged roots by day and hunting cooperatively at night; juveniles school tightly."
   },
   {
     "id": "zebra-shovelnose-catfish",
@@ -14956,7 +14964,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "lifeExpectancyMaxYears": 20
+    "lifeExpectancyMaxYears": 20,
+    "behavior": "A large, solitary predator that is peaceful toward similarly-sized tankmates but will eat any fish small enough to swallow; needs a vast, clean tank with meaty foods and a very infrequent feeding schedule as an adult.",
+    "reproduction": "Has never been bred in captivity; a migratory, large-river species that requires spawning cues impossible to replicate in an aquarium.",
+    "dimorphism": "Not documented; females are expected to be broader-bodied when gravid."
   },
   {
     "id": "gilded-catfish",
@@ -14981,7 +14992,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 20,
-    "lifeExpectancyMaxYears": 30
+    "lifeExpectancyMaxYears": 30,
+    "behavior": "A large, fast-moving piscivore that spends most of its day resting on the bottom before becoming active at night; requires a very large, well-filtered tank and should be kept alone or with fish too large to swallow.",
+    "reproduction": "Not bred in captivity; undertakes one of the longest known freshwater migrations — up to 5,500 km from the Amazon delta to western headwaters — to spawn, which cannot be replicated.",
+    "dimorphism": "Not documented; females are expected to be broader-bodied when gravid."
   },
   {
     "id": "goliath-catfish",
@@ -15008,7 +15022,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 20,
     "lifeExpectancyMaxYears": 30,
-    "reproduction": "Unrecorded in captivity, owing to a natural migration cycle that spans thousands of kilometres between spawning and nursery grounds."
+    "reproduction": "Unrecorded in captivity, owing to a natural migration cycle that spans thousands of kilometres between spawning and nursery grounds.",
+    "behavior": "A solitary apex predator that hunts at night and rests motionless during the day; peaceful toward fish too large to swallow but will eat anything smaller — in nature it predates piranha, large characins, and even other goliath catfish."
   },
   {
     "id": "jelly-catfish",
@@ -15060,7 +15075,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
-    "lifeExpectancyMaxYears": 25
+    "lifeExpectancyMaxYears": 25,
+    "behavior": "A large, mainly nocturnal piscivore that hunts at night, sometimes following migrating prey schools into seasonally flooded areas; peaceful toward fish too large to swallow but completely unsuitable for community tanks.",
+    "reproduction": "Not bred in captivity; undertakes seasonal migratory spawning runs in the wild that cannot be reproduced in an aquarium.",
+    "dimorphism": "Females are expected to be broader-bodied when gravid; no reliable external sexing characters are documented."
   },
   {
     "id": "tiger-sorubim",
@@ -15086,7 +15104,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "lifeExpectancyMaxYears": 20
+    "lifeExpectancyMaxYears": 20,
+    "behavior": "A large, territorial piscivore that is peaceful toward similarly-sized fish but predates anything that fits in its mouth; should be kept as the only specimen of its type in a very large tank, though giant Doradids make suitable companions.",
+    "reproduction": "Not bred in captivity; a migratory, large-river spawner whose reproductive cues cannot be replicated in an aquarium.",
+    "dimorphism": "Females are expected to be broader-bodied when gravid; no reliable external sexing characters are documented."
   },
   {
     "id": "marbled-pim",
@@ -15111,7 +15132,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "lifeExpectancyMaxYears": 20
+    "lifeExpectancyMaxYears": 20,
+    "behavior": "A large, mostly nocturnal piscivore that rests over rocks and wood during the day and becomes active at dusk; territorial toward conspecifics and other large Pimelodids — best kept alone or with giant Doradids.",
+    "reproduction": "Not bred in home aquaria; farmed commercially using artificial hormone-induced egg-stripping techniques.",
+    "dimorphism": "Adult females are expected to be broader and heavier-bodied than males; the sexes are virtually impossible to distinguish externally."
   },
   {
     "id": "angelicus-synodontis",
@@ -15137,7 +15161,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A striking but territorial species that becomes increasingly aggressive toward conspecifics and closely related Synodontis as it matures; best kept singly unless the tank is large enough to provide numerous visual barriers; peaceful toward dissimilar fish.",
+    "reproduction": "Not reliably bred in home aquaria; in the wild it is an egg-scatterer over substrate with no parental care, but captive spawning has rarely been achieved without hormone induction.",
+    "dimorphism": "Females are broader-bodied when gravid; males are slimmer."
   },
   {
     "id": "clown-synodontis",
@@ -15162,7 +15189,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A gregarious, nocturnal species best kept in a group of five or more where it is most active and confident; peaceful toward larger tankmates but will eat small fish under cover of darkness.",
+    "reproduction": "Not bred in home aquaria under normal conditions; commercial production relies on hormone-induced spawning.",
+    "dimorphism": "Females are broader-bodied when gravid; the sexes are otherwise difficult to distinguish externally."
   },
   {
     "id": "flagtail-synodontis",
