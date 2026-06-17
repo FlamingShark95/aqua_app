@@ -16374,7 +16374,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A peaceful, diurnal hillstream loach known for 'lizard-like' movement; individuals naturally aggregate and will arrange themselves facing into the current, often clustering together at rest; clings to smooth rock surfaces using sucker-like pectoral fins; best kept in a small group.",
+    "reproduction": "Presumably a seasonal spawner in nature; not documented to have been bred in home aquaria.",
+    "dimorphism": "Mature females are slightly larger and fuller-bodied than males."
   },
   {
     "id": "purple-spotted-gudgeon",
@@ -16402,7 +16405,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "reproduction": "Eggs are laid on a flat surface and tended almost constantly by the male, who fans and defends them until they hatch in about 5-7 days.",
-    "dimorphism": "Males have a clearly pointed, often brightly coloured genital papilla and may develop a nuchal hump and brighter spawning colours, while females have a shorter, wider ovipositor."
+    "dimorphism": "Males have a clearly pointed, often brightly coloured genital papilla and may develop a nuchal hump and brighter spawning colours, while females have a shorter, wider ovipositor.",
+    "behavior": "A bold, extroverted ambush predator that rarely hides; regularly approaches the front glass expecting food and can be trained to hand-feed; slow-moving and deliberate; will eat any fish or invertebrate small enough to swallow — suitable tankmates must be larger than its mouth."
   },
   {
     "id": "empire-gudgeon",
@@ -16428,7 +16432,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A territorial gudgeon that requires plenty of cover and visual barriers to divide the space between males; generally peaceful with fish of similar size, but will eat anything small enough to swallow; males develop spectacular red coloration during courtship.",
+    "reproduction": "The female lays up to 3,000 tiny eggs on a cleaned flat surface — rock, driftwood, or glass; the male assumes sole brood care after spawning, guarding and fanning the eggs; despite readily spawning, the eggs are minute and raising fry is challenging.",
+    "dimorphism": "Breeding males develop vivid red bodies with multicolored dorsal and anal fin markings; females remain brown with muted fins; males are also noticeably larger."
   },
   {
     "id": "neon-goby",
@@ -16454,7 +16461,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful algae-grazer that spends most of its time clinging to rocks and glass, constantly grazing on biofilm in areas of strong flow; males hold loose territories but several can coexist in a spacious tank with plenty of rocks.",
+    "reproduction": "Not bred in home aquaria; an amphidromous species — larvae hatch in freshwater but must reach marine or estuarine water to complete their planktonic larval development before returning to freshwater streams.",
+    "dimorphism": "Males display a vivid iridescent lateral stripe (blue-green to rainbow depending on individual); females are cryptically colored with a dark zig-zag lateral stripe on a pale body."
   },
   {
     "id": "red-neon-goby",
@@ -16479,7 +16489,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful algae-grazer that clings to rock and glass surfaces in areas of strong current; males are loosely territorial but not overtly aggressive; grazes almost continuously on biofilm and aufwuchs.",
+    "reproduction": "Not bred in home aquaria; amphidromous — larvae must complete a planktonic marine or estuarine larval stage before migrating back to freshwater.",
+    "dimorphism": "Males develop a bright iridescent lateral stripe with clear fins; females are drabber with a dark zig-zag lateral stripe."
   },
   {
     "id": "blue-neon-goby",
@@ -16505,7 +16518,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful algae-grazer that remains highly visible, clinging to rock and glass surfaces in strong flow; males are loosely territorial; a group of one male and two or more females keeps displays amicable and stress low.",
+    "reproduction": "Rare spawning reports exist from home aquaria, but raising the fry is extremely difficult — larvae must pass through a complex amphidromous marine or estuarine stage that cannot be replicated in freshwater.",
+    "dimorphism": "Nuptial males display a brilliant horizontal neon-blue stripe on a dark body with attractively patterned fins; females are lighter-colored with horizontal black and cream lateral stripes."
   },
   {
     "id": "white-cheek-goby",
@@ -16530,7 +16546,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 6
+    "lifeExpectancyMaxYears": 6,
+    "behavior": "A territorial stream goby that claims a rocky cave or crevice and defends it from rival males with gill-flare displays; peaceful toward dissimilar species but will not tolerate other benthic gobies encroaching on its territory; males perform elaborate courtship dances to entice females into the cave.",
+    "reproduction": "The male excavates a shallow nest beneath a rock and the female deposits 15–30 adhesive eggs on the cave ceiling; the male guards and fans the clutch; parents should be separated from fry after hatching.",
+    "dimorphism": "Males are more colorfully marked with distinctive cheek patterning and pointed fins; females are plainer with rounder fins."
   },
   {
     "id": "scarlet-goby",
@@ -16555,7 +16574,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A striking, territorial stream goby; males defend a cave or rocky territory with dramatic gill-flare displays; peaceful toward dissimilar species; best kept as a pair or one male with two females in a strongly oxygenated, fast-flowing setup.",
+    "reproduction": "The pair spawn up to 70 adhesive eggs on the ceiling of a chosen cave; the male guards and fans the clutch until hatching; has been bred in aquaria with appropriate fast-flowing, oxygenated water conditions.",
+    "dimorphism": "Males are brilliantly scarlet with vivid fin markings; females are duller and when gravid show orange-tinted visible eggs through the abdominal wall."
   },
   {
     "id": "red-striped-killifish",
@@ -16583,7 +16605,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "reproduction": "A non-annual species that deposits its eggs in small daily batches among fine plants or the substrate over roughly two weeks.",
-    "dimorphism": "Adult males are larger and more intensely coloured with longer caudal, dorsal and anal fins than females."
+    "dimorphism": "Adult males are larger and more intensely coloured with longer caudal, dorsal and anal fins than females.",
+    "behavior": "A peaceful, somewhat shy non-annual killifish that stays in the lower and middle levels of a densely planted tank with subdued lighting; easily outcompeted for food by boisterous tankmates — best kept with similarly sized, gentle species in a softwater biotope."
   },
   {
     "id": "two-striped-killifish",
@@ -16607,7 +16630,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 2,
-    "lifeExpectancyMaxYears": 4
+    "lifeExpectancyMaxYears": 4,
+    "behavior": "A peaceful, active non-annual killifish that swims in the lower to middle levels of a planted tank; males display to rivals but rarely escalate to injury; best kept in a trio of one male and two females, or in a species-only setup.",
+    "reproduction": "A plant-spawner (non-annual); pairs scatter eggs among fine-leaved plants or mops which are then removed and incubated in damp peat at approximately 22°C for 14–21 days before transferring to a hatching tank.",
+    "dimorphism": "Males are significantly more colorful with extended, elaborately shaped fin rays; females are smaller, drabber, and rounder-bodied with pale or transparent fins."
   },
   {
     "id": "red-spotted-killifish",
@@ -16632,7 +16658,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, non-annual killifish from soft, acidic forest streams; males court females persistently using lateral display but fights are rarely serious; best kept in a trio or in a gentle softwater community with other small non-aggressive species.",
+    "reproduction": "A plant-spawner; eggs are scattered on spawning mops or fine-leaved plants and removed for incubation in damp peat at cool temperatures for 14–21 days; a trio (one male, two females) distributes spawning pressure and reduces female stress.",
+    "dimorphism": "Males are more vividly colored with rows of red spots on the body and fins with more ornate fins; females have a washed-out yellow-tan body with few spots and shorter, rounder fins."
   },
   {
     "id": "calliurum-killifish",
@@ -16656,7 +16685,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, beginner-friendly non-annual killifish; males display to one another with fin-spreading but rarely cause serious injury; stays in the lower to middle levels of a densely planted soft-water setup.",
+    "reproduction": "A plant-spawner and one of the easier Aphyosemion species to breed; pairs scatter eggs in fine-leaved plants or mops, with fry hatching within 10–20 days at normal aquarium temperatures.",
+    "dimorphism": "Males are more brightly colored with rows of red spots and ornamental fin extensions; females are smaller and drabber with shorter fins."
   },
   {
     "id": "splendid-killifish",
@@ -16682,7 +16714,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, shy non-annual killifish best kept as a pair or trio in a species tank; males display to one another with vivid fin extensions but rarely cause injury; easily outcompeted for food by boisterous tankmates — a softwater, densely planted species setup suits it best.",
+    "reproduction": "A plant-spawner; eggs are scattered on spawning mops or fine-leaved plants and removed for incubation; a pair can be spawned in a small dedicated tank.",
+    "dimorphism": "Males are brilliantly colored with spots and decoratively bordered fins; females are subdued in color with shorter, plainer fins."
   },
   {
     "id": "gabon-killifish",
@@ -16706,7 +16741,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, shy non-annual killifish from permanent streams in Gabon; best kept in a species tank with soft, slightly acidic water and dense planting; males display to one another but rarely escalate to serious fighting — a good beginner's killifish.",
+    "reproduction": "A plant-spawner; pairs or trios scatter eggs in fine plants or mops and eggs are removed for incubation; one of the more forgiving Aphyosemion to breed.",
+    "dimorphism": "Males have a silvery blue-green body with red spots and deep red fin edges; females have a plain silvery body with transparent fins."
   },
   {
     "id": "ogoue-killifish",
@@ -16732,7 +16770,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, non-annual killifish from Gabon's Ogooué River basin; males circle the female and spread fins during courtship; best kept in pairs or trios in a softwater species tank away from boisterous competition.",
+    "reproduction": "Plant-spawner; eggs scattered in mops or fine-leaved plants are removed for incubation; a trio of one male and two females is recommended to distribute spawning pressure.",
+    "dimorphism": "Males are more colorful with extended fin rays; females are plainer with shorter, rounded fins."
   },
   {
     "id": "scheel-killifish",
@@ -16758,7 +16799,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
-    "dimorphism": "Males are considerably more brightly coloured than females."
+    "dimorphism": "Males are considerably more brightly coloured than females.",
+    "behavior": "A very peaceful, shy Fundulopanchax that is easily intimidated and outcompeted by more vigorous fish; must be kept in a species tank; males display to one another with fin-spreading but are among the least aggressive members of the genus.",
+    "reproduction": "Plant-spawner similar to Aphyosemion; eggs are scattered in spawning mops or fine plants and removed for incubation at cool temperatures."
   },
   {
     "id": "amiet-killifish",
@@ -16783,7 +16826,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A moderately aggressive Fundulopanchax; males are territorial and will fight one another seriously if space is limited; will eat small fish — best kept as one male with two or more females in a dedicated species tank.",
+    "reproduction": "Plant-spawner; eggs are scattered in fine-leaved plants or mops and removed for incubation.",
+    "dimorphism": "Males are more colorful with extended fins and a more robust body; females are drabber and smaller."
   },
   {
     "id": "plumed-killifish",
@@ -16808,7 +16854,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A reasonably peaceful Fundulopanchax that can be kept in trios without heavy aggression toward females; inhabits the lower portion of a planted softwater tank; has a strong preference for live or frozen small foods.",
+    "reproduction": "A substrate-spawner; eggs are deposited into peat or fine substrate; the incubation period is notably long — up to four months in damp peat — before hatching.",
+    "dimorphism": "Males are substantially larger than females with a pearlescent blue body and greatly extended dorsal and anal fin rays; females are much smaller and drabber."
   },
   {
     "id": "walker-killifish",
@@ -16833,7 +16882,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "An aggressive Fundulopanchax for its size that will eat any fish small enough to swallow; best kept in a species tank; unusual in that it naturally behaves as either an annual or non-annual fish depending on habitat, making it adaptable in captivity.",
+    "reproduction": "Can be spawned on mops (non-annual method) or in peat (annual method requiring a dry incubation period), reflecting its dual natural habitat strategy; mop-spawning in captivity is more common.",
+    "dimorphism": "Males are more colorful with extended fin rays; females are smaller and drabber."
   },
   {
     "id": "guenther-nothobranchius",
@@ -16860,7 +16912,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
     "lifeExpectancyMaxYears": 2,
-    "reproduction": "An annual killifish: pairs push into the soft substrate to lay single eggs that survive the dry season in diapause and hatch when the rains return."
+    "reproduction": "An annual killifish: pairs push into the soft substrate to lay single eggs that survive the dry season in diapause and hatch when the rains return.",
+    "behavior": "A short-lived annual killifish from seasonal pools in East Africa; matures in as little as 4 weeks owing to its compressed life cycle; males are aggressive toward one another and must not be overcrowded — keep one male per tank or in a large group with many females.",
+    "dimorphism": "Males are brilliantly colored; females are plain olive-brown with shorter fins."
   },
   {
     "id": "eggers-nothobranchius",
@@ -16886,7 +16940,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
-    "lifeExpectancyMaxYears": 2
+    "lifeExpectancyMaxYears": 2,
+    "behavior": "A short-lived annual Nothobranchius; males are highly aggressive toward one another and must be kept one per tank unless the setup is very large; best as a pair or small harem in a dedicated species setup.",
+    "reproduction": "Annual egg-burier; the pair dive into peat substrate to scatter adhesive eggs; the eggs require sealed, moist peat storage for 8–12 weeks at room temperature before re-wetting triggers hatching.",
+    "dimorphism": "Males are vivid red and blue with ornate fin extensions; females are plain olive-brown with shorter, rounded fins."
   },
   {
     "id": "korthaus-nothobranchius",
@@ -16911,7 +16968,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
-    "lifeExpectancyMaxYears": 2
+    "lifeExpectancyMaxYears": 2,
+    "behavior": "An annual Nothobranchius from East Africa with a short lifespan; males are territorial and aggressive toward each other — one male per tank is the safest approach; best kept as a pair or small harem in a species setup.",
+    "reproduction": "Annual egg-burier; pair spawns by driving into peat substrate; eggs require dry incubation in sealed, moist peat for approximately 8–12 weeks before being re-wetted to trigger hatching.",
+    "dimorphism": "Males are brightly colored with ornamental fins; females are plain olive-tan with shorter fins."
   },
   {
     "id": "patrizi-nothobranchius",
@@ -16936,7 +16996,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
-    "lifeExpectancyMaxYears": 2
+    "lifeExpectancyMaxYears": 2,
+    "behavior": "A short-lived annual Nothobranchius from the coastal lowlands of Somalia and Kenya; males are bold and aggressive toward other males; best kept as one male to two or more females in a dedicated species setup.",
+    "reproduction": "Annual egg-burier; peat substrate spawning with a dry incubation period required before re-wetting triggers fry emergence.",
+    "dimorphism": "Males are vividly colored with ornamental fins; females are plain olive-brown with shorter, rounded fins."
   },
   {
     "id": "kadlec-nothobranchius",
@@ -16962,7 +17025,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
-    "lifeExpectancyMaxYears": 2
+    "lifeExpectancyMaxYears": 2,
+    "behavior": "A recently described annual Nothobranchius from central Mozambique; males are territorial toward conspecific males but peaceful toward dissimilar tankmates; keep one male to multiple females per tank.",
+    "reproduction": "Annual egg-burier; the pair spawn by driving into peat or fine substrate; eggs require a dry incubation period in sealed, moist peat before re-flooding triggers hatching.",
+    "dimorphism": "Males have distinctive red pelvic fins, red lips, and extensive red body coloration with ornate fins; females are plain olive-brown."
   },
   {
     "id": "foersch-nothobranchius",
@@ -16988,7 +17054,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
-    "lifeExpectancyMaxYears": 2
+    "lifeExpectancyMaxYears": 2,
+    "behavior": "A short-lived annual Nothobranchius from East Africa; males are brilliantly colored and aggressive toward one another — keep one male per tank or only in a large group; best kept as a pair or small harem in a dedicated species setup away from competitive tankmates.",
+    "reproduction": "Annual egg-burier; the pair drive into peat substrate to scatter adhesive eggs; eggs require a dry incubation period in sealed, moist peat for 8–12 weeks before re-wetting triggers hatching.",
+    "dimorphism": "Males are brilliantly colored with ornate fin extensions; females are plain olive-brown with shorter, rounder fins."
   },
   {
     "id": "palmqvist-nothobranchius",
@@ -17013,7 +17082,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
-    "lifeExpectancyMaxYears": 2
+    "lifeExpectancyMaxYears": 2,
+    "behavior": "A short-lived annual Nothobranchius from coastal East Africa; males are aggressive toward other males and must be kept one per tank or only in a very large setup; best as a pair or harem in a species tank.",
+    "reproduction": "Annual egg-burier; pair spawns by driving into peat substrate; eggs require dry incubation in sealed, moist peat for approximately 8–12 weeks before re-flooding triggers fry emergence.",
+    "dimorphism": "Males are vividly colored with ornate fins; females are plain olive-brown with shorter fins."
   },
   {
     "id": "beira-nothobranchius",
@@ -17037,7 +17109,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 1,
-    "lifeExpectancyMaxYears": 2
+    "lifeExpectancyMaxYears": 2,
+    "behavior": "A short-lived annual Nothobranchius (the Beira killifish) from coastal Mozambique; males aggressively defend territory from other males and must be housed one per tank; best as a pair or small harem in a dedicated species setup.",
+    "reproduction": "Annual egg-burier; pair spawns by pressing into peat substrate; eggs require sealed, moist peat storage for approximately 8–12 weeks before re-wetting triggers hatching.",
+    "dimorphism": "Males are colorful with ornamental fin extensions; females are plain olive-brown with shorter fins."
   },
   {
     "id": "red-chinned-panchax",
@@ -17062,7 +17137,10 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A surface-dwelling, non-annual killifish that should be kept in a group of 6 or more to feel confident; smaller groups are shy; mature males establish territories among the group and display with vivid red chins during courtship, though fights rarely cause serious injury.",
+    "reproduction": "Plant-spawner; eggs are deposited on fine-leaved plants or spawning mops and hatch in about 9 days; breeding can occur in a community tank with sufficient planting.",
+    "dimorphism": "Males develop a vivid red chin — especially prominent during courtship; females are less colorful overall and lack the bright chin marking."
   },
   {
     "id": "six-barred-panchax",
@@ -17091,7 +17169,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "reproduction": "Relatively easy to breed; the eggs are deposited among fine plants or mosses and incubate for about 12-14 days before the fry appear near the surface.",
-    "dimorphism": "Males are more colourful, longer-finned and larger than females."
+    "dimorphism": "Males are more colourful, longer-finned and larger than females.",
+    "behavior": "A larger, surface-oriented panchax that lives primarily at the waterline; male territorial displays are dramatic but rarely injure rivals; will eat any fish small enough to swallow — suitable tankmates must be of comparable size; a group of 5 or more reduces aggression between males."
   },
   {
     "id": "blue-panchax",
@@ -17117,7 +17196,10 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 6
+    "lifeExpectancyMaxYears": 6,
+    "behavior": "A hardy, adaptable surface killifish that lurks just below the waterline waiting to ambush insects and small fish; peaceful toward fish too large to eat, but highly predatory toward small tankmates and fry; moderately aggressive toward conspecific males; tolerates brackish conditions.",
+    "reproduction": "Plant-spawner and perennial breeder; eggs are scattered on fine-leaved plants or mops and removed for incubation; readily breeds in most conditions.",
+    "dimorphism": "Males display more vivid coloration and a distinct iridescent spot on the dorsal fin; females are duller with a rounder body profile."
   },
   {
     "id": "ceylon-killifish",
@@ -17142,7 +17224,10 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 6
+    "lifeExpectancyMaxYears": 6,
+    "behavior": "A surface-oriented Asian killifish from Sri Lanka; lurks just below the waterline and strikes at insects and small invertebrates; moderately aggressive toward own species — provide cover and space; peaceful toward dissimilar fish too large to swallow.",
+    "reproduction": "Plant-spawner; females lay 50–150 eggs in fine plants or mops over multiple spawning sessions; breeding presents few difficulties in soft, slightly acidic water.",
+    "dimorphism": "Males are more colorful with a more defined pattern; females are larger-bodied when gravid and somewhat plainer in coloration."
   },
   {
     "id": "two-spot-mystus",
@@ -17218,7 +17303,9 @@
     "description": "A spectacular lampeye killifish endemic to just two river systems in southwestern Cameroon. Males reach 6 cm and display striking iridescent eyes and vivid fins; females are considerably smaller at around 4 cm. Shy and easily outcompeted, it requires pristine, cool, soft-to-neutral water and a diet of live or frozen invertebrates. Rarely encountered in the trade.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "dimorphism": "Males grow to 6 cm and are more colorful with iridescent finnage; females are much smaller at around 4 cm."
+    "dimorphism": "Males grow to 6 cm and are more colorful with iridescent finnage; females are much smaller at around 4 cm.",
+    "behavior": "A peaceful, somewhat timid African lampeye killifish that does poorly when kept with boisterous or competitive species; best in a species tank or gentle community; males may spar briefly but rarely cause injury; group of 6 or more increases confidence.",
+    "reproduction": "Crevice spawner; eggs are laid in dense Java moss, spawning mops, or similar tight substrates rather than open water; a bare, dimly lit breeding tank with bound mops is effective."
   },
   {
     "id": "rio-pearlfish",
@@ -17324,7 +17411,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "reproduction": "A continuous spawner that lays eggs over several weeks, each attached to fine plants by a short thread.",
-    "dimorphism": "Mature males are more colourful with longer dorsal and anal fins, while females are deeper-bodied."
+    "dimorphism": "Mature males are more colourful with longer dorsal and anal fins, while females are deeper-bodied.",
+    "behavior": "A peaceful, active schooling rainbowfish that should be kept in a group of at least 6–8; dominant males display brilliant red fins when sparring in group, but fighting is harmless posturing; males in larger mixed-sex groups show the best color and most natural behavior."
   },
   {
     "id": "murray-river-rainbowfish",
@@ -17351,7 +17439,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "reproduction": "The pair spawns over several weeks, laying batches of eggs each day that are attached to plants and surfaces by a fine thread.",
-    "dimorphism": "Males are larger and more colourful and develop the genus's characteristic high back with maturity."
+    "dimorphism": "Males are larger and more colourful and develop the genus's characteristic high back with maturity.",
+    "behavior": "A peaceful, active Australian rainbowfish that thrives in groups of 6 or more; males display their best coloration when sparring harmlessly with one another; prefers slightly alkaline, cooler water reflecting its temperate river origin; suits a spacious planted tank with open swimming areas."
   },
   {
     "id": "sepik-rainbowfish",
@@ -17378,7 +17467,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "reproduction": "The pair spawns over several weeks, laying a few eggs each day that hatch in 7-12 days depending on temperature.",
-    "dimorphism": "Mature males are larger, brighter and deeper-bodied with elongated dorsal and anal fins."
+    "dimorphism": "Mature males are larger, brighter and deeper-bodied with elongated dorsal and anal fins.",
+    "behavior": "A peaceful, active schooling Melanotaenia from New Guinea; best kept in a group of 6 or more where males display vivid coloration while sparring harmlessly; well-suited to a planted community aquarium with open swimming space and similarly active, peaceful tankmates."
   },
   {
     "id": "goldie-river-rainbowfish",
@@ -17402,7 +17492,10 @@
     "priceRange": "$$$",
     "description": "A large, seldom-seen rainbowfish from swamps, backwaters, and rivers of southern New Guinea. Males develop impressive coloration with age. Requires warm, neutral to slightly alkaline water and a long tank with open swimming space. Peaceful with similarly sized fish; keep in groups of 6 or more.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A larger, active rainbowfish from New Guinea that needs plenty of open water and a good-sized group of 5 or more; males can be persistent in chasing females — a ratio of at least 2–3 females per male is important to distribute attention and reduce stress.",
+    "reproduction": "Egg-scatterer; the pair spawn among fine-leaved plants or mops, depositing sticky eggs that are removed for separate hatching; can be spawned as a pair or in a group.",
+    "dimorphism": "Mature males are much more vividly colored than females; in fully developed males the first dorsal fin overlaps the second dorsal fin — a reliable visual sexing character."
   },
   {
     "id": "blackbanded-rainbowfish",
@@ -17427,7 +17520,10 @@
     "priceRange": "$$",
     "description": "A medium-sized rainbowfish from tropical northern Australia, found in rainforest streams, lily lagoons, and slow-flowing coastal waterways. Males show dark banding along the body and vivid fin coloration. Prefers softer, slightly acidic water. Keep in groups of 6 or more in a well-planted tank; popular in Australian aquarium circles.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A peaceful, slender-bodied rainbowfish that is a strong and active schooler best kept in a group of 6 or more; prefers slow to moderate flow; males display their banded pattern to rivals in harmless sparring.",
+    "reproduction": "Egg-scatterer; eggs are deposited among fine plants or spawning mops with fine adhesive filaments and hatch in 7–10 days; eggs may be removed to a separate tank to prevent predation.",
+    "dimorphism": "Males are more vividly banded and colorful; females are plainer with a fuller body profile."
   },
   {
     "id": "western-rainbowfish",
@@ -17452,7 +17548,10 @@
     "priceRange": "$$",
     "description": "A robust rainbowfish from the Kimberley and Pilbara regions of northwestern Australia, tolerating a wide range of habitats from rivers and creeks to swamps and reservoirs. Males develop vivid coloration that takes over 12 months to fully mature. Active and boisterous; keep in groups of 6 or more alongside similarly sized fish. Requires a spacious, well-filtered tank.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A peaceful, active Australian rainbowfish well-suited to a spacious planted community; best in a group of 6 or more where males display their coloration to one another in harmless rival displays; tolerates a wide range of parameters but benefits from cooler temperatures.",
+    "reproduction": "Egg-scatterer; sticky eggs are deposited on fine plants or mops over several days; eggs hatch in approximately 7–10 days; standard Melanotaenia spawning technique applies.",
+    "dimorphism": "Males are more brightly colored with vivid fin markings; females are drabber and broader-bodied when gravid."
   },
   {
     "id": "emerald-rainbowfish",
@@ -17477,7 +17576,10 @@
     "priceRange": "$$$",
     "description": "A critically endangered rainbowfish endemic to Lake Wanam in Papua New Guinea, now virtually extinct in the wild due to invasive tilapia. Captive populations are maintained by enthusiasts and are the only source for the hobby. Males develop stunning emerald-green iridescence. Requires warm, alkaline water; will not thrive in soft or acidic conditions. A conservation priority species.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A peaceful, active schooling rainbowfish from the critically endangered Lake Wanam population; best in groups of 6 or more; males display vivid reddish-green coloration when sparring harmlessly with rivals.",
+    "reproduction": "Egg-scatterer; eggs are deposited in weedy areas or on spawning mops and hatch in 7–10 days; eggs may be collected to improve fry survival.",
+    "dimorphism": "Mature males are larger and more vibrant with reddish coloration on the breast and fin edges; females are plainer and fuller-bodied."
   },
   {
     "id": "bleher-rainbowfish",
@@ -17501,7 +17603,10 @@
     "priceRange": "$$$",
     "description": "An endangered rainbowfish endemic to Lake Holmes in West Papua, Indonesia. Males are impressively large and colorful, developing vivid fin extensions with age. Requires neutral to alkaline, moderately hard water. A specialist species seldom seen outside dedicated rainbowfish collections; keep in groups of 6 or more in a large, well-maintained aquarium.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A fast, slender-bodied rainbowfish from New Guinea that is unusually alert and interactive — individuals notice movement outside the tank and swim to the front; best kept in a group of 6 or more in a spacious setup with open swimming space.",
+    "reproduction": "Standard Melanotaeniid egg-scatterer; eggs are deposited on fine plants or mops and hatch in 7–10 days.",
+    "dimorphism": "Males are more colorful with brighter fin markings; females are fuller-bodied and plainer."
   },
   {
     "id": "paska-blue-eye",
@@ -17524,7 +17629,10 @@
     "priceRange": "$$$",
     "description": "A critically endangered micro blue-eye endemic to a few rainforest streams near Kiunga in Papua New Guinea's upper Fly River system. Males display ornate elongated fin rays and vivid markings. Extremely rare in the hobby; best kept as a species-only tank with live micro-foods. Requires stable, cool, neutral water and densely planted conditions.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "A peaceful, sociable nano rainbowfish that puts on an elaborate courtship display — males flutter fins and circle females persistently; best kept with a higher ratio of females to males (2–3 males to 8–10 females) to spread male attention and reduce female stress.",
+    "reproduction": "Egg-layer; pairs or groups scatter adhesive eggs on fine plants, moss, or mops; fry are tiny and initially require infusoria or commercially prepared micro-fry food.",
+    "dimorphism": "Males have greatly elongated first dorsal and anterior pelvic fin rays used in courtship display; females are plainer with transparent or pale fins."
   },
   {
     "id": "madagascar-rainbowfish",
@@ -17548,7 +17656,10 @@
     "priceRange": "$$$",
     "description": "An endangered rainbowfish endemic to the Mananjary River basin of eastern Madagascar, often confused in the trade with the related Bedotia madagascariensis. Males develop a characteristic red tail. Prefers cool, clean, alkaline water with moderate hardness; sensitive to pollution. Best kept in groups of 6 or more in a well-planted aquarium with good filtration.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A peaceful, active schooling rainbowfish best kept in groups of 6 or more; males may show brief territorial behavior toward rivals but remain non-destructive when outnumbered by females and given visual breaks; an excellent community species for a planted tank.",
+    "reproduction": "Easy to breed; egg-scatterer that spawns on fine plants or mops; eggs are sticky and hatch in approximately 7–10 days; fry are easy to raise on micro-foods.",
+    "dimorphism": "Males are more colorful with a pointed first dorsal fin and a distinctive red spot on the lower jaw (absent in related species); females are plainer and fuller-bodied when gravid."
   },
   {
     "id": "celebes-rainbowfish",
@@ -17574,7 +17685,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "reproduction": "The pair spawns over several weeks, laying small batches of eggs each day among fine plants.",
-    "dimorphism": "Males are the more colourful sex and develop beautiful extensions to the second dorsal and anal fins."
+    "dimorphism": "Males are the more colourful sex and develop beautiful extensions to the second dorsal and anal fins.",
+    "behavior": "A delicate, peaceful Sulawesi rainbowfish that requires pristine, hard, alkaline water reflecting its island-lake origin; best in groups of 6 or more; males develop striking lyre-like extensions on the dorsal and anal fins used in courtship displays; must not be kept with fin-nippers."
   },
   {
     "id": "softspine-rainbowfish",
@@ -17599,7 +17711,10 @@
     "priceRange": "$$$",
     "description": "A delicate rainbowfish from coastal wallum wetlands of southeastern Queensland and northern New South Wales, Australia. Males are notably larger and more colorful than females. Inhabits tannin-stained, acidic, slow-moving water with abundant vegetation — replicating these conditions in captivity is essential. Rarely seen outside Australian native fish enthusiast circles.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A peaceful, active Australian rainbowfish from soft, acidic coastal heathland streams; males are loosely territorial but their sparring is harmless; best in a group of 6 or more in a species or gentle community tank with soft, acidic water.",
+    "reproduction": "Egg-scatterer; eggs have adhesive filaments and attach to fine plants or mops; hatch in 7–10 days; maturity is reached at 9–12 months.",
+    "dimorphism": "Males are more vividly colored with brighter fin markings; females are plainer and fuller-bodied when gravid."
   },
   {
     "id": "cairns-rainbowfish",
@@ -17624,7 +17739,10 @@
     "priceRange": "$$$",
     "description": "An endangered rainbowfish endemic to a small number of fast-flowing rainforest streams in the Wet Tropics of northeastern Queensland, Australia. Monotypic — the sole species in its genus. Requires cool, well-oxygenated, neutral to slightly alkaline water with strong flow. Rarely available in the hobby; best suited to experienced keepers with appropriate setups.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A moderately demanding Australian rainbowfish that requires strong, clean flow simulating its natural rainforest creek habitat; best in a group of 6 or more with sheltered areas for rest between current runs; not recommended for beginners.",
+    "reproduction": "Egg-scatterer; eggs are deposited on plants or mops and hatch within approximately 7 days; standard Melanotaeniid technique.",
+    "dimorphism": "Males are more colorful with brighter patterning; females are plainer and broader-bodied when gravid."
   },
   {
     "id": "sailfin-molly",
@@ -17651,7 +17769,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "reproduction": "Livebearer; females give birth to 10–140 fry every 3–6 weeks. Males relentlessly pursue females — maintain at least 2 females per male.",
-    "dimorphism": "Males have a gonopodium and a large, long, sail-like dorsal fin, while females are larger and lack these features."
+    "dimorphism": "Males have a gonopodium and a large, long, sail-like dorsal fin, while females are larger and lack these features.",
+    "behavior": "Males spend most of their time erecting and displaying their large sailfin dorsal to rivals and courting females relentlessly — maintain a ratio of at least 2–3 females per male to prevent females from being stressed; tolerates hard, alkaline, and mildly brackish water well."
   },
   {
     "id": "yucatan-molly",
@@ -17677,7 +17796,9 @@
     "description": "The largest of the mollies, native to the Yucatan Peninsula. Males develop an enormous sail-like dorsal fin and reach 15 cm. More demanding than the common sailfin molly — requires warm, hard, alkaline water and a large tank. Provide plenty of algae and vegetable matter. Does not require salt but tolerates brackish conditions.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; females store sperm and can produce multiple broods from a single mating."
+    "reproduction": "Livebearer; females store sperm and can produce multiple broods from a single mating.",
+    "behavior": "Very similar in temperament to the sailfin molly but males carry the largest dorsal fin of any Poecilia species — nearly as tall as the fish is deep — used in elaborate rival displays and courtship; needs hard, alkaline water and a high-vegetable diet to show the best colors and condition.",
+    "dimorphism": "Males have an enormous sail-like dorsal fin and are noticeably more colorful; females are larger-bodied with a visibly rounded abdomen when gravid."
   },
   {
     "id": "mexican-molly",
@@ -17703,7 +17824,9 @@
     "description": "A hardy, widespread livebearer from rivers, springs, and estuaries of Mexico and Central America — the wild ancestor of many hybrid molly varieties sold in the hobby. Feeds primarily on detritus, algae, and plant matter. Peaceful and adaptable; tolerates a range of water conditions including brackish. Unique cave-adapted populations also exist.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; females give birth to 30–80 fry approximately 28 days after fertilization."
+    "reproduction": "Livebearer; females give birth to 30–80 fry approximately 28 days after fertilization.",
+    "behavior": "A hardy, adaptable livebearer from diverse habitats across Mexico and Central America, including cave-dwelling populations; males court females actively and persistently — keep multiple females per male; peaceful community fish for hard, alkaline setups.",
+    "dimorphism": "Males are smaller and more colorful with a modified anal fin (gonopodium) used for internal fertilization; females are larger and distinctly broader-bodied when gravid."
   },
   {
     "id": "amazon-molly",
