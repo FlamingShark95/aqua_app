@@ -13044,7 +13044,9 @@
     "description": "A fast-moving, surface-dwelling cyprinid endemic to the fast-flowing hill streams of Kerala in the Western Ghats, India. Feeds primarily on terrestrial and aquatic insects; readily accepts quality dried foods with live or frozen supplements. Vigorous and boisterous; develops a pecking order and is unsuitable for slow-moving or delicate tankmates. Keep in groups of five or more.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "A fast, active shoaling cyprinid of clear hill streams that is peaceful toward similar-sized fish; males compete vigorously for females and show their best colouration and nuptial tubercles in a group of six or more.",
+    "dimorphism": "Breeding males develop vivid orange colouration below the lateral line and nuptial tubercles on the snout; females are deeper-bodied and lack these markings."
   },
   {
     "id": "redtail-tinfoil-barb",
@@ -13070,7 +13072,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "adultSizeMinCm": 18,
-    "reproduction": "An egg scatterer with no parental care; not bred in home aquaria, though raised in aquaculture in its native range."
+    "behavior": "A large, peaceful shoaling barb best kept in a group of six or more; bold and active, it readily eats small fish and invertebrates that fit in its mouth so tankmates must be of comparable size.",
+    "reproduction": "Not bred in home aquaria; a large-river species requiring migratory spawning cues that cannot be reproduced in captivity.",
+    "dimorphism": "Females are noticeably rounder and fuller-bodied than males, especially when gravid."
   },
   {
     "id": "apollo-shark",
@@ -13095,7 +13099,9 @@
     "description": "A sleek, torpedo-shaped surface fish native to rivers of the Malay Peninsula, Indochina, and Indonesia. Reaches 30 cm in the wild but typically stays around 22 cm in aquaria. An accomplished jumper that demands a tightly-fitted lid and a large, open swimming space. Feeds primarily on surface insects, invertebrates, and small fish fry; keep only with robust tankmates too large to be eaten. Best kept in groups of three or more.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "lifeExpectancyYears": 8
+    "lifeExpectancyYears": 8,
+    "behavior": "A mid-water schooler that establishes a clear pecking order within the group; peaceful toward large tankmates but a frenzied surface feeder that can intimidate timid species — best housed with robust, similarly-sized fish in a well-covered tank.",
+    "reproduction": "Breeding is not documented in the home aquarium."
   },
   {
     "id": "pygmy-cory",
@@ -13239,7 +13245,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller that is more confident and active in a group of at least five; spends most of its time sifting the substrate for food.",
+    "reproduction": "Classic T-position spawner; condition breeders with live and frozen foods, then trigger spawning with a 50–70% water change using cooler water, keeping two males per female; females carry 2–4 eggs between their pelvic fins while the male fertilizes them before she deposits them on a smooth surface.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied when viewed from above, especially when gravid; males are slimmer."
   },
   {
     "id": "false-bandit-cory",
@@ -13265,7 +13274,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller that thrives in a group of at least six; far more confident and active in the presence of conspecifics, it spends its time sifting soft substrate for food.",
+    "reproduction": "Classic T-position spawner; condition with live and frozen foods, then trigger with a 50–70% cool water change using two males per female; the female holds 2–4 eggs between her pelvic fins while the male fertilizes them, then deposits the sticky eggs on a chosen surface.",
+    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "bandit-cory",
@@ -13292,7 +13304,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
-    "reproduction": "Eggs are normally deposited on the aquarium glass, with spawning triggered by water changes and a 2:1 male-to-female ratio.",
+    "behavior": "A peaceful, active community catfish that, unusually for a cory, is unafraid of bright light; best kept in a group of at least six where it is most confident and active.",
+    "reproduction": "Classic T-position spawner; trigger spawning with a 50–70% cool water change, keeping two males per female; the female carries 2–4 eggs between her pelvic fins for fertilization before attaching them to a surface.",
     "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
@@ -13317,7 +13330,10 @@
     "description": "A small, spotted corydoras from the Napo River drainage of eastern Ecuador and Loreto, Peru. A typical community corydoras with a calm temperament and modest space requirements. Accepts sinking pellets supplemented with small live or frozen foods. Keep in groups of 6 or more on a soft substrate. FishBase recognises this species as Gastrodermus napoensis.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A very peaceful bottom-dweller that is far more confident and active in a group of at least six; a good community fish with small tetras, rasboras, and dwarf cichlids that does not compete aggressively for food.",
+    "reproduction": "T-position spawner that deposits batches of 10–20 sticky eggs under leaves; spawning has been triggered by a 50% water change with RO water, which mimics the soft, cooler flood-season rains.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied when viewed from above; males in some populations have a prominent black blotch on the dorsal fin that females lack."
   },
   {
     "id": "loreto-cory",
@@ -13341,8 +13357,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "reproduction": "Spawns on the tank glass, typically in areas of higher flow, following the usual cory pattern of males pursuing females.",
-    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when full of eggs."
+    "behavior": "A very peaceful, gregarious bottom-dweller that is more confident and active in a group of at least six; a facultative air-breather capable of absorbing oxygen through its highly vascularised intestine if water oxygen levels fall.",
+    "reproduction": "T-position spawner; successful spawning has been triggered by gradually lowering the water level then refilling with cooler water to simulate onset of the rainy season.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "false-spotted-cory",
@@ -13368,7 +13385,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; more confident and active in conspecific company, it spends its time sifting soft substrate for small invertebrates.",
+    "reproduction": "T-position spawner typical of the genus; condition breeders with live and frozen foods and trigger spawning with cool water changes, keeping two males per female.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "tailspot-cory",
@@ -13393,8 +13413,9 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
     "adultSizeMinCm": 4.5,
-    "reproduction": "Eggs are normally deposited on the aquarium glass, with spawning triggered by a large, cooler, well-oxygenated water change.",
-    "dimorphism": "Females grow larger and are noticeably rounder and higher-bodied than males."
+    "behavior": "A peaceful, gregarious bottom-dweller that sifts substrate in search of food; best kept in a group of at least six where it is most active and confident.",
+    "reproduction": "T-position spawner; trigger with a 50–70% cool water change using two or more males per female; the female holds eggs between her pelvic fins while the male fertilizes them, then deposits them on a flat surface.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "flagtail-cory",
@@ -13419,7 +13440,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful bottom-dweller that shows its best behaviour in schools of at least six, delicately sifting through the substrate with sensitive barbels; requires a sandy substrate and good water quality to protect those barbels.",
+    "reproduction": "T-position spawner like other Corydoras; condition breeders with live and frozen foods and trigger spawning with cool water changes.",
+    "dimorphism": "Mature females are larger, rounder, and more robust than males, particularly when carrying eggs; males are more slender."
   },
   {
     "id": "false-network-cory",
@@ -13443,7 +13467,10 @@
     "description": "A reticulated corydoras from the Amazon River in Peru and Brazil, superficially resembling the network corydoras (C. reticulatus) but distinguished by a different pattern arrangement. A peaceful community fish that accepts most sinking foods. Keep in groups of 6 or more on soft sand. FishBase recognises this species as Brochis sodalis.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A very peaceful bottom-dweller that is far more confident and active in the company of at least six conspecifics; well-suited to a community of small characins, cyprinids, and dwarf cichlids.",
+    "reproduction": "T-position spawner; season spawners in nature, breeding during the wet season; condition with live and frozen foods and trigger with cool water changes, keeping two males per female.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males when viewed from above, and are often slightly larger."
   },
   {
     "id": "pulcher-cory",
