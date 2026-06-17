@@ -13826,7 +13826,8 @@
     "lifeExpectancyYears": 5,
     "adultSizeMinCm": 4,
     "reproduction": "Eggs are deposited on the glass, among fine-leaved plants or in spawning mops; the species is unusual for aggregating in midwater.",
-    "dimorphism": "Females grow larger and are noticeably broader and deeper-bodied than males."
+    "dimorphism": "Females grow larger and are noticeably broader and deeper-bodied than males.",
+    "behavior": "A peaceful, docile bottom-dweller that is more confident and active in a group of four to six or more; prefers calm, well-planted setups and avoids boisterous or large tankmates."
   },
   {
     "id": "blue-leopard-cory",
@@ -13851,7 +13852,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; unusually tolerant of cooler water and can be maintained in an unheated tank in a well-heated room.",
+    "reproduction": "T-position spawner; trigger with a 50–70% cool water change using two males per female; eggs are deposited on the aquarium glass, sand, or fine vegetation and hatch within a few days.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "ambiacus-cory",
@@ -13877,7 +13881,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller that keeps close to its own kind in tight clusters; best maintained in a group of at least six with good water quality and a sandy substrate to protect delicate barbels.",
+    "reproduction": "T-position spawner, though this lineage is noticeably harder to breed than many other Corydoras; some aquarists report that only dedicated species-only setups with very consistent water chemistry yield spawns.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "delphax-cory",
@@ -13902,7 +13909,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, curious bottom-dweller best kept in a group of five or more where it becomes more active and exploratory; enjoys rooting through leaf litter and sandy substrate.",
+    "reproduction": "T-position spawner; the female ingests sperm before releasing eggs into her pelvic fin basket for fertilization, then deposits the sticky eggs on a chosen surface.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "dwarf-aspidoras",
@@ -13930,7 +13940,8 @@
     "lifeExpectancyMaxYears": 5,
     "adultSizeMinCm": 3,
     "reproduction": "Spawns much like Corydoras, often induced by a large, much cooler water change, depositing its eggs on surfaces.",
-    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid."
+    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid.",
+    "behavior": "A highly social, active schooling catfish that thrives in groups of ten or more; more energetic and confident than most Corydoras, preferring faster water flow that mimics its native Araguaia river habitat."
   },
   {
     "id": "lako-aspidoras",
@@ -13954,7 +13965,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A peaceful, gregarious bottom-dweller related to Aspidoras pauciradiatus; best kept in a group of at least six in a well-planted tank with soft substrate and good oxygenation.",
+    "reproduction": "T-position spawner; eggs are semi-adhesive and deposited on plants, decor, or the aquarium walls; trigger spawning with a cool water change and live or frozen food conditioning.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "dwarf-scleromystax",
@@ -13979,7 +13993,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "Males are aggressively territorial with one another and cannot be maintained together in smaller aquaria; otherwise a peaceful community fish; keep one male with multiple females in a spacious tank with broken sight-lines.",
+    "reproduction": "Egg-spawner similar to Corydoras; the female rests on one pectoral fin and fans eggs into her pelvic fin basket for fertilization, then deposits them on flat surfaces or among vegetation.",
+    "dimorphism": "Males are more intensely patterned with longer, more elaborate pectoral and dorsal fins; females are plainer and rounder-bodied."
   },
   {
     "id": "giant-brochis",
@@ -14006,7 +14023,9 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
-    "dimorphism": "Adult females are noticeably rounder and higher-bodied and grow slightly larger than males."
+    "dimorphism": "Adult females are noticeably rounder and higher-bodied and grow slightly larger than males.",
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; a facultative air-breather that surfaces periodically; pectoral-fin spines can inflict a painful sting so handle with care.",
+    "reproduction": "Breeding is not well documented for this species specifically, but related Brochis and Corydoras spawn in a similar T-position fashion, with the female holding eggs between her pelvic fins for fertilization before depositing them near the water surface."
   },
   {
     "id": "hognosed-brochis",
@@ -14032,7 +14051,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; named for its elongated, downward-sloping snout which it uses to forage through substrate.",
+    "reproduction": "T-position spawner like other Brochis/Corydoras; condition breeders with live and frozen foods and trigger spawning with cool water changes.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "royal-whiptail",
@@ -14058,7 +14080,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A peaceful, undemanding Loricariid that rests on flat surfaces during the day and grazes algae and biofilm; pairs begin swimming together and cleaning spawning sites when ready to breed.",
+    "reproduction": "Egg-depositor; the pair spawns on the aquarium glass, broad leaves, or flat rock surfaces; the male alone guards and fans the egg cluster until hatching at around 7–8 days post-spawn, while the female plays no further role.",
+    "dimorphism": "Males develop prominent tufts of odontodes (bristly outgrowths) on the cheeks; females are plainer and noticeably fuller-bodied when gravid."
   },
   {
     "id": "giant-whiptail",
@@ -14084,7 +14109,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A peaceful, graceful Loricariid that perches on elevated surfaces and grazes algae; males spar head-to-head using cheek odontodes to establish territories and defend nest sites.",
+    "reproduction": "Egg-depositor; spawns a compact mass of 60–100 eggs on a clean, flat surface; the male covers and fans the clutch continuously until hatching at around 8 days, while the female leaves after spawning.",
+    "dimorphism": "Mature males develop pronounced tufts of odontodes on the sides of the head; females are plainer and broader-bodied when gravid."
   },
   {
     "id": "common-whiptail",
@@ -14110,7 +14138,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A largely inactive, peaceful Loricariid that rests among leaf litter and fine sand; tolerant of conspecifics outside of spawning, when males become territorial around their chosen cave.",
+    "reproduction": "Cave-spawner; the male selects and cleans a cave or crevice, the female deposits her eggs inside, and then the male assumes sole responsibility for guarding and fanning the eggs until they hatch.",
+    "dimorphism": "Mature males develop tufts of odontodes on the head and thickened anterior pectoral-fin rays; females are plainer and broader-bodied when gravid."
   },
   {
     "id": "striped-twig-catfish",
