@@ -15217,7 +15217,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A shy but sociable Synodontis that is most confident and active in a group of five or more; peaceful toward most tankmates but best matched with similarly-sized fish, as it will eat small fish that it can swallow.",
+    "reproduction": "Egg-scatterer in the wild that breeds during seasonal flooding; not bred in the home aquarium under normal conditions.",
+    "dimorphism": "Females are broader-bodied when gravid; the sexes are otherwise difficult to distinguish externally."
   },
   {
     "id": "brichard-synodontis",
@@ -15242,7 +15245,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A peaceful, fast-water Synodontis that requires strong flow and high oxygenation; tolerant of conspecifics and best kept with other species that appreciate similar conditions.",
+    "reproduction": "Egg-scatterer in the wild; not bred in home aquaria — commercial production relies on hormone injections in Eastern Europe.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "lucipinnis-synodontis",
@@ -15266,7 +15272,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A social, more diurnal Tanganyikan Synodontis that is more active and visible than many relatives; peaceful and a good fit for Lake Tanganyika communities; males court females by persistently tickling the female's belly with barbels.",
+    "reproduction": "Egg-scatterer; can be spawned in aquaria over caves and gravel using the natural courtship approach of persistent barbel stimulation; has been successfully bred by hobbyists.",
+    "dimorphism": "Females are rounder-bellied and more robust; males are slimmer."
   },
   {
     "id": "malawi-synodontis",
@@ -15293,7 +15302,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "reproduction": "Breeding is not documented in aquaria; it is suspected to be a nocturnal egg scatterer.",
-    "dimorphism": "Mature females are plumper, while males have a higher, more pointed dorsal fin."
+    "dimorphism": "Mature females are plumper, while males have a higher, more pointed dorsal fin.",
+    "behavior": "The only Synodontis species endemic to Lake Malawi; a shy, social species that is more active and confident in groups of at least four; moves among rocks at night while remaining hidden by day."
   },
   {
     "id": "pearl-synodontis",
@@ -15318,7 +15328,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A solitary, deep-water Tanganyikan species that can become territorial and aggressive toward conspecifics in smaller aquaria; once settled it may cruise the tank at any time of day and can become hand-tame.",
+    "reproduction": "Not bred in home aquaria under natural conditions; commercial production in Eastern Europe uses hormone injections; reportedly produced as hybrids in some cases.",
+    "dimorphism": "Females are broader-bodied when gravid; males may be slimmer."
   },
   {
     "id": "onespot-synodontis",
@@ -15343,7 +15356,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "More diurnal than many Synodontis; may become territorial toward conspecifics and other Synodontis as it matures — best kept singly or with plenty of visual breaks in a large tank.",
+    "reproduction": "Not bred in home aquaria; an egg-scatterer in the wild that forms distinct pairs but shows no parental care.",
+    "dimorphism": "Mature females are broader-bodied, particularly when viewed from above; males have a more pointed genital papilla."
   },
   {
     "id": "polli-synodontis",
@@ -15367,7 +15383,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A secretive Tanganyikan species that prefers dim lighting and muddy-bottomed habitats; housed in a rocky Tanganyika biotope where it hides by day and forages at night.",
+    "reproduction": "Oviparous egg-scatterer with distinct pairing; spawning intervals of several weeks required between consecutive events; has been bred in aquaria with appropriate Tanganyikan water conditions.",
+    "dimorphism": "Females are broader-bodied when gravid; males may be slimmer."
   },
   {
     "id": "african-glass-catfish",
@@ -15392,7 +15411,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A diurnal, obligate schooling catfish that must be kept in a group of at least six; the school drifts actively up and down the tank in full view, making this one of the most visible and active African catfish for a community aquarium.",
+    "reproduction": "Not bred in the home aquarium; an egg-scatterer in the wild that likely spawns during seasonal floods.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "false-glass-catfish",
@@ -15418,7 +15440,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A diurnal, active schooling catfish that drifts in tight groups up and down the midwater in full view; best kept in a group of at least six with good flow and open swimming space mixed with dense planting.",
+    "reproduction": "Egg-scatterer; the pair spawn in the early morning among fine-leaved plants, depositing up to 100 white eggs that hatch within about 72 hours; a breeding account exists in the hobby.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "giraffe-catfish",
@@ -15444,7 +15469,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A gentle, curious bottom-dweller that constantly sifts substrate for food; peaceful and easily intimidated, so it must not be kept with aggressive species — ideal companions are calm African barbs and non-aggressive Synodontis.",
+    "reproduction": "Not documented in home aquaria; wild fish undertake seasonal migrations linked to reproduction.",
+    "dimorphism": "Females are expected to be broader-bodied when gravid; no reliable external sexing characters are documented."
   },
   {
     "id": "walking-catfish",
@@ -15499,7 +15527,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A shy, mostly nocturnal bagrid that hides among driftwood and roots by day; peaceful toward fish too large to swallow, but will eat small tankmates at night.",
+    "reproduction": "A seasonal spawner that is triggered by environmental changes; not documented to have been bred in home aquaria under typical conditions.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "asian-butter-catfish",
@@ -15524,7 +15555,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A shy, mostly nocturnal predator that hides under cover during the day; peaceful toward fish too large to swallow, but possesses sharp teeth and will eat anything it can catch after dark — stock only with fish of comparable or larger size.",
+    "reproduction": "Induced spawning is documented commercially, though hobbyist-level breeding information is limited; high cannibalism among larvae is the primary challenge in rearing.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "moth-catfish",
@@ -15578,7 +15612,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "reproduction": "Males build floating bubble nests; females deposit eggs inside. Males aggressively defend the nest until eggs hatch.",
-    "dimorphism": "In males the leading pectoral-fin ray is thickened and orange to yellow in colour."
+    "dimorphism": "In males the leading pectoral-fin ray is thickened and orange to yellow in colour.",
+    "behavior": "A peaceful, gregarious armored catfish that is bolder and more active in groups; spends much of its time foraging along the bottom with its barbels; capable of breathing atmospheric air, allowing it to tolerate poorly oxygenated water; males become significantly more territorial when ready to build a nest."
   },
   {
     "id": "cascarudo",
@@ -15604,7 +15639,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A hardy, adaptable armored catfish tolerant of poor water conditions; primarily a nocturnal forager that roots through the substrate; males aggressively defend their large floating bubble nests during breeding season.",
+    "reproduction": "Males construct dome-shaped floating bubble nests of plant material and oxygen-rich foam at the water surface; females deposit up to 6,000 eggs inside, which the male fertilizes and guards; fry become independent shortly after hatching.",
+    "dimorphism": "Males develop thickened, reddened pectoral spines used in nest defense and combat with rivals; females are broader-bodied when gravid."
   },
   {
     "id": "porthole-catfish",
@@ -15632,7 +15670,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "reproduction": "Reportedly a bubble-nester, though some accounts describe eggs laid in pits excavated from the substrate.",
-    "dimorphism": "The leading pectoral-fin rays are slightly thickened in males."
+    "dimorphism": "The leading pectoral-fin rays are slightly thickened in males.",
+    "behavior": "A peaceful, sociable callichthyid that actively swims at all levels rather than remaining strictly benthic; most active at twilight and after dark; becomes more confident and visible in groups of 6 or more; can be boisterous at feeding time."
   },
   {
     "id": "flagtail-porthole-catfish",
@@ -15659,7 +15698,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, active schooler that routinely swims in the midwater — atypical for a callichthyid; most active at twilight and after dark; best kept in a group of at least 5, as isolated or small groups become skittish.",
+    "reproduction": "Rarely bred in the home aquarium; the pair spawn in a surface bubblenest similar to related hoplos, though occasional reports of substrate pit-spawning also exist; no parental care after spawning.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "asian-stinging-catfish",
@@ -15737,7 +15779,10 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 20,
-    "lifeExpectancyMaxYears": 30
+    "lifeExpectancyMaxYears": 30,
+    "behavior": "A solitary, ambush predator that remains largely inactive by day and hunts nocturnally using its long barbels; highly territorial toward conspecifics; one of the most voracious of all Asian predatory catfish — suitable tankmates are limited to fish too large to be swallowed whole.",
+    "reproduction": "Seasonal spawner linked to monsoon flooding; not bred in home aquaria; reproductive behavior in captivity is minimally documented.",
+    "dimorphism": "Females are typically broader-bodied; no reliable external sexing characters are documented in the hobby."
   },
   {
     "id": "blue-botia",
@@ -15766,7 +15811,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 20,
     "reproduction": "Not bred by private aquarists; it is a seasonal migratory spawner in nature and commercial stock is produced using hormones.",
-    "dimorphism": "Sexually mature females are fuller-bodied and grow a little larger than males."
+    "dimorphism": "Sexually mature females are fuller-bodied and grow a little larger than males.",
+    "behavior": "A large, powerful loach that must be kept in a group of 5 or more to distribute aggression; younger fish are more visible, becoming increasingly reclusive with age; can dominate the bottom of a tank and bully other benthic species — best matched with robust tankmates of similar size; mainly active at dawn and after dark."
   },
   {
     "id": "redfin-botia",
@@ -15795,7 +15841,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "reproduction": "No reports of breeding in private aquaria, and unlike some relatives it is not commercially hormone-farmed.",
-    "dimorphism": "Sexually mature females are fuller-bodied and grow a little larger than males."
+    "dimorphism": "Sexually mature females are fuller-bodied and grow a little larger than males.",
+    "behavior": "An active, curious loach best kept in groups of 5 or more; predominantly active at dawn and dusk; enjoys exploring every corner of the tank, squeezing into crevices and narrow gaps; less aggressively territorial than some Yasuhikotakia relatives but still requires ample hiding spots to feel secure."
   },
   {
     "id": "blacklined-loach",
@@ -15822,7 +15869,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "A peaceful, sociable loach that thrives in groups of 5 or more; most active during the evenings and under dim lighting; appreciates strong, oxygenated flow reflecting its hillstream origin; forages actively along the substrate and around decor.",
+    "reproduction": "Not documented to have been bred in the home aquarium; breeding mode in the wild is not well known; commercially offered fish are thought to be farm-raised.",
+    "dimorphism": "Juveniles of both sexes look alike; mature males may develop more complex flank patterning; females are believed to be broader-bodied when gravid."
   },
   {
     "id": "green-tiger-loach",
@@ -15849,7 +15899,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A large, semi-aggressive loach that must be kept singly or in a group of 5 or more in a spacious tank to allow a stable hierarchy to form; produces audible clicking sounds during social interactions; unsuitable for peaceful community tanks or small-bodied tankmates.",
+    "reproduction": "Not bred in home aquaria; a migratory egg-scatterer in the wild whose spawning is tied to seasonal environmental cues that are difficult to replicate in captivity.",
+    "dimorphism": "Mature females are rounder in the abdomen; otherwise the sexes are difficult to distinguish externally."
   },
   {
     "id": "redtail-tiger-botia",
@@ -15876,7 +15929,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A large, territorial Syncrossus that must be kept singly or in a group of 5 or more in a spacious tank with plenty of visual breaks to diffuse aggression; boisterous at feeding time; should not be kept with timid or similarly-shaped species that it will bully.",
+    "reproduction": "Not bred in home aquaria; a seasonal egg-scatterer in the wild; commercial supply relies on hormone-induced farm production.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "queen-loach",
@@ -15905,7 +15961,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 15,
     "reproduction": "Not bred by hobbyists, as with most botiid loaches, though it is produced commercially using hormones.",
-    "dimorphism": "Sexually mature females are normally fuller-bodied than males."
+    "dimorphism": "Sexually mature females are normally fuller-bodied than males.",
+    "behavior": "A social loach that requires a group of at least 5–6 to thrive; becomes withdrawn or aggressive when kept alone; exhibits the characteristic 'loachy dance' — frenzied group swimming triggered by new food, water changes, or new arrivals; shy of bright light and most active toward dusk."
   },
   {
     "id": "golden-zebra-loach",
@@ -15934,7 +15991,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 15,
     "reproduction": "Not known to have been bred by hobbyists; commercial stock is produced using hormones, and hybrids have appeared on the market.",
-    "dimorphism": "Females are fuller-bodied with a rounded snout, while males have an elongated snout with noticeably fleshier lips."
+    "dimorphism": "Females are fuller-bodied with a rounded snout, while males have an elongated snout with noticeably fleshier lips.",
+    "behavior": "A highly active, social loach that is almost constantly in motion, exploring the substrate and midwater; best in a school of 6 or more, within which the group forms a hierarchy and regularly races in a friendly competition for the lead position; may lie on its side to rest — this is normal resting behavior."
   },
   {
     "id": "ladderback-loach",
@@ -15961,7 +16019,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A social, active loach that should be kept in a group; moves constantly across the substrate, with each individual identifiable by its unique ladder-patterned markings; the group establishes a dominance hierarchy and settles most disputes through display rather than combat.",
+    "reproduction": "Not documented in home aquaria; a seasonal egg-scatterer in the wild.",
+    "dimorphism": "Females are typically broader-bodied when gravid; otherwise difficult to sex externally."
   },
   {
     "id": "black-kuhli-loach",
@@ -15990,7 +16051,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "reproduction": "Rarely bred in aquaria, with at least one uncontrolled account of fry simply turning up among the substrate.",
-    "dimorphism": "Females are typically heavier-bodied and a little larger, while in mature males the first pectoral-fin ray is branched and thickened."
+    "dimorphism": "Females are typically heavier-bodied and a little larger, while in mature males the first pectoral-fin ray is branched and thickened.",
+    "behavior": "A shy, eel-like nocturnal loach that spends daylight hours buried in substrate or tucked behind decor; most active after dark when it scurries along the bottom foraging; more confident in groups of 4 or more; may lie on its side to rest — this is normal behavior, not a sign of illness."
   },
   {
     "id": "giant-kuhli-loach",
@@ -16019,7 +16081,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "reproduction": "Breeding is essentially unrecorded in the aquarium hobby.",
-    "dimorphism": "Females are heavier-bodied and a little larger, while in mature males the first pectoral-fin ray is branched and thickened."
+    "dimorphism": "Females are heavier-bodied and a little larger, while in mature males the first pectoral-fin ray is branched and thickened.",
+    "behavior": "A larger version of the classic kuhli loach with the same eel-like body and peaceful temperament; shy and largely nocturnal, hiding during the day; most active after dark and in groups of 6 or more, where individuals often lie draped across one another in shared cover."
   },
   {
     "id": "shelford-kuhli-loach",
@@ -16046,7 +16109,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "A gregarious, nocturnal Pangio that hides among substrate and leaf litter by day; most active at night when it forages along the bottom using its barbels; significantly more confident and visible in groups of 5 or more.",
+    "reproduction": "Not documented in home aquaria; presumed to be a seasonal spawner in nature, likely with egg-scattering in leaf litter.",
+    "dimorphism": "Mature females are heavier-bodied and slightly larger than males; adult males have a visibly branched and thickened first pectoral-fin ray, a reliable sexing character."
   },
   {
     "id": "halfbanded-kuhli-loach",
@@ -16073,7 +16139,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "A peaceful, highly social eel-like loach that spends daylight hours hidden among plants, driftwood, and soft substrate; most active at night; significantly more confident in groups of 6 or more, with individuals regularly weaving around one another.",
+    "reproduction": "An egg-scatterer in the wild; rarely bred in home aquaria — specialized conditions are required and breeding accounts are uncommon.",
+    "dimorphism": "Females are slightly larger and heavier-bodied than males; males have a thickened first pectoral-fin ray."
   },
   {
     "id": "guntea-loach",
@@ -16100,7 +16169,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "A peaceful, adaptable loach that tolerates a wide range of water conditions and is one of the most forgiving loaches for community aquaria; best kept in groups of 4 or more; digs gently in soft substrate while foraging.",
+    "reproduction": "Oviparous egg-scatterer; captive breeding has been documented and the species is considered relatively straightforward to reproduce compared with many loaches.",
+    "dimorphism": "Males have an osseous spine on the pectoral fin; females are slightly larger and broader-bodied."
   },
   {
     "id": "zipper-loach",
@@ -16127,7 +16199,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "A peaceful bottom-dweller that rests on the substrate between foraging bouts; safe with other peaceful species; prefers moderate flow and a fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Hormone-induced captive breeding (using ovaprim) has been documented in research; natural home-aquarium breeding without hormonal assistance is not well reported.",
+    "dimorphism": "Females are noticeably stouter and heavier-bodied than males."
   },
   {
     "id": "sumo-loach",
@@ -16153,7 +16228,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A territorial Schistura best kept singly, as a compatible pair, or in a group of 10 or more to prevent targeted bullying; unsuitable for community tanks with slow-moving or long-finned species; requires strong flow, spotless water, and plenty of rocky hiding spots.",
+    "reproduction": "Not bred in home aquaria; courtship behavior has been observed in aquaria but spawning has not been achieved.",
+    "dimorphism": "Mature males develop noticeably enlarged cheeks and mouthparts, most visible from above or head-on; females are slightly thicker-bodied, especially when gravid."
   },
   {
     "id": "reticulated-hillstream-loach",
@@ -16182,7 +16260,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "reproduction": "Among the easiest loaches to breed in aquaria; the eggs develop tucked away in crevices between rounded river gravel.",
-    "dimorphism": "Males have a squarer snout and rows of soft raised tubercles on the first few pectoral-fin rays, while females are broader-bodied with the snout running almost continuous with the pectoral fins."
+    "dimorphism": "Males have a squarer snout and rows of soft raised tubercles on the first few pectoral-fin rays, while females are broader-bodied with the snout running almost continuous with the pectoral fins.",
+    "behavior": "An active, largely diurnal hillstream specialist that is usually seen clinging to the front glass or smooth rock faces using its sucker-like pectoral and pelvic fins; peaceful toward most tankmates but males may display mild territorial behavior toward one another; groups of 3 or more often graze in synchrony."
   },
   {
     "id": "spotted-borneo-loach",
@@ -16208,7 +16287,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "An obligate hillstream loach that clings to rocks in swift, riffle-zone currents using sucker-like fins; faces into the current and constantly grazes on biofilm; peaceful but requires extremely well-oxygenated, clear, fast-moving water — cannot tolerate stagnant or warm conditions.",
+    "reproduction": "Spawns over coarse gravel in the wild, with eggs incubating between pebbles; not bred in home aquaria; the only reported Gastromyzon breeding observations were published by a German hobbyist in 2001.",
+    "dimorphism": "Males have a large glandular scale at the base of the ventral fin; females are slightly larger overall."
   },
   {
     "id": "chinese-butterfly-loach",
@@ -16233,7 +16315,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A social hillstream loach that thrives in groups of 3 or more; highly active, clinging to rocks and glass in strong flow; males perform an elaborate courtship 'dance' around the female and can engage in mild territorial disputes over prime grazing spots.",
+    "reproduction": "One of the few hillstream loaches successfully bred in home aquaria; the male prepares a small substrate pit on a flat rock, the female deposits eggs which the male fertilizes and covers with substrate; fry emerge in approximately 2 weeks.",
+    "dimorphism": "Mature males develop small tubercles on the head and have less distinctive markings; females are slightly larger with a fuller body profile."
   },
   {
     "id": "panda-hillstream-loach",
@@ -16259,7 +16344,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "A peaceful, sociable hillstream loach best kept in groups of 4 or more; competes amicably with group members for the best grazing spots; requires a dedicated hillstream setup with strong flow, high oxygenation, and rocks well colonized by algae and biofilm.",
+    "reproduction": "Not bred in captivity; simulating cool rainfall with very soft water is thought to stimulate spawning; females are believed to deposit eggs on or in the substrate.",
+    "dimorphism": "The sexes are barely distinguishable, especially in juveniles; adult females are slightly larger and more heavily built than males."
   },
   {
     "id": "saddled-hillstream-loach",
