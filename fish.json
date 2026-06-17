@@ -14509,7 +14509,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 20
+    "lifeExpectancyMaxYears": 20,
+    "behavior": "Unusually active for a pleco — often seen mid-water or even swimming near the surface during the day rather than hiding; may sometimes hold air in its swim bladder and use it to modulate buoyancy, which is considered normal.",
+    "reproduction": "Not reliably bred in home aquaria; unconfirmed reports exist of breeding in large outdoor ponds, but no consistent captive-spawning accounts are established.",
+    "dimorphism": "Males develop denser odontodes on the head and pectoral spines; females are broader-bodied when gravid."
   },
   {
     "id": "peckoltia-vittata-pleco",
@@ -14534,7 +14537,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A peaceful, relatively small pleco that tolerates other species well; mature males are territorial only toward other males of the same genus — keep one male with several females to avoid confrontations.",
+    "reproduction": "Cave-spawner; the male defends and fans the egg clutch until the fry hatch; yields 20+ fry per spawn and is one of the more accessible Peckoltia to breed.",
+    "dimorphism": "Males develop odontodes on the head and pectoral spines, and odontode re-growth after they are shed signals maturity; females are broader-bodied."
   },
   {
     "id": "sabaji-pleco",
@@ -14560,7 +14566,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A peaceful pleco that tolerates other species; mature males are territorial with conspecific males so keep only one male per tank; prefers caves placed in turbulent flow for spawning.",
+    "reproduction": "Cave-spawner; the female enters the cave at the male's coaxing and deposits her eggs; the male guards and fans the clutch until hatching.",
+    "dimorphism": "Males develop prominent odontodes on the head and pectoral spines upon maturity; females are broader-bodied when gravid."
   },
   {
     "id": "starlight-bristlenose-pleco",
@@ -14588,7 +14597,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "reproduction": "A cave spawner with the male responsible for brood care, guarding and fanning the eggs inside the cave.",
-    "dimorphism": "Adult males develop fleshy head tentacles plus odontodes on the pectoral fins and gill covers, all lacking in females."
+    "dimorphism": "Adult males develop fleshy head tentacles plus odontodes on the pectoral fins and gill covers, all lacking in females.",
+    "behavior": "A peaceful, mostly nocturnal bristlenose that grazes algae and biofilm; males are territorial over caves and will spar with rival males, but are otherwise undemanding and compatible with most community fish; matures slowly — at least two to three years."
   },
   {
     "id": "medusa-pleco",
@@ -14613,7 +14623,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A secretive, cave-dwelling pleco that requires very well-oxygenated, slightly acidic water; shy unless each fish has its own refuges as it will quarrel with tankmates over caves; more carnivorous than most Ancistrus and needs regular protein-rich foods.",
+    "reproduction": "Cave-spawner like other Ancistrus; the male selects and defends a cave, enticing females inside to deposit eggs, which he guards and fans until hatching.",
+    "dimorphism": "Males develop the characteristic bushy tentacles on the snout; females may have minimal or no tentacle growth and are broader-bodied."
   },
   {
     "id": "amazon-sailfin-pleco",
@@ -14639,7 +14652,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "lifeExpectancyMaxYears": 20
+    "lifeExpectancyMaxYears": 20,
+    "behavior": "A peaceful, omnivorous generalist that becomes territorial toward conspecifics and other large plecos as it matures; a heavy grazer and waste-producer that requires robust filtration and has established invasive wild populations in warm regions worldwide.",
+    "reproduction": "Not documented in home aquaria; in the wild it is a burrow-nesting species where the male excavates and guards a mudbank burrow until the fry emerge.",
+    "dimorphism": "Females are broader-bodied; males develop more prominent odontodes on the head and pectoral spines."
   },
   {
     "id": "ripsaw-catfish",
@@ -14666,7 +14682,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 20,
     "lifeExpectancyMaxYears": 30,
-    "reproduction": "Not achieved in home aquaria; this large doradid is not known to have been bred in captivity."
+    "reproduction": "Not achieved in home aquaria; this large doradid is not known to have been bred in captivity.",
+    "behavior": "A gentle giant that is peaceful toward tankmates it cannot swallow; digs and sifts substrate like an oversized Corydoras and is easily tamed; best kept in groups as it is more confident and active with conspecifics."
   },
   {
     "id": "mother-of-snails-catfish",
@@ -14692,7 +14709,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 20,
-    "lifeExpectancyMaxYears": 30
+    "lifeExpectancyMaxYears": 30,
+    "behavior": "A gentle, mostly nocturnal Doradid that hides among roots and wood during the day; peaceful toward tankmates it cannot swallow, it earns its name by consuming hard-shelled prey such as large snails and molluscs with ease.",
+    "reproduction": "Not bred in captivity; undertakes seasonal migratory spawning runs in the wild that cannot be reproduced in aquaria.",
+    "dimorphism": "Females are broader-bodied; specific external differences between sexes are not well-documented in the hobby."
   },
   {
     "id": "chocolate-talking-catfish",
@@ -14718,7 +14738,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A nocturnal, shoaling Doradid that hides by day and forages at night; produces audible sounds by stridulating its pectoral spines; best kept in groups of four to six where it is most active and confident.",
+    "reproduction": "Forms pair bonds; both parents excavate a shallow pit into which eggs are deposited and guarded; incubation is approximately 4–5 days.",
+    "dimorphism": "Females are broader-bodied when gravid; males are generally slimmer."
   },
   {
     "id": "spiny-talking-catfish",
@@ -14746,7 +14769,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "reproduction": "Little is documented, though related talking catfish form pair bonds and excavate breeding pits; success in home aquaria is unclear.",
-    "dimorphism": "Mature females tend to be noticeably fuller-bodied than males."
+    "dimorphism": "Mature females tend to be noticeably fuller-bodied than males.",
+    "behavior": "A nocturnal, solitary Doradid that hides in roots and wood during the day, emerging at night to forage; produces audible sounds through pectoral-spine stridulation and is reportedly capable of producing toxic skin secretions."
   },
   {
     "id": "hancock-catfish",
@@ -14770,7 +14794,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A secretive, strictly nocturnal Doradid that rarely emerges during daylight; peaceful toward comparably-sized tankmates; produces audible sounds by stridulating its pectoral spines, giving rise to the 'talking catfish' name.",
+    "reproduction": "Not documented in home aquaria; likely a seasonal spawner like related Platydoras species.",
+    "dimorphism": "Females are broader-bodied when gravid; otherwise the sexes are difficult to distinguish externally."
   },
   {
     "id": "jaguar-catfish",
@@ -14796,7 +14823,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A shy, nocturnal species that hides among roots and wood by day; peaceful toward large tankmates but will eat small fish in darkness; more settled in a small group where it is more active and confident.",
+    "reproduction": "Not bred in home aquaria; fertilisation is internal — males possess a highly modified anal fin used as an intromittent organ, and the female stores sperm for later fertilisation.",
+    "dimorphism": "Males have a highly modified, elongated anal fin used for internal fertilisation; females are plain-finned and broader-bodied."
   },
   {
     "id": "zamora-catfish",
