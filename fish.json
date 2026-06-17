@@ -14169,7 +14169,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "reproduction": "Spawns at night, the female attaching eggs to a vertical surface (usually the tank glass), which the male then guards and fans until they hatch in about 6-10 days.",
-    "dimorphism": "Mature males develop a broader snout bearing rows of odontodes, which are absent in females."
+    "dimorphism": "Mature males develop a broader snout bearing rows of odontodes, which are absent in females.",
+    "behavior": "A very peaceful, cryptic catfish that spends most of its time motionless on driftwood or the front glass, blending in perfectly; sensitive to poor water quality and best kept with other calm, non-boisterous species in a well-planted tank."
   },
   {
     "id": "flounder-whiptail",
@@ -14194,7 +14195,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A cryptic, nocturnal bottom-dweller that buries itself in fine sand during the day, emerging at night to hunt; loathes being disturbed from its sandy sanctuary and shuffles rapidly sideways to rebury itself if threatened.",
+    "reproduction": "A paternal lip-brooder; the male carries the fertilized egg mass attached to his labial barbels for 12–14 days, after which fry hatch with a large yolk sac that is absorbed over the following 48 hours.",
+    "dimorphism": "Males develop more elaborate labial barbels used for brooding; females are broader-bodied."
   },
   {
     "id": "royal-pleco",
@@ -14222,7 +14226,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 20,
     "reproduction": "A difficult cavity spawner triggered by simulating the rainy season with cooler, softer water; a bonded pair is needed and the female lays her eggs in a sheltered spot.",
-    "dimorphism": "Hard to sex reliably, though mature males are reported to have a more pointed genital papilla."
+    "dimorphism": "Hard to sex reliably, though mature males are reported to have a more pointed genital papilla.",
+    "behavior": "A secretive, mostly nocturnal wood-rasper that rests in driftwood refuges during the day; territorial toward conspecifics and similarly shaped plecos so one per tank is the rule; a heavy feeder that produces copious waste requiring robust filtration."
   },
   {
     "id": "blue-eyed-pleco",
@@ -14248,7 +14253,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 20
+    "lifeExpectancyMaxYears": 20,
+    "behavior": "A shy, mostly nocturnal wood-rasper that hides among driftwood by day and can be territorial toward conspecifics and other large Loricariids; best kept singly in a tank with an abundance of driftwood which forms the bulk of its diet.",
+    "reproduction": "Not yet documented in home aquaria; it is expected to spawn like other Panaque, with the male cleaning a tube or hollow in driftwood where the female deposits eggs and the male guards and fans the clutch until hatching.",
+    "dimorphism": "Males develop prominent odontodes on the snout and pectoral spines; females are broader-bodied when gravid."
   },
   {
     "id": "titanic-pleco",
@@ -14272,7 +14280,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "lifeExpectancyMaxYears": 25
+    "lifeExpectancyMaxYears": 25,
+    "behavior": "A large, mostly nocturnal wood-rasper that is shy under bright lighting and territorial toward conspecifics; requires vast quantities of driftwood as a dietary staple and produces heavy waste demanding high-capacity filtration.",
+    "reproduction": "Breeding is not documented in the home aquarium; expected to follow the Panaque pattern of the male cleaning a driftwood hollow, female depositing eggs, and male guarding the clutch.",
+    "dimorphism": "Males develop thicker odontodes on the snout and pectoral spines; females are broader-bodied."
   },
   {
     "id": "flash-pleco",
@@ -14298,7 +14309,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A peaceful, mostly nocturnal wood-rasping pleco that grazes biofilm and wood surfaces; males can be mildly territorial around caves but are otherwise tolerant of tankmates occupying different zones.",
+    "reproduction": "Cave-spawner; the female lays 50–70 eggs in a hollow or cave and the male guards and fans the clutch continuously, abstaining from food until the eggs hatch after 6–7 days.",
+    "dimorphism": "Males develop denser odontodes on the head and pectoral spines; females are broader-bodied."
   },
   {
     "id": "cactus-pleco",
@@ -14323,7 +14337,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A solitary, territorial pleco that vigorously defends its hiding spot and becomes increasingly aggressive toward its own kind and similarly shaped plecos as it matures; provide ample caves and driftwood so each fish has an established refuge.",
+    "reproduction": "Cave-spawner; the female deposits eggs in a cave or hollow, which the male fertilizes and guards until hatching; has been bred in aquaria though detailed captive spawning accounts are limited.",
+    "dimorphism": "Males develop more prominent odontodes on the head and pectoral spines; females are broader-bodied when gravid."
   },
   {
     "id": "spiny-monster-pleco",
@@ -14349,7 +14366,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "lifeExpectancyMaxYears": 15
+    "lifeExpectancyMaxYears": 15,
+    "behavior": "A large, territorial pleco that becomes increasingly aggressive toward conspecifics and similarly shaped plecos as it grows; best kept singly or as a male-female pair in a spacious tank with multiple well-secured caves.",
+    "reproduction": "Cave-spawner; the female enters the cave tail-first after displacing the male, deposits her eggs, and the male guards and fans the clutch; breeding in captivity has been documented but is considered challenging.",
+    "dimorphism": "Males develop denser and more prominent odontodes on the head and pectoral spines; females are broader-bodied when gravid."
   },
   {
     "id": "joselima-pleco",
@@ -14375,7 +14395,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "lifeExpectancyMaxYears": 12
+    "lifeExpectancyMaxYears": 12,
+    "behavior": "A active, reophilic pleco from fast-flowing Tapajós rapids that requires highly oxygenated water with strong flow; tolerant of other species but may quarrel with similarly shaped plecos over caves, so provide multiple hiding spots.",
+    "reproduction": "Breeding in the home aquarium is not well documented; expected to be a cave-spawner with male parental care, consistent with related Leporacanthicus species.",
+    "dimorphism": "Males develop more prominent odontodes on the snout and pectoral spines; females are broader-bodied when gravid."
   },
   {
     "id": "butterfly-pleco",
@@ -14402,7 +14425,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "reproduction": "A cave spawner: the male selects the cave and tends the eggs, fanning them with his fins and defending them until they hatch.",
-    "dimorphism": "Mature males develop longer odontodes along the snout and pectoral spines than females."
+    "dimorphism": "Mature males develop longer odontodes along the snout and pectoral spines than females.",
+    "behavior": "A peaceful, strongly reophilic pleco that requires highly oxygenated, fast-moving water and quickly deteriorates without it; can rapidly change between dark and pale colour phases and clings to vertical surfaces in strong flow."
   },
   {
     "id": "adonis-pleco",
@@ -14427,7 +14451,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 20,
-    "lifeExpectancyMaxYears": 30
+    "lifeExpectancyMaxYears": 30,
+    "behavior": "Juveniles are relatively peaceful but adults become territorial and can turn aggressive toward conspecifics and other plecos once they exceed about 15 cm; extremely spiny and easily entangled in nets — handle with caution.",
+    "reproduction": "Cave-spawner; has been bred commercially though detailed hobbyist accounts are limited; expected to follow the typical large Loricariid pattern of male cave-guarding until eggs hatch.",
+    "dimorphism": "Males develop denser, more prominent odontodes on the head and pectoral spines; females are broader-bodied when gravid."
   },
   {
     "id": "lyretail-pleco",
@@ -14453,7 +14480,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 20,
-    "lifeExpectancyMaxYears": 30
+    "lifeExpectancyMaxYears": 30,
+    "behavior": "Juveniles start as relatively peaceful scavengers but mature adults are highly territorial and can be outright aggressive toward other fish, including large plecos; best housed alone once fully grown as adults may impale fish against the glass with their interopercular spines.",
+    "reproduction": "Not documented in the home aquarium; expected to follow the typical Acanthicus pattern of cave-spawning with male parental care.",
+    "dimorphism": "Males develop longer, more elaborate lyre-shaped tail filaments and more prominent spines on the head; females are broader-bodied when gravid."
   },
   {
     "id": "pineapple-pleco",
