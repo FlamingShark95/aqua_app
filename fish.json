@@ -13495,7 +13495,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller that is most active and confident in a group of at least six; prefers dim lighting and a soft, sandy substrate where it can sift for food.",
+    "reproduction": "T-position spawner; condition breeders with live and frozen foods and trigger spawning with a large cool water change using two males per female; the female deposits sticky eggs on the aquarium glass or broad plant leaves.",
+    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "axelrod-cory",
@@ -13521,7 +13524,8 @@
     "lifeExpectancyYears": 5,
     "adultSizeMinCm": 4.5,
     "reproduction": "Eggs are normally deposited on the aquarium glass, fine-leaved plants or spawning mops, with no parental care.",
-    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males."
+    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males.",
+    "behavior": "A peaceful, sociable bottom-dweller best kept in a group of at least six; females are observed cleaning surfaces before spawning, and the group becomes visibly more active in the lead-up to breeding."
   },
   {
     "id": "reynolds-cory",
@@ -13544,7 +13548,10 @@
     "description": "A tiny and seldom-seen corydoras from the upper Caquetá River basin of Colombia, rarely available in the trade. Reaches only about 4 cm and is one of the smaller corydoras species. Care is typical for small Colombian corydoras: soft, slightly acidic water, a fine-sand substrate, and groups of 6 or more. FishBase recognises this species as Hoplisoma reynoldsi.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 3
+    "lifeExpectancyYears": 3,
+    "behavior": "A very peaceful, gregarious bottom-dweller from soft, acidic Amazonian waters; more confident and active in a group of at least six, and a good candidate for colony breeding in a species-only setup.",
+    "reproduction": "T-position spawner; produces fewer infertile eggs when kept and bred in water closely matching its native soft, acidic conditions; colony breeding has been reported as a successful approach for this species.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "ehrhardt-cory",
@@ -13569,7 +13576,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; sifts soft substrate for insect larvae and other small invertebrates.",
+    "reproduction": "T-position spawner like others in the genus; condition with live and frozen foods and trigger with a cool water change, keeping two males per female.",
+    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "imitator-cory",
@@ -13597,7 +13607,8 @@
     "lifeExpectancyMaxYears": 8,
     "adultSizeMinCm": 5.5,
     "reproduction": "Eggs are deposited on the glass, among fine-leaved plants or in spawning mops, the mops making removal easier.",
-    "dimorphism": "Females grow larger and are noticeably broader and deeper-bodied than males."
+    "dimorphism": "Females grow larger and are noticeably broader and deeper-bodied than males.",
+    "behavior": "A peaceful community catfish that is more confident and active in a group of at least six; an obligate air-breather that surfaces regularly for gulps of air, and whose stiffened pectoral-fin spines can inflict a painful sting if handled carelessly."
   },
   {
     "id": "burgess-cory",
@@ -13624,7 +13635,8 @@
     "lifeExpectancyMaxYears": 8,
     "adultSizeMinCm": 5,
     "reproduction": "Spawning is triggered by a large, cooler water change; the eggs are laid on the glass or vegetation and incubate for 3-4 days.",
-    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid."
+    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid.",
+    "behavior": "A peaceful, gregarious bottom-dweller that thrives in a group of at least six; scatters 10–20 eggs per spawn among plant roots and spawning mops rather than depositing them on the glass."
   },
   {
     "id": "masked-cory",
@@ -13651,7 +13663,8 @@
     "lifeExpectancyYears": 5,
     "adultSizeMinCm": 4.5,
     "reproduction": "Eggs are normally deposited on the aquarium glass, with spawning triggered by a large water change and extra oxygenation.",
-    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid."
+    "dimorphism": "Females grow larger and are noticeably rounder and broader-bodied than males, especially when gravid.",
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; one of the more approachable Corydoras for beginners, tolerating a slightly wider water parameter range than many Amazonian species."
   },
   {
     "id": "concolor-cory",
@@ -13675,7 +13688,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller that is noticeably bolder and more active in a group of at least six, spending its time on coordinated substrate-sifting patrols and picking biofilm from wood and plants.",
+    "reproduction": "Classic T-position spawner; trigger with a 50–70% cool water change, keeping two or more males per female; the female holds 2–4 eggs between her pelvic fins for fertilization, then deposits the sticky eggs on a firm surface; eggs hatch in 2–4 days.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "ornate-cory",
@@ -13700,7 +13716,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; more confident and active in conspecific company and sensitive to the warmer temperatures some other corys tolerate.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males when viewed from above, especially when gravid."
   },
   {
     "id": "bluespotted-cory",
@@ -13725,7 +13743,10 @@
     "description": "A small, attractively spotted corydoras from the coastal rivers of the Guianas. Distinguished by the dark spots and a blotch on the dorsal fin. A hardy, adaptable species suitable for community aquaria. Keep in groups of 6 or more on a soft substrate. FishBase recognises this species as Hoplisoma melanistium.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; shares its range with closely related C. brevirostris and can be distinguished by its shorter snout and fully spotted rather than striped pattern.",
+    "reproduction": "T-position spawner; the female holds 2–4 eggs between her pelvic fins while the male fertilizes them, then deposits the sticky eggs on a hard surface; trigger spawning with cool water changes and live or frozen food conditioning.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males when viewed from above, especially when full of eggs."
   },
   {
     "id": "spotted-cory",
@@ -13750,7 +13771,10 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 8
+    "lifeExpectancyMaxYears": 8,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; forages by rooting through substrate with its sensitive barbels in search of worms and small invertebrates.",
+    "reproduction": "T-position spawner; the female holds 2–4 eggs between her pelvic fins for fertilization and then deposits the sticky eggs on a chosen surface, repeating until about 100 eggs have been placed.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "sychri-cory",
@@ -13773,7 +13797,10 @@
     "description": "A small, seldom-imported corydoras from the Nanay River basin of Loreto, Peru. Rarely available in the hobby and lightly documented. Care is typical for Amazonian corydoras: moderate temperatures, slightly soft to neutral water, fine sand, and groups of 6 or more. FishBase recognises this species as Brochis sychri.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; a facultative air-breather that periodically darts to the surface to gulp atmospheric air.",
+    "reproduction": "T-position spawner; the female holds 2–4 eggs between her pelvic fins while the male fertilizes them, then deposits the sticky eggs on a smooth surface, repeating until about 100 eggs are placed.",
+    "dimorphism": "Females are noticeably rounder and broader-bodied than males, especially when gravid."
   },
   {
     "id": "guapore-cory",
