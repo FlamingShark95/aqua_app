@@ -27117,7 +27117,9 @@
     "priceRange": "$$$",
     "description": "One of the most prestigious fish in the hobby, commanding extreme prices due to CITES protection and deep cultural significance in Asia. An apex predator that will consume any tankmate small enough to swallow. Requires a vast, mature aquarium with pristine water quality, excellent oxygenation, and a tight-fitting lid as this species jumps readily. Suitable only for public installations or the very largest specialist private aquaria.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "A powerful surface predator that is typically kept alone; highly territorial toward conspecifics and will consume any fish small enough to swallow. An accomplished jumper — a tight-fitting, weighted lid is essential at all times.",
+    "reproduction": "Paternal mouthbrooder. The male broods fertilized eggs and larvae in his mouth until the fry are large enough to be released. Females produce only 30–100 large eggs per spawn."
   },
   {
     "id": "alligator-gar",
@@ -27139,7 +27141,11 @@
     "priceRange": "$$$",
     "description": "The largest of the living gar species and one of the largest freshwater fish in North America, capable of reaching over 2.5 metres and living for 50 or more years. An air-breathing ambush predator that tolerates a wide temperature range and even mildly brackish water. Suitable only for very large public installations with custom-built systems; this species outgrows all but the largest purpose-built exhibits.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "lifeExpectancyYears": 50,
+    "lifeExpectancyMaxYears": 95,
+    "behavior": "An ambush predator that floats motionless near the water surface before striking prey with a rapid sideways lunge. Capable of breathing atmospheric air, allowing survival in low-oxygen environments. Tolerates a wide temperature range and mild salinity.",
+    "reproduction": "Broadcast spawner. Sticky eggs are deposited on submerged vegetation during spring flooding events, triggered by rising temperatures. Males release milt simultaneously as females shed eggs."
   },
   {
     "id": "tropical-gar",
@@ -27161,7 +27167,10 @@
     "priceRange": "$$",
     "description": "The smallest of the three Atractosteus gars, native to the rivers and wetlands of Mexico and Central America. A lie-in-wait predator capable of breathing air in oxygen-depleted water. Juveniles are occasionally sold in the aquarium trade but grow rapidly; only suitable for very large public or specialist private installations. Feeds on fish, amphibians, and crustaceans.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "A lie-in-wait predator that floats passively before striking. Unlike some gars, shows little territorial behaviour toward conspecifics and can be kept in groups of similarly sized individuals.",
+    "reproduction": "Group spawner; one female is surrounded by multiple males during spawning. Eggs are adhesive and deposited on aquatic vegetation and driftwood, and are toxic to many aquatic species.",
+    "dimorphism": "Little to no sexual dimorphism; females may be slightly larger and rounder than males, but reliably sexing individuals is difficult."
   },
   {
     "id": "royal-knifefish",
@@ -27183,7 +27192,8 @@
     "priceRange": "$$$",
     "description": "A large nocturnal knifefish from the Mekong River, closely related to the clown knifefish but considerably larger. Occasionally available from specialist suppliers and sometimes mislabelled as the clown knifefish. Quickly outgrows most aquaria and requires powerful filtration, subdued lighting, and ample hiding spots. Highly territorial toward other knifefish; best housed alone or with very large, dissimilar tankmates.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "Nocturnal and largely solitary; rests in cover during daylight and hunts fish, crustaceans, and insects after dark. Highly territorial toward other knifefish and similar elongated species."
   },
   {
     "id": "slender-lungfish",
@@ -27206,7 +27216,9 @@
     "description": "An eel-like lungfish from the Congo, Ogowe, and Kouilou-Niari river basins capable of breathing air and surviving drought through aestivation. Unpredictable and powerful — best kept alone, as it may attack tankmates without warning. Requires a very large aquarium with a tight-fitting lid, strong filtration, and soft, acidic water. Long-lived, often exceeding 20 years in captivity.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 20
+    "lifeExpectancyYears": 20,
+    "behavior": "A demersal, obligate air-breather that rises regularly to the surface to gulp air. In drought conditions it can seal itself in a mucus cocoon and aestivate, though captive specimens rarely encounter conditions that trigger this.",
+    "reproduction": "Males construct nests buried in mud and guard both eggs and larvae throughout incubation. Breeding occurs June to October; females do not participate in parental care."
   },
   {
     "id": "figure-eight-puffer",
@@ -27229,7 +27241,10 @@
     "description": "A small, charismatic puffer from the rivers and coastal brackish waters of Cambodia, Malaysia, and Borneo. The bold figure-8 pattern on its back makes it one of the most recognizable puffers in the hobby. Requires regular snail feeding to keep its continuously growing teeth worn down. Can nip at slow or long-finned tankmates — best kept alone or with robust, fast species.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "lifeExpectancyYears": 15
+    "lifeExpectancyYears": 15,
+    "behavior": "Curious, personable, and bold — known to recognise individual keepers. An aggressive fin-nipper best kept alone or with very fast, robust tankmates. Capable of inflating its body significantly as a defence mechanism.",
+    "reproduction": "Rarely bred in captivity. When spawning occurs, eggs are deposited on flat surfaces and the male guards the clutch until the fry are free-swimming.",
+    "dimorphism": "Sexes are nearly impossible to distinguish visually; no reliable external characteristics separate males from females."
   },
   {
     "id": "medaka",
@@ -27254,7 +27269,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 2,
-    "lifeExpectancyMaxYears": 5
+    "lifeExpectancyMaxYears": 5,
+    "behavior": "A surface-oriented schooling fish capable of recognising conspecifics individually. Feeds on mosquito larvae, small invertebrates, and surface particles.",
+    "reproduction": "After fertilization, females carry egg clusters attached to their anal fin briefly before depositing them on aquatic plants or a spawning mop. Produces 10–20 eggs per spawn."
   },
   {
     "id": "daisy-ricefish",
@@ -27277,7 +27294,10 @@
     "priceRange": "$",
     "description": "A striking nano ricefish endemic to a single spring system on Muna Island, Sulawesi, Indonesia — one of the smallest Oryzias species known. Males display vivid orange-red coloration; females carry fertilized egg clusters attached to their abdomen briefly after spawning. Best kept in species-specific or nano setups given its tiny size, in groups of eight or more.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "Very peaceful but best kept as a species on its own due to its tiny size. Most active and confident in groups of eight or more; males spar and darken in colour during courtship.",
+    "reproduction": "Females produce 10–20 adhesive eggs every few days and carry the egg mass briefly before depositing it on fine-leaved plants. Eggs hatch in 1–3 weeks depending on temperature; adults ignore eggs but prey on free-swimming fry.",
+    "dimorphism": "Males are considerably more colourful with vivid orange-red pigmentation, longer dorsal and anal fins, and a slimmer body. Females are plumper and duller in colour."
   },
   {
     "id": "archerfish",
@@ -27302,7 +27322,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 5,
-    "lifeExpectancyMaxYears": 10
+    "lifeExpectancyMaxYears": 10,
+    "behavior": "Spits precise jets of water to knock insects off overhanging vegetation from distances of up to 2–3 metres. Groups of four or five reduce intraspecific aggression. Peaceful toward fish too large to eat.",
+    "reproduction": "Believed to migrate to full marine conditions to spawn; no documented spawning in captivity."
   },
   {
     "id": "colombian-shark-catfish",
@@ -27325,7 +27347,10 @@
     "priceRange": "$",
     "description": "Commonly sold as juveniles in freshwater sections of fish stores, Colombian shark catfish are schooling sea catfish that migrate from rivers to brackish and ultimately full marine conditions as they mature. Long-term freshwater keeping stunts growth and shortens lifespan — plan for a brackish or marine upgrade as they grow. Peaceful with fish too large to swallow; requires a very large aquarium.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A schooling catfish that can become restless and make sudden swimming bursts in captivity, likely linked to natural migration instincts. Produces audible sounds by grinding pectoral fin spines, used for communication.",
+    "reproduction": "Paternal mouthbrooder. Spawning occurs in the ocean and males incubate eggs orally; breeding in captivity is not documented due to the species' complex diadromous lifecycle.",
+    "dimorphism": "Adult females develop noticeably broader, more rounded bodies than males."
   },
   {
     "id": "violet-goby",
@@ -27347,7 +27372,8 @@
     "priceRange": "$",
     "description": "A large, serpentine brackish goby from Atlantic coastal estuaries and mangroves of the Caribbean and northeastern South America, sometimes called the dragon goby for its imposing appearance. Despite looking aggressive, it is a gentle scavenger with poor eyesight that feeds mainly on algae, detritus, and small invertebrates. Requires a brackish setup with a deep, soft sand substrate for burrowing and is best kept alone or with other robust brackish species.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A demersal, serpentine fish that inhabits muddy bays, estuaries, and tidal river mouths. Despite its imposing teeth, it is a peaceful scavenger that uses a sucking action to rasp algae and detritus from the substrate. Poor eyesight makes it vulnerable to competition at feeding time."
   },
   {
     "id": "placidochromis-milomo",
@@ -27370,7 +27396,10 @@
     "priceRange": "$",
     "description": "An endemic Lake Malawi haplochromine named for its remarkable turn of speed when alarmed. In the wild its thick lips are used to scrape algae off rocks, though aquarium specimens rarely exhibit this behaviour. Males show strong blue-silver iridescence; males can be aggressive toward each other but are generally peaceful toward other species. Keep singly or as a harem and avoid boisterous mbuna tankmates.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A relatively peaceful haplochromine that coexists well with larger Malawian species. Only one dominant male should be kept per tank unless the aquarium is very large; multiple females can share a tank with one male.",
+    "reproduction": "Maternal mouthbrooder. Females carry eggs for up to three weeks before releasing large fry (1–1.5 cm) that immediately accept brine shrimp and crushed food.",
+    "dimorphism": "Males develop significantly more intense coloration and longer dorsal, anal, and pelvic fins at maturity. Females and subdominant males appear similar."
   },
   {
     "id": "silver-tiger-perch",
@@ -27393,7 +27422,9 @@
     "priceRange": "$$",
     "description": "A striking brackish and freshwater predator from estuaries and tidal rivers across South and Southeast Asia, recognizable by its bold vertical black-and-silver banding. Best kept alone or in a species group of five or more, as adults are intolerant of conspecifics. Does not travel well and can be difficult to stabilize post-import; once settled it accepts frozen meaty foods readily.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A predatory fish that hunts smaller fish, crustaceans, and insect larvae. Adults can be intolerant of conspecifics, but juveniles may be group-housed in a species-only setup of five or more.",
+    "reproduction": "Year-round partial spawner in the wild; breeding in captivity is not documented."
   },
   {
     "id": "four-eyed-fish",
@@ -27416,7 +27447,10 @@
     "priceRange": "$$",
     "description": "A remarkable surface-dwelling livebearer from mangrove estuaries and tidal mudflats of northeastern South America, famous for each eye being divided into two halves — one adapted for aerial vision, one for underwater. Requires a very shallow water level (15 cm) with dry land or floating platforms to haul out onto, and brackish conditions. Mating is laterally asymmetric: right-handed males only pair with left-handed females.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "A surface-dwelling schooling fish that spends most of its time at the waterline, using the upper halves of its divided eyes for aerial vision to spot predators and prey. Capable of surviving briefly out of water during low tide.",
+    "reproduction": "A viviparous livebearer. Males use a gonopodium — a modified anal fin — to transfer sperm internally. Mating is laterally asymmetric: right-sided males can only successfully mate with left-sided females.",
+    "dimorphism": "Males possess a gonopodium (tube-like modification of the anal fin rays) used to transfer sperm. Females have a scaled genital flap that opens to one side only, matching the handedness of their mate."
   },
   {
     "id": "panther-danio",
@@ -27439,7 +27473,10 @@
     "priceRange": "$",
     "description": "A small, attractively patterned danio endemic to fast-flowing mountain streams in the Rakhine Yoma range of western Myanmar. The leopard-like spot pattern becomes especially vivid under bright lighting. Requires good water movement and a well-oxygenated tank; best kept in a species-specific or biotope setup with other small Myanmar fish. Keep in groups of eight or more to see natural shoaling behaviour.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A peaceful, active schooling fish and accomplished jumper; a secure lid is essential. Most colourful and natural-behaving when kept in groups of eight or more with good water flow.",
+    "reproduction": "Egg-scatterer with no parental care. Spawns readily in well-planted, mature aquariums; eggs hatch in approximately 36 hours and fry are free-swimming within a few days.",
+    "dimorphism": "Females are rounder-bellied and slightly larger than males. Males show more intense coloration and compete actively for females during spawning."
   },
   {
     "id": "false-rummynose-tetra",
@@ -27463,7 +27500,10 @@
     "description": "One of three near-identical 'rummynose' tetras, distinguished from the true rummynose by the markings on its caudal peduncle. A tightly shoaling species from the upper Amazon basin of Brazil and Peru, it shows the cleanest red head colour in soft, acidic, well-oxygenated water. Keep in groups of ten or more, as loose shoals lose colour and confidence.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "One of the most tightly shoaling small tetras; groups of ten or more move as a unit. Very peaceful and won't compete well with boisterous or much larger tankmates.",
+    "reproduction": "Can be spawned in pairs or small groups in soft, acidic water. Eggs hatch in 24–36 hours; fry become free-swimming 3–4 days later. Adults consume eggs and should be removed after spawning.",
+    "dimorphism": "Mature females are noticeably rounder in the body than males."
   },
   {
     "id": "green-gold-cory",
@@ -27485,7 +27525,11 @@
     "priceRange": "$",
     "description": "A peaceful corydoras from the Rio Meta basin in Colombia, elongate like the bronze cory but with golden-green iridescent flanks. Prefers slightly cooler water than most South American catfish and needs a clean sand substrate to protect its barbels. A confident, active shoaler when kept in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "reticulated-cory",
@@ -27507,7 +27551,11 @@
     "priceRange": "$",
     "description": "A handsome catfish from the lower Amazon basin, named for the dark net-like reticulated pattern over its body and the metallic green sheen on its flanks. Peaceful and gregarious, it forages constantly over soft substrate and should be kept in groups of six or more. Undemanding once settled in mature, well-filtered water.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "loxozonus-cory",
@@ -27529,7 +27577,11 @@
     "priceRange": "$",
     "description": "A patterned corydoras from the Rio Meta basin in Colombia, marked with a diagonal dark band running from the dorsal fin through the body. Peaceful and best kept in groups over a soft sand substrate. Like other Meta-basin cories it appreciates slightly cooler, well-oxygenated water.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "bond-cory",
@@ -27551,7 +27603,11 @@
     "priceRange": "$",
     "description": "A small, hardy corydoras from the Essequibo watershed of Venezuela, Guyana and Suriname, marked with a dark lateral stripe. Peaceful and gregarious, it does best in groups of six or more over fine sand. An adaptable beginner-friendly catfish once water quality is stable.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "lifeExpectancyYears": 5,
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "seuss-cory",
@@ -27573,7 +27629,11 @@
     "priceRange": "$$",
     "description": "A robust, deep-bodied catfish from the Rio Mamoré basin in Brazil and Bolivia, with a metallic green-bronze sheen. Named after ichthyologist Werner Seuss, it is peaceful and gregarious and should be kept in groups of six or more over soft substrate. Slightly larger and stockier than typical corydoras.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "lifeExpectancyYears": 7,
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "orange-chromide",
@@ -27596,7 +27656,10 @@
     "description": "A small euryhaline cichlid from the coastal lagoons and estuaries of peninsular India and Sri Lanka, golden-orange with iridescent spots that intensify when breeding. Relatively peaceful but forms dominance hierarchies, so keep a group to spread out aggression. Tolerates fresh and brackish water but dislikes acidic conditions and is sensitive to organic pollutants.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "lifeExpectancyYears": 5
+    "lifeExpectancyYears": 5,
+    "behavior": "A euryhaline cichlid that forms dominance hierarchies; a group of six or more helps spread aggression. Both parents are actively involved in protecting the brood and can become quite defensive when guarding fry.",
+    "reproduction": "Biparental substrate spawner. Both parents guard and fan the eggs, and continue tending the fry until they near sexual maturity.",
+    "dimorphism": "Males display more vibrant orange coloration than females, particularly intensifying during breeding condition."
   },
   {
     "id": "largescale-archerfish",
@@ -27619,7 +27682,9 @@
     "priceRange": "$$",
     "description": "A large archerfish from estuaries and rivers across South and Southeast Asia to northern Australia, famous for shooting jets of water to knock insects from overhanging vegetation. Generally peaceful but will eat much smaller fish, and is best kept in groups of four or more to spread aggression. Juveniles tolerate fresh water but adults do best in brackish conditions with plenty of surface space.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "Spits precise jets of water to knock insects from overhanging vegetation. May show aggression toward conspecifics, but this decreases in groups of four or more. Peaceful toward fish too large to swallow.",
+    "reproduction": "No breeding recorded in captivity. In the wild it produces vast numbers of eggs; spawning is documented in freshwater habitats."
   },
   {
     "id": "doria-bumblebee-goby",
@@ -27641,7 +27706,10 @@
     "priceRange": "$",
     "description": "A tiny golden-and-black banded goby from western Borneo and the Malay Peninsula, the species most often sold as the bumblebee goby. Males are territorial, so a group of six or more in a species-specific tank reduces squabbling. Often reluctant to take dried food — small live and frozen foods such as Artemia and Daphnia are usually needed. Tolerates hard freshwater and light brackish conditions.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "Best kept in a species-specific setup. Males are territorial and chase each other, but a group of six or more reduces conflict. An obligate live/frozen-food feeder that rarely accepts dried foods.",
+    "reproduction": "Spawns in small caves such as flower pots or ceramic tubes. Males guard 100–200 eggs for 7–9 days until hatching. Newly hatched fry require infusoria initially, graduating to brine shrimp nauplii.",
+    "dimorphism": "Gravid females appear rounder-bodied. Breeding males develop a reddish tinge with paler body bars; females' first yellow bar brightens during spawning."
   },
   {
     "id": "dwarf-panchax",
@@ -27663,7 +27731,9 @@
     "priceRange": "$",
     "description": "A small, hardy surface-dwelling killifish from southern India and Sri Lanka, with a green-gold sheen and red-spotted flanks. A micropredator that hangs near the surface waiting for insects and small live foods, so it may take tiny fish or fry. Peaceful with similarly sized fish and easy to keep in a well-covered, planted tank.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "A surface-dwelling micropredator that hunts aquatic and terrestrial invertebrates from beneath surface vegetation. Adapts readily to accept prepared foods in captivity.",
+    "reproduction": "Not difficult to breed. Females deposit eggs among plant roots, mosses, or algae; incubation takes 10–15 days. Fry require infusoria initially, then brine shrimp nauplii."
   },
   {
     "id": "green-spotted-puffer",
@@ -27685,7 +27755,10 @@
     "priceRange": "$",
     "description": "A widely traded brackish-water puffer from coastal South and Southeast Asia, bright green with black spots over its back. Aggressive and belligerent — it nips fins and is best kept alone, and needs hard-shelled snails and shellfish to keep its constantly growing teeth worn down. Usually started in brackish water and moved to higher salinity as it matures.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "Highly aggressive and territorial; best kept alone as it nips fins and may attack even robust tankmates. Can be kept with brackish-water species like scats and archerfish if the tank is very large with extensive cover.",
+    "reproduction": "Spawning occurs in brackish water. Eggs are laid on the substrate or flat rocks; males guard the clutch and the fry after hatching. Larvae are extremely difficult to raise.",
+    "dimorphism": "Impossible to sex by external characteristics; no reliable visual differences between males and females."
   },
   {
     "id": "moorii-cichlid",
@@ -27707,7 +27780,10 @@
     "priceRange": "$$",
     "description": "A Lake Tanganyika cichlid from the southern shore whose bright golden-yellow juveniles mature into sooty blue-black adults. Forms monogamous pairs that are devoted parents and surprisingly peaceful for a Tanganyikan, though pairs defend a territory. Grazes biocover for invertebrates and benefits from some vegetable matter in the diet.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "Forms lifelong monogamous pairs that are relatively peaceful even when spawning. Territorial toward other members of their own species but compatible with small-to-medium Tanganyikans occupying different zones.",
+    "reproduction": "Biparental cave spawner. Females lay eggs on cave walls or the roof; males guard the entrance. Fry become free-swimming after about a week and receive extended parental care.",
+    "dimorphism": "Males develop slightly longer pelvic fins and more elongated dorsal and anal fins than females; sexes are otherwise difficult to distinguish."
   },
   {
     "id": "tropheops",
@@ -27729,7 +27805,10 @@
     "priceRange": "$",
     "description": "A stocky rock-dwelling mbuna from Lake Malawi that grazes algae from the rocks at a characteristic 45-degree angle. Males are vividly coloured and highly territorial, so keep one male with several females in a spacious, rocky aquarium with other robust mbuna. A vegetable-based diet is important to avoid digestive problems.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A rock-dwelling mbuna that grazes algae from rocky surfaces at a characteristic 45-degree angle. Males are highly territorial and should be kept one per tank alongside several females.",
+    "reproduction": "Maternal mouthbrooder. Females incubate approximately 40 eggs in the buccal cavity until the fry are large enough to be released.",
+    "dimorphism": "Males are vividly coloured; females and juveniles are considerably duller and often show different body patterning."
   },
   {
     "id": "northern-trout-gudgeon",
@@ -27751,7 +27830,10 @@
     "priceRange": "$",
     "description": "A boldly marked sleeper gudgeon from northern Australia and New Guinea, patterned with rows of red and purple spots. A territorial, opportunistic predator that will nip fins and eat small fish, so choose robust tankmates. Naturally forms pairs and is an attentive parent, guarding and fanning its eggs.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "Territorial and best paired with fast-moving, robust tankmates such as barbs and armoured catfish. Shy by nature and benefits from dim lighting and ample hiding spots.",
+    "reproduction": "Females lay 20–200 eggs on flat surfaces; males guard and tend the clutch. Eggs hatch in 5–7 days; fry require infusoria initially, then brine shrimp nauplii.",
+    "dimorphism": "Males typically remain smaller than females at maturity. During spawning, males display a clearly pointed genital papilla."
   },
   {
     "id": "armoured-stickleback",
@@ -27773,7 +27855,10 @@
     "priceRange": "$$",
     "description": "A tiny, slow-moving oddball from still waters in Myanmar, armoured with bony plates and able to swivel its head like a pipefish. A fussy micropredator that usually needs a steady supply of tiny live foods such as baby brine shrimp and microworm. Best kept in a small group in a calm, mature nano tank away from boisterous tankmates.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A poor competitor best kept in a species-specific group; a poor choice for community tanks as it will be outcompeted at feeding time. Males are territorial but rarely injure each other.",
+    "reproduction": "Spawns in small caves such as bamboo tubes or ceramic piping. Males guard a clutch of 5–40 eggs deposited on the cave roof until the fry are free-swimming.",
+    "dimorphism": "Males have broad, elongated pelvic fins with inwardly curved outer rays. Females have straighter, more slender pelvic fins and a noticeably rounded belly when gravid."
   },
   {
     "id": "mekong-tiger-perch",
@@ -27796,7 +27881,9 @@
     "priceRange": "$$",
     "description": "A large vertically barred predator from the middle and lower Mekong basin, distinguished from other tiger perches by its narrower bars and slender body. Adults are solitary and aggressive toward their own kind, so are usually kept singly with robust tankmates too large to be eaten. A piscivore that takes prawns, mussel and fish strips once weaned off live food.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A solitary, sedentary predator that waits for prey rather than actively hunting. Adults are intolerant of conspecifics and best kept alone with large, dissimilar tankmates.",
+    "reproduction": "A partial spawner; breeds year-round in the wild. Breeding in captivity is not documented."
   },
   {
     "id": "zebra-oto",
@@ -27818,7 +27905,10 @@
     "priceRange": "$$",
     "description": "The most striking of the otocinclus catfishes, boldly marked with vertical black-and-cream zebra bars, from clear-water creeks in Peru. A peaceful, gregarious algae grazer that should be kept in groups of six or more in a mature tank with established biofilm. Sensitive to poor water quality and best added to a seasoned aquarium.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "Peaceful and gregarious; best kept in groups of six or more. Primarily active during daylight hours, grazing biofilm and algae from leaves and glass.",
+    "reproduction": "Breeding has been achieved in captivity but details are scarce; presumed egg-depositor with tiny fry that require abundant algae and established biofilm.",
+    "dimorphism": "Males are 5–10 mm smaller than females and possess a conical urogenital papilla behind the anus and a small flap on the dorsal surface of the pectoral fin."
   },
   {
     "id": "penguinfish",
@@ -27841,7 +27931,10 @@
     "priceRange": "$",
     "description": "A hardy shoaling tetra from the central Amazon and Tocantins basins, recognised by the bold black stripe that runs through the body and dips into the lower tail lobe, giving it a head-up 'penguin' swimming posture. Peaceful and active, it should be kept in groups of ten or more and may be outcompeted by very boisterous tankmates.",
     "waterType": "freshwater",
-    "tankRegion": "middle"
+    "tankRegion": "middle",
+    "behavior": "A peaceful, active schooling tetra that swims with a distinctive oblique, head-up posture. Best kept in groups of ten or more; fin-nipping tendency decreases in adequate numbers.",
+    "reproduction": "No successful captive breeding has been reported; presumed to be an egg-scatterer like closely related species.",
+    "dimorphism": "Females have noticeably rounder bellies than males; males show slightly more intense coloration."
   },
   {
     "id": "shy-cory",
@@ -27863,7 +27956,10 @@
     "priceRange": "$",
     "description": "A dwarf corydoras from the central Amazon basin, slender-bodied with a fine dark reticulated pattern. Peaceful and gregarious, it does best in a group of six or more over soft sand. One of the smaller cories, well suited to a planted nano community.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "barredtail-cory",
@@ -27885,7 +27981,10 @@
     "priceRange": "$",
     "description": "A tiny corydoras from the upper Araguaia basin in central Brazil, named for the dark vertical bar across its tail. One of the smallest cory species, peaceful and best kept in a group of six or more in a calm nano community over fine sand.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "miguelito-cory",
@@ -27907,7 +28006,10 @@
     "priceRange": "$",
     "description": "A peaceful corydoras from the Rio Ucayali drainage in Peru, finely spotted with a coppery sheen. Gregarious and active, it should be kept in groups of six or more over soft substrate. An adaptable community catfish once water quality is stable.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "fine-spotted-cory",
@@ -27929,7 +28031,10 @@
     "priceRange": "$",
     "description": "A small corydoras from the upper Paraguay basin in Mato Grosso, Brazil, densely covered in fine dark spots. Very peaceful and best kept in a group of six or more over sand. Undemanding and well suited to a community tank of similarly gentle fish.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "evelyn-cory",
@@ -27951,7 +28056,10 @@
     "priceRange": "$",
     "description": "A peaceful corydoras from the Amazon basin with a mottled pattern, reaching almost 5 cm. Gregarious like its relatives, it should be kept in a group of six or more over soft sand in a well-maintained community tank.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "amapa-cory",
@@ -27973,7 +28081,10 @@
     "priceRange": "$",
     "description": "An elongate, long-snouted corydoras from the Oyapock and Amapari rivers of northern Brazil and French Guiana, where it forages in flowing sandy creeks. Peaceful and gregarious, it should be kept in groups of six or more over soft sand with good water flow and oxygenation.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "rabbit-cory",
@@ -27995,7 +28106,10 @@
     "priceRange": "$",
     "description": "A peaceful corydoras from the Pastaza river basin in Ecuador, preferring slightly cooler, well-oxygenated water than many of its relatives. Gregarious and undemanding, it should be kept in a group of six or more over soft sand.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "goldhead-cory",
@@ -28017,7 +28131,10 @@
     "priceRange": "$",
     "description": "A small, hardy corydoras from the Paraguay River basin with a distinctive golden sheen on the head. An undemanding community fish that thrives over soft sandy substrate; keep in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "icana-cory",
@@ -28039,7 +28156,10 @@
     "priceRange": "$",
     "description": "A slender, small corydoras from the Rio Içana drainage in northwestern Brazil. Peacefully social and best kept in a group of six or more over a soft sandy substrate. Rarely encountered in the hobby.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "pantanal-cory",
@@ -28061,7 +28181,10 @@
     "priceRange": "$",
     "description": "A robust corydoras from the river basins of the Bolivian Pantanal region. Peaceful and sociable, it requires a group of six or more and a soft sandy bottom. Seldom seen in the hobby outside specialist circles.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "blackfin-cory",
@@ -28083,7 +28206,10 @@
     "priceRange": "$",
     "description": "A medium-sized corydoras from the western Amazon basin recognised by its dusky fins and bold patterning. A peaceful shoaling fish that thrives in a group of six or more over soft substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "longnose-arched-cory",
@@ -28105,7 +28231,10 @@
     "priceRange": "$$",
     "description": "A large, distinctive corydoras from the Purus River basin notable for its elongated snout and strongly arched back profile. A peaceful shoaling fish that needs a group of six or more and a soft sandy substrate. Occasionally available from specialist importers.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "fowlers-cory",
@@ -28127,7 +28256,10 @@
     "priceRange": "$",
     "description": "A large western Amazonian corydoras with bold spotted patterning. Peaceful and gregarious, it is best maintained in a group of six or more over fine sand and prefers slightly cooler conditions than many congeners.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "blacktop-cory",
@@ -28149,7 +28281,10 @@
     "priceRange": "$",
     "description": "A distinctively patterned corydoras from the upper Amazon, identified by the bold black saddle marking over its dorsal area. It prefers warmer water than most of its relatives. Keep in a shoal of six or more over fine sandy substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "lake-cory",
@@ -28171,7 +28306,10 @@
     "priceRange": "$",
     "description": "A delicate, small corydoras from the Pastaza River basin in Loreto, Peru. A peaceful shoaling species best housed with small, gentle tankmates. Keep in groups of six or more over fine sandy substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "twopoint-cory",
@@ -28193,7 +28331,10 @@
     "priceRange": "$",
     "description": "A slender, patterned corydoras from the Paraguay River basin distinguished by two prominent dark spots on its pale body. Peaceful and undemanding, it appreciates soft substrate and a group of six or more companions.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "mosaic-cory",
@@ -28215,7 +28356,10 @@
     "priceRange": "$",
     "description": "A beautifully patterned corydoras with a complex mosaic of spots and reticulations across its body. Found in warmer Amazonian tributaries spanning Brazil and Bolivia, it needs groups of six or more and a fine sandy substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "spotted-collar-cory",
@@ -28237,7 +28381,10 @@
     "priceRange": "$",
     "description": "A small, short-snouted corydoras from Orinoco tributaries and coastal rivers of Suriname. A cooler-water species that prefers temperatures at the lower end of its range; keep in groups of six or more over soft substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "wavy-cory",
@@ -28259,7 +28406,10 @@
     "priceRange": "$",
     "description": "A small corydoras from the lower Paraná basin and coastal rivers of southern Brazil, named for its wavy lateral stripe. Peaceful and sociable, it does best in a group of six or more over soft sandy substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "robust-cory",
@@ -28281,7 +28431,10 @@
     "priceRange": "$",
     "description": "One of the larger corydoras, with a deep, powerfully built body from the Purus River basin. A peaceful shoaler that needs ample bottom space; keep in a group of six or more over fine sand. Its size warrants a more spacious aquarium than most of its relatives.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "orocue-cory",
@@ -28303,7 +28456,10 @@
     "priceRange": "$",
     "description": "A small, spotted corydoras from the Meta River drainage in Colombia. Peaceful and gregarious, it flourishes in a group of six or more over a soft sandy substrate with gentle water movement.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "chopstick-cory",
@@ -28325,7 +28481,10 @@
     "priceRange": "$",
     "description": "A slender, elongated corydoras from the Coppename River in Suriname, its narrow body giving rise to the colloquial name. A peaceful shoaling species best kept in a group of six or more over fine sand.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "flagtail-panda-cory",
@@ -28347,7 +28506,10 @@
     "priceRange": "$",
     "description": "A small, strikingly patterned corydoras from the Oyapock River basin on the Brazil–French Guiana border. Its pied coloration and flag-like caudal markings make it distinctive among the genus. A peaceful shoaler; keep in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "road-cory",
@@ -28369,7 +28531,10 @@
     "priceRange": "$",
     "description": "A small, lightly spotted corydoras from Pará state in Brazil and the Maroni River drainage of Suriname. Peaceful and sociable, best kept in a group of six or more over fine sandy substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "gray-cory",
@@ -28391,7 +28556,10 @@
     "priceRange": "$",
     "description": "A subtly patterned gray corydoras from the Amazon River basin. Calm and engaging despite its plain appearance, it does well in community tanks over soft substrate. Keep in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "yellowhead-cory",
@@ -28413,7 +28581,10 @@
     "priceRange": "$",
     "description": "A small, cryptically patterned corydoras from the blackwater upper Negro River basin with a distinctive yellowish head contrasting its darker body. A peaceful shoaling species that appreciates soft, slightly acidic water; keep in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "kanes-cory",
@@ -28435,7 +28606,10 @@
     "priceRange": "$",
     "description": "A tiny, rarely seen corydoras from the blackwater Negro River basin. Its small size makes it well suited to nano aquariums alongside other peaceful micro-fish. Keep in groups of six or more over fine sand.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "tukano-cory",
@@ -28457,7 +28631,10 @@
     "priceRange": "$",
     "description": "A small corydoras discovered from the Rio Tiquié and surrounding upper Negro tributaries in Brazil. A blackwater specialist that benefits from soft, slightly acidic conditions and a fine sandy substrate. Keep in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "sawtooth-cory",
@@ -28479,7 +28656,10 @@
     "priceRange": "$",
     "description": "A small, attractively marked corydoras from the upper Negro River basin named for the serrated pattern along its flanks. A peaceful shoaling species that appreciates soft, slightly acidic water and fine substrate; keep in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "pastaza-cory",
@@ -28501,7 +28681,10 @@
     "priceRange": "$",
     "description": "A larger corydoras from the Pastaza River basin in eastern Ecuador, sporting bold spotted patterning. Peaceful and gregarious, it requires a group of six or more and a soft sandy substrate.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "yellow-cory",
@@ -28523,7 +28706,10 @@
     "priceRange": "$",
     "description": "A small, yellowish corydoras from the upper Paraná River basin with a warm golden tinge to its scales. A peaceful bottom-dwelling shoaler that does well in subtropical community tanks; keep in groups of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "longsnout-cory",
@@ -28545,7 +28731,10 @@
     "priceRange": "$",
     "description": "A large corydoras with a noticeably elongated snout from the coastal drainages of northeastern Brazil. Prefers cooler temperatures than most tropical species in the genus. Peaceful and gregarious; keep in a group of six or more.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   },
   {
     "id": "araguaia-cory",
@@ -28567,6 +28756,9 @@
     "priceRange": "$",
     "description": "A small, quietly patterned corydoras endemic to the Araguaia River basin in central Brazil. Peaceful and sociable, it thrives in a group of six or more over soft sandy substrate and is a good choice for community tanks.",
     "waterType": "freshwater",
-    "tankRegion": "bottom"
+    "tankRegion": "bottom",
+    "behavior": "A peaceful, shoaling bottom-dweller that forages actively across the substrate for morsels. Like all corydoras, it periodically dashes to the surface to gulp air and requires a soft, fine sandy substrate to protect its sensitive barbels.",
+    "reproduction": "Egg depositor; spawning is triggered by large water changes with cooler water. Females hold eggs against their body briefly, then press them onto plant leaves and aquarium glass. Adults take no further interest in the eggs after spawning.",
+    "dimorphism": "Females grow noticeably broader and rounder-bodied than males when viewed from above, particularly when gravid."
   }
 ]
