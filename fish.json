@@ -6495,6 +6495,7 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "behavior": "Facultative air-breather; regularly surfaces to breathe. Largely inactive by day; active at dusk. Ambush predator â€” will engulf any suitably-sized tankmate. Tolerates brief brackish exposure.",
+    "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 39,
     "reproduction": "A broadcast spawner that deposits toxic, adhesive eggs over vegetation and rocks in late spring with no parental care.",
     "dimorphism": "Females grow larger than males in length, weight and fin length and mature several years later."
@@ -18474,6 +18475,8 @@
     "careLevel": "beginner",
     "rarity": "common",
     "priceRange": "$",
+    "lifeExpectancyYears": 2,
+    "lifeExpectancyMaxYears": 3,
     "description": "A remarkably tough, adaptable livebearer native to the central and eastern United States, widely and controversially introduced worldwide for mosquito control. Highly aggressive toward other fish â€” notorious for fin-nipping and harassing tankmates far larger than itself. Not recommended for community tanks. Hardy across an exceptional temperature range. Considered an invasive pest in many countries outside its native range.",
     "waterType": "freshwater",
     "tankRegion": "top",
