@@ -18005,6 +18005,7 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "adultSizeMinCm": 3,
+        "behavior": "An active, surface-orientated fish that forms loose schools; males display prominently to each other and to females with spread fins, but serious fighting is rare. Best kept in groups with calm, similarly sized companions in a well-planted tank.",
     "reproduction": "A continuous spawner: the female lays a few eggs daily over several days, each attached to fine plants or spawning mops by adhesive filaments.",
     "dimorphism": "Males are more highly patterned and colourful, with the unpaired fins becoming noticeably extended as they mature."
   },
@@ -18032,6 +18033,7 @@
     "description": "A variable blue-eye endemic to eastern Australia, ranging from small southern forms of around 3 cm to large northern males reaching 7 cm or more. Adapts readily to captivity and breeds freely in planted aquaria. Males can be intolerant of each other when spawning. Prefers live or frozen foods but accepts quality dried foods. Best kept in groups of 8 or more.",
     "waterType": "freshwater",
     "tankRegion": "top",
+        "behavior": "An active, surface-orientated fish that forms loose schools; males display prominently to each other and to females with spread fins, but serious fighting is rare. Best kept in groups with calm, similarly sized companions in a well-planted tank.",
     "reproduction": "A continuous spawner: the female deposits a few eggs daily over several days, attached to vegetation, spawning throughout daylight in warm conditions.",
     "dimorphism": "Males are more highly patterned, more colourful and larger, with noticeably extended unpaired fins at maturity."
   },
@@ -18056,7 +18058,10 @@
     "priceRange": "$$$",
     "description": "An endangered blue-eye from coastal wallum heathland habitats of southern Queensland, Australia, found in tannin-stained, acidic slow-moving waters. Males develop a warm golden-amber tone with decorated fins. Requires soft, acidic water; will struggle in hard or alkaline tanks. A conservation priority species best suited to a carefully managed nano or species tank.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "An active, surface-orientated fish that forms loose schools; males display prominently to each other and to females with spread fins, but serious fighting is rare. Best kept in groups with calm, similarly sized companions in a well-planted tank.",
+    "reproduction": "Egg-scatterer; adhesive eggs are deposited individually among fine-leaved plants or Java moss over several weeks and hatch in 10-14 days at 25 degrees C. No parental care; adults may eat eggs.",
+    "dimorphism": "Males develop elongated, flag-like dorsal, anal, and pectoral fins with brighter coloration; females are smaller and plainer with shorter fins."
   },
   {
     "id": "delicate-blue-eye",
@@ -18080,7 +18085,10 @@
     "priceRange": "$$",
     "description": "A small, peaceful blue-eye from sunlit swamps, billabongs, and slow streams of northern Australia and New Guinea. Males have elegantly elongated fin rays and display vivid coloration. Prefers warm water with dense surface vegetation. Best kept as a species tank or with other small, non-competitive fish. Feed live or frozen micro-foods for best results.",
     "waterType": "freshwater",
-    "tankRegion": "top"
+    "tankRegion": "top",
+    "behavior": "An active, surface-orientated fish that forms loose schools; males display prominently to each other and to females with spread fins, but serious fighting is rare. Best kept in groups with calm, similarly sized companions in a well-planted tank.",
+    "reproduction": "Egg-scatterer; adhesive eggs are deposited individually among fine-leaved plants or Java moss over several weeks and hatch in 10-14 days at 25 degrees C. No parental care; adults may eat eggs.",
+    "dimorphism": "Males develop elongated, flag-like dorsal, anal, and pectoral fins with brighter coloration; females are smaller and plainer with shorter fins."
   },
   {
     "id": "pike-livebearer",
@@ -18131,7 +18139,9 @@
     "description": "A hardy, colorful platy from warm springs and slow-moving waters of northeastern Mexico, noted for highly variable color patterns that have driven extensive selective breeding. Tolerates cooler temperatures than most other livebearers. Peaceful and undemanding; thrives in hard, alkaline water with a planted setup. An excellent beginner fish.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; females give birth to 10â€“50 fry every 4â€“6 weeks."
+    "behavior": "An active, shoaling livebearer found at all tank levels. Males frequently court females and spar briefly with each other, but aggression is rarely harmful. Hardy and adaptable to a wide range of conditions.",
+    "reproduction": "Livebearer; females give birth to 10â€“50 fry every 4â€“6 weeks.",
+    "dimorphism": "Males are smaller and slimmer with a gonopodium (modified anal fin) and often brighter coloration; females are larger and noticeably rounder-bodied, especially when gravid."
   },
   {
     "id": "montezuma-swordtail",
@@ -18157,7 +18167,9 @@
     "description": "A distinctive wild swordtail from northeastern Mexico, notable for its horizontally-extended sword (unlike the downward-angled sword of most swordtails) and metallic green coloration. Primarily kept by livebearer enthusiasts rather than the mainstream hobby. Requires hard, alkaline water. Males can harass females â€” maintain more females than males.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; females give birth to small broods of live fry."
+    "behavior": "An active, shoaling livebearer found at all tank levels. Males frequently court females and spar briefly with each other, but aggression is rarely harmful. Hardy and adaptable to a wide range of conditions.",
+    "reproduction": "Livebearer; females give birth to small broods of live fry.",
+    "dimorphism": "Males are smaller and slimmer with a gonopodium (modified anal fin) and often brighter coloration; females are larger and noticeably rounder-bodied, especially when gravid."
   },
   {
     "id": "pygmy-swordtail",
@@ -18183,7 +18195,9 @@
     "description": "The smallest swordtail species, endemic to the Rio Axtla in northeastern Mexico. Lacks the typical sword of larger swordtails. Requires cool, hard water with excellent filtration and frequent water changes â€” more delicate than common swordtails. Feeds on algae and plant material among dense vegetation. Primarily available through specialist livebearer breeders.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; females produce small broods of rarely more than 10 fry."
+    "behavior": "An active, shoaling livebearer found at all tank levels. Males frequently court females and spar briefly with each other, but aggression is rarely harmful. Hardy and adaptable to a wide range of conditions.",
+    "reproduction": "Livebearer; females produce small broods of rarely more than 10 fry.",
+    "dimorphism": "Males are smaller and slimmer with a gonopodium (modified anal fin) and often brighter coloration; females are larger and noticeably rounder-bodied, especially when gravid."
   },
   {
     "id": "spiketail-platy",
@@ -18209,7 +18223,9 @@
     "description": "A tiny, rarely seen livebearer endemic to the Soto La Marina River system in Tamaulipas, Mexico, inhabiting springs, streams, and slow-moving ponds. Named for the spike-like extension of the tail fin in males. Peaceful and suitable for a small, carefully managed tank. Prefers cool, hard water and dense aquatic vegetation. Mainly found with specialist breeders.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; gestation is 24â€“35 days with 20â€“50 fry per brood."
+    "behavior": "An active, shoaling livebearer found at all tank levels. Males frequently court females and spar briefly with each other, but aggression is rarely harmful. Hardy and adaptable to a wide range of conditions.",
+    "reproduction": "Livebearer; gestation is 24â€“35 days with 20â€“50 fry per brood.",
+    "dimorphism": "Males are smaller and slimmer with a gonopodium (modified anal fin) and often brighter coloration; females are larger and noticeably rounder-bodied, especially when gravid."
   },
   {
     "id": "blackbarred-limia",
@@ -18235,6 +18251,7 @@
     "description": "A small, hardy livebearer endemic to fast-flowing, hard-water streams in Jamaica. Males display attractive dark barring and are notably less cannibalistic toward fry than many livebearers. Peaceful and easy to keep; does best in hard, alkaline water with dense planting. An excellent choice for a small livebearer species tank or Caribbean biotope.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "A social livebearer that thrives in groups; males court females actively throughout the day. Peaceful toward similarly sized tankmates. Hardy and tolerant of a wide range of water parameters.",
     "reproduction": "Livebearer; females give birth to 20â€“80 fry approximately every 4 weeks.",
     "dimorphism": "Males are smaller than females and possess a gonopodium."
   },
@@ -18262,7 +18279,9 @@
     "description": "A relatively large limia endemic to southeastern Hispaniola, tolerant of an unusually wide range of salinities from clear springs to hypersaline coastal lagoons. Males develop vivid blue and yellow coloration and establish social hierarchies with competitive displays. Better suited to experienced livebearer keepers than absolute beginners; requires hard or brackish water and a well-structured tank.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; produces numerous fry with no parental care."
+    "behavior": "A social livebearer that thrives in groups; males court females actively throughout the day. Peaceful toward similarly sized tankmates. Hardy and tolerant of a wide range of water parameters.",
+    "reproduction": "Livebearer; produces numerous fry with no parental care.",
+    "dimorphism": "Males are smaller with a gonopodium; females grow considerably larger and become very round-bodied when gravid."
   },
   {
     "id": "cuban-limia",
@@ -18288,7 +18307,9 @@
     "description": "The largest of the commonly kept limias, endemic to Cuba where it inhabits a wide variety of habitats including streams, lakes, estuaries, and mangrove swamps. Females are substantially larger than males. Tolerates cooler temperatures than most tropical livebearers; thrives in hard, alkaline or slightly brackish water. Peaceful and compatible with other robust hard-water fish.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; females give birth to live fry in regular broods."
+    "behavior": "A social livebearer that thrives in groups; males court females actively throughout the day. Peaceful toward similarly sized tankmates. Hardy and tolerant of a wide range of water parameters.",
+    "reproduction": "Livebearer; females give birth to live fry in regular broods.",
+    "dimorphism": "Males are smaller with a gonopodium; females grow considerably larger and become very round-bodied when gravid."
   },
   {
     "id": "metallic-girardinus",
@@ -18632,6 +18653,7 @@
     "description": "A delicate, slow-moving beauty from blackwater peat swamps of Malaysia, Sumatra, and Borneo. Requires very soft, highly acidic water â€” arguably the most demanding of the commonly sold gouramis. Feeds primarily on small live invertebrates; initially reluctant to accept prepared foods. Unusual among labyrinth fish as a maternal mouthbrooder. Keep in a species tank or with other blackwater specialists; avoid boisterous tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Shy and slow-moving; highly sensitive to water-quality fluctuations and temperature changes. Requires soft, acidic, tannin-stained water with very gentle flow. Easily outcompeted at feeding; best suited to a species tank or a very calm, similarly sized community.",
     "reproduction": "Maternal mouthbrooder; female incubates 30â€“40 eggs for 2 weeks.",
     "dimorphism": "Males have a straight lower jaw and a more pointed head, while females have a slightly rounded jaw with expandable skin used during mouthbrooding."
   },
@@ -18658,7 +18680,9 @@
     "description": "A small chocolate gourami from the blackwater peat swamps of South Kalimantan, Borneo. Distinguished from Sphaerichthys osphromenoides by bold, regularly spaced crossbands. Like its relatives, demands very soft, acidic blackwater conditions and live or frozen invertebrate foods. A paternal mouthbrooder. Best maintained as a species tank or with other blackwater specialists.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates the brood."
+    "behavior": "Shy and slow-moving; highly sensitive to water-quality fluctuations and temperature changes. Requires soft, acidic, tannin-stained water with very gentle flow. Easily outcompeted at feeding; best suited to a species tank or a very calm, similarly sized community.",
+    "reproduction": "Paternal mouthbrooder; male incubates the brood.",
+    "dimorphism": "Sexing is difficult outside spawning; males are generally slimmer, and breeding males may show throat coloration differences depending on species."
   },
   {
     "id": "samurai-gourami",
@@ -18684,7 +18708,9 @@
     "description": "A cryptic chocolate gourami from small, shaded forest creeks with abundant leaf litter and wood debris in Kalimantan, Borneo. Mimics a dead leaf as camouflage. Like all Sphaerichthys, it demands highly acidic blackwater with negligible hardness and feeds exclusively on small live invertebrates in the wild. Mouthbrooding species; rarely encountered in the hobby.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Mouthbrooder; incubation by one parent for approximately 2 weeks."
+    "behavior": "Shy and slow-moving; highly sensitive to water-quality fluctuations and temperature changes. Requires soft, acidic, tannin-stained water with very gentle flow. Easily outcompeted at feeding; best suited to a species tank or a very calm, similarly sized community.",
+    "reproduction": "Mouthbrooder; incubation by one parent for approximately 2 weeks.",
+    "dimorphism": "Sexing is difficult outside spawning; males are generally slimmer, and breeding males may show throat coloration differences depending on species."
   },
   {
     "id": "licorice-gourami",
@@ -18710,6 +18736,7 @@
     "description": "A tiny, jewel-like gourami endemic to the blackwater peat swamps of Bangka Island, now Endangered due to habitat loss. Males display spectacular nuptial colors â€” iridescent blue and red fin margins â€” during courtship. Requires extremely soft, acidic water with near-zero hardness and very gentle flow. Feeds only on tiny live invertebrates. A specialist species for the dedicated blackwater aquarist.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "Extremely shy and delicate; thrives only in very soft, acidic water with dim lighting, heavy plant cover, and minimal flow. Males establish small territories and display with fanned fins, but fighting is rare. Best kept as a pair or small group in a species-only tank.",
     "reproduction": "Cave spawner; male guards the bubble nest and mouthbroods the fry.",
     "dimorphism": "Courting males show intense fin colour with a whitish-to-bluish margin and a black subdistal band, while females are far plainer and lack the blue and red banding."
   },
@@ -18736,7 +18763,9 @@
     "description": "One of the smallest and most rarely kept licorice gouramis, from blackwater streams of West Kalimantan, Borneo. Tolerates slightly cooler temperatures than most Parosphromenus species. Like all licorice gouramis, demands extremely soft, acidic water and lives only on tiny live foods such as Artemia nauplii, Daphnia, and micro worms. A conservation-priority blackwater specialist.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Cave spawner; male mouthbroods or guards the fry in a bubble nest."
+    "behavior": "Extremely shy and delicate; thrives only in very soft, acidic water with dim lighting, heavy plant cover, and minimal flow. Males establish small territories and display with fanned fins, but fighting is rare. Best kept as a pair or small group in a species-only tank.",
+    "reproduction": "Cave spawner; male mouthbroods or guards the fry in a bubble nest.",
+    "dimorphism": "Males are more intensely colored with brighter fin patterns; females are smaller, less vividly marked, and show a rounder abdomen when gravid."
   },
   {
     "id": "linke-licorice-gourami",
@@ -18761,7 +18790,9 @@
     "description": "A tiny licorice gourami from blackwater peat swamp streams in Kalimantan, Borneo. Males display three colour forms â€” silver, brownish, or red-spotted â€” and perform elaborate courtship displays. Considered slightly more forgiving than some congeners but still demands very soft, acidic water and a diet of small live invertebrates. Best kept as a species tank or with tiny, non-competitive blackwater cyprinids.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Cave spawner; male guards or mouthbroods the small brood."
+    "behavior": "Extremely shy and delicate; thrives only in very soft, acidic water with dim lighting, heavy plant cover, and minimal flow. Males establish small territories and display with fanned fins, but fighting is rare. Best kept as a pair or small group in a species-only tank.",
+    "reproduction": "Cave spawner; male guards or mouthbroods the small brood.",
+    "dimorphism": "Males are more intensely colored with brighter fin patterns; females are smaller, less vividly marked, and show a rounder abdomen when gravid."
   },
   {
     "id": "thicklipped-gourami",
@@ -18787,6 +18818,7 @@
     "description": "One of the most gentle and easy-going gouramis, endemic to Myanmar. Distinguished by its characteristically thick lips used to pick invertebrates from surface vegetation. Shy and slow-moving; does best in a heavily planted tank with calm tankmates and minimal water flow. Accepts most prepared and frozen foods. A great community gourami for beginners who want something other than the common blue or dwarf gourami.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Peaceful but males can be mildly aggressive toward other male gouramis and sometimes toward females outside spawning. Breathes atmospheric air via labyrinth organ; surface must remain accessible. Slow-moving; avoid boisterous tankmates.",
     "reproduction": "Bubble nest builder; male guards nest and fry.",
     "dimorphism": "Males are larger and more colourful with slightly pointed dorsal and anal fins, while females are plainer and rounder-bodied when gravid."
   },
@@ -18814,6 +18846,7 @@
     "description": "A colorful, moderately sized gourami found across the Indian subcontinent and Myanmar. Males display vivid blue and orange banding and are more assertive than the closely related thick-lipped gourami, with potential inter-male aggression in smaller tanks. Unfussy eater; thrives in planted tanks with floating vegetation and gentle filtration. A rewarding and underappreciated species in the hobby.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Peaceful but males can be mildly aggressive toward other male gouramis and sometimes toward females outside spawning. Breathes atmospheric air via labyrinth organ; surface must remain accessible. Slow-moving; avoid boisterous tankmates.",
     "reproduction": "Bubble nest builder; male constructs the nest and guards fry.",
     "dimorphism": "Males are much more colourful and develop pointed dorsal and anal fins with maturity, while females remain plainer."
   },
@@ -18920,7 +18953,9 @@
     "description": "A large, aggressive combtail endemic to the rivers and streams of Sri Lanka, recognizable by its spiky, comb-like caudal fin extensions. Highly aggressive toward conspecifics and similarly shaped fish â€” not suitable for community tanks. Can coexist with robust, schooling cyprinids in a spacious setup. Feeds on invertebrates and molluscs; accepts earthworms and larger frozen foods.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; male guards the nest aggressively."
+    "behavior": "More aggressive than most gouramis; males are territorial toward conspecifics and may fin-nip or harass smaller fish. Breathes atmospheric air via the labyrinth organ; surface access is essential.",
+    "reproduction": "Bubble nest builder; male guards the nest aggressively.",
+    "dimorphism": "Males develop more elongated caudal fin extensions and are more vividly colored; females are smaller and duller."
   },
   {
     "id": "java-combtail",
@@ -18946,7 +18981,9 @@
     "description": "A large, territorial anabantoid from peat swamps and slow-moving waters of the Malay Peninsula and Greater Sunda Islands. The largest combtail species; requires substantial space and robust tankmates that can defend themselves. Predatory and aggressive â€” will eat smaller fish and fight with conspecifics. Warmer water than the Sri Lankan combtail; tolerates a wider pH range.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; male guards eggs and fry."
+    "behavior": "More aggressive than most gouramis; males are territorial toward conspecifics and may fin-nip or harass smaller fish. Breathes atmospheric air via the labyrinth organ; surface access is essential.",
+    "reproduction": "Bubble nest builder; male guards eggs and fry.",
+    "dimorphism": "Males develop more elongated caudal fin extensions and are more vividly colored; females are smaller and duller."
   },
   {
     "id": "ornate-ctenopoma",
@@ -19025,6 +19062,7 @@
     "description": "A cold-tolerant paradisefish from rice paddies, ponds, and slow streams of China and Korea. Exceptionally hardy â€” can survive near-freezing temperatures and even remain active when shallow water bodies freeze over. Lacks the elongated tail extensions of the common paradise fish; has a rounded caudal fin. Males are territorial with each other but manageable in a spacious planted tank with robust tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Males are bold and territorial; two males in a sparsely decorated tank will fight seriously. Highly resilient and tolerant of a wide temperature and water-quality range. Breathes atmospheric air via labyrinth organ.",
     "reproduction": "Bubble nest builder; male constructs the nest and guards eggs and fry.",
     "dimorphism": "Males are larger and have extended soft rays in the dorsal, anal and caudal fins."
   },
@@ -19052,7 +19090,9 @@
     "description": "A dark, attractively marked paradisefish endemic to Vietnam, closely related to the common paradise fish but with deeper, more uniform dark pigmentation. Hardy and adaptable; tolerates a wide temperature range. Males are territorial toward each other but similar in behavior to Macropodus opercularis. Does best in a planted tank with plenty of cover and similarly-sized tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are bold and territorial; two males in a sparsely decorated tank will fight seriously. Highly resilient and tolerant of a wide temperature and water-quality range. Breathes atmospheric air via labyrinth organ.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are more vividly colored with longer, more elaborate finnage; females are smaller and paler with a rounder body."
   },
   {
     "id": "redback-paradisefish",
@@ -19078,7 +19118,9 @@
     "description": "A rarely encountered paradisefish endemic to hill streams of the Quang Tri River basin in central Vietnam, inhabiting areas with submerged roots and overhanging vegetation. Distinguished by its striking red dorsal and caudal coloration. Care requirements are similar to other Macropodus species â€” tolerates a range of temperatures, prefers a planted tank, and males are territorial with one another.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are bold and territorial; two males in a sparsely decorated tank will fight seriously. Highly resilient and tolerant of a wide temperature and water-quality range. Breathes atmospheric air via labyrinth organ.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are more vividly colored with longer, more elaborate finnage; females are smaller and paler with a rounder body."
   },
   {
     "id": "threestripe-gourami",
@@ -19155,6 +19197,7 @@
     "description": "A peaceful, subtly attractive gourami with an elongated spike-like central tail ray, found across India, Sri Lanka, Myanmar, and the Malay Peninsula. Shy and best kept in a quiet, dimly lit, planted tank; prefers live or frozen micro-foods over dried preparations. Can be kept as a pair or small group with calm, small cyprinids. A cave or coconut shell is essential for spawning.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "A retiring, peaceful labyrinth fish suited to quiet community tanks or species setups. Males display briefly to each other and to females but rarely cause injury. Prefers low flow and dense plant cover.",
     "reproduction": "Bubble nest builder in a cave or crevice; male guards the nest and fry.",
     "dimorphism": "Males have extended dorsal, anal and caudal fins with more intense colour and pale bodies, while females darken in colour."
   },
@@ -19182,7 +19225,9 @@
     "description": "A close relative of the spiketail paradisefish, endemic to ditches, swamps, and slow streams in Kerala, southern India. Slightly larger and prefers slightly warmer water than P. cupanus. Peaceful and shy; requires a heavily planted setup with gentle filtration and a cave for breeding. Both parents tend the bubble nest. Infrequently available in the hobby.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Bubble nest builder; both parents guard the nest and fry."
+    "behavior": "A retiring, peaceful labyrinth fish suited to quiet community tanks or species setups. Males display briefly to each other and to females but rarely cause injury. Prefers low flow and dense plant cover.",
+    "reproduction": "Bubble nest builder; both parents guard the nest and fry.",
+    "dimorphism": "Males are more colorful with longer, more elaborate fins; females are smaller, duller, and rounder-bodied when gravid."
   },
   {
     "id": "ornate-paradisefish",
@@ -19234,6 +19279,7 @@
     "description": "A wild betta from stagnant pools, ditches, and paddy fields of Thailand and the Malay Peninsula. Despite the species epithet ('peaceful'), males do fight â€” though less intensively than the common betta. Males display iridescent blue scaling and a distinctive red crescent on the tail fin. Best kept in a single-species tank or with very small, non-confrontational fish. Prefers live or frozen invertebrate foods.",
     "waterType": "freshwater",
     "tankRegion": "top",
+        "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
     "reproduction": "Bubble nest builder; male constructs the nest and guards the fry.",
     "dimorphism": "Males are more colourful and develop extended fins as they mature, while females are plainer."
   },
@@ -19261,6 +19307,7 @@
     "description": "A bubble-nesting wild betta from sluggish ditches, rice paddies, and swamps of eastern Thailand and central Laos. Males display brilliant iridescent green scaling on the opercles and a barred caudal fin. Similar care to B. imbellis; males are territorial toward each other but generally manageable. Thrives in a heavily planted, low-flow tank. Prefers live or frozen small invertebrates alongside dried foods.",
     "waterType": "freshwater",
     "tankRegion": "top",
+        "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
     "reproduction": "Bubble nest builder; male guards the nest and fry.",
     "dimorphism": "Males are more colourful and develop extended fins as they mature, while females are plainer."
   },
@@ -19288,7 +19335,9 @@
     "description": "A distinctively colored wild betta endemic to Samut Sakhon Province, Thailand, inhabiting brackish nipa palm swamps where it uses water-filled leaf axils as breeding sites. Uniquely among bubble-nesting bettas, it tolerates and benefits from slightly hard, alkaline to slightly brackish water. Males display iridescent blue-green scaling. Best kept in a species tank with dense cover.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male constructs the nest in floating vegetation or plant structures."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male constructs the nest in floating vegetation or plant structures.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "eastern-emerald-betta",
@@ -19313,7 +19362,9 @@
     "description": "A small wild betta from shallow marshes, grass fields, and paddy fields in eastern Thailand and Cambodia. Very closely related to B. smaragdina and B. imbellis; often confused with the latter in the hobby. Males display iridescent emerald-green coloration. Peaceful relative to most bettas; males can sometimes coexist with sufficient cover. Prefers live or frozen micro-foods.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "whiteseam-betta",
@@ -19339,6 +19390,7 @@
     "description": "A tiny paternal mouthbrooding betta from shallow, leaf-littered forest streams in East Kalimantan. Named for the distinctive white margins on the fins of both sexes. One of the more peaceful and community-tolerant wild bettas; can be kept in small groups if the tank is well-planted. Requires acidic, soft water and small live or frozen invertebrate foods.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates the brood for 10â€“21 days.",
     "dimorphism": "Males are more colourful with a broader head shape than females."
   },
@@ -19366,6 +19418,7 @@
     "description": "A small, striking paternal mouthbrooding betta from blackwater forest streams in the Mahakam River basin of East Kalimantan. Named for its somewhat snakehead-like head profile. Males display brilliant red-orange coloration. One of the easiest wild mouthbrooding bettas to keep; tolerates groups. Requires highly acidic, very soft water and small live or frozen foods such as Daphnia and Artemia.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates the brood for approximately 2 weeks.",
     "dimorphism": "Adult males are more colourful and have a broader head shape than females."
   },
@@ -19393,6 +19446,7 @@
     "description": "One of the largest and most spectacular wild bettas, endemic to Brunei and Sarawak on Borneo and Vulnerable on the IUCN Red List. Males display intense red coloration with iridescent red opercular patches. Requires cool, highly acidic, soft blackwater and a diet of high-quality live or frozen invertebrate foods. Males fight constantly â€” keep only as a bonded pair. A prestigious, demanding species for the specialist.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates the brood for up to 30 days.",
     "dimorphism": "Males grow larger and more colourful, with a broader head and more extended fins than females."
   },
@@ -19419,7 +19473,9 @@
     "description": "One of the largest betta species, reaching over 12 cm, from forest streams in the Kayan and Howong drainages of East Kalimantan. A paternal mouthbrooder like other members of the unimaculata complex. More peaceful than bubble-nesting bettas toward other species but males spar with each other. Prefers cooler, clear water and a diet of meaty live or frozen foods. Needs a tightly covered tank as it is a strong jumper.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“4 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“4 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "patoti-betta",
@@ -19444,7 +19500,9 @@
     "description": "A large paternal mouthbrooding betta restricted to southern East Kalimantan, Borneo. Part of the unimaculata group of large mouthbrooders. Requires slightly acidic, soft water and a carnivore diet of live or frozen invertebrates and small fish. Males are territorial with conspecifics; best kept as a single pair or individually. A secure lid is essential.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“4 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“4 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "ocellated-betta",
@@ -19469,7 +19527,9 @@
     "description": "A medium-sized paternal mouthbrooding betta from slow ravines and isolated pools surrounded by leaf litter in northeastern Borneo. Feeds primarily on terrestrial insects in the wild; accepts live or frozen invertebrates in captivity. A gifted jumper â€” cover the tank securely. Males compete but overall less aggressive than bubble-nesting bettas toward other species.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates for 2â€“3 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates for 2â€“3 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "penang-betta",
@@ -19495,6 +19555,7 @@
     "description": "A widespread paternal mouthbrooding betta from forest streams and hill rivers of the Malay Peninsula, Penang, and Sumatra. Inhabits areas with overhanging vegetation, submerged roots, and leaf litter rather than dense aquatic vegetation. Less aggressive than most bettas; pairs can be kept together without constant fighting. Feeds on insects and invertebrates. Requires a tightly fitted lid.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“4 weeks.",
     "dimorphism": "Males grow larger with a broader head, more iridescent head scaling and more extended fins than females."
   },
@@ -19521,7 +19582,9 @@
     "description": "A paternal mouthbrooding betta endemic to acidic peat swamps of Johor, Malaysia, among the most extreme blackwater specialists of its genus. Requires exceptionally acidic, very soft water with negligible hardness. Males display a vivid blue-green iridescence. Feeds on small live invertebrates; reluctant to accept frozen or dried foods. For the dedicated blackwater specialist only.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "javan-betta",
@@ -19547,6 +19610,7 @@
     "description": "A paternal mouthbrooding betta from streams and standing waters of Java, Indonesia. One of the less aggressive wild bettas; pairs and small groups can coexist with adequate cover. Males display spotted patterning that gives the species its name. Requires soft, acidic to neutral water and small live or frozen invertebrates for best condition. A tightly fitted lid is essential.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks.",
     "dimorphism": "Mature males have a broader head and more iridescent scaling on the head, body and unpaired fins, and are more colourful than females."
   },
@@ -19574,7 +19638,9 @@
     "description": "A paternal mouthbrooding betta from fast-flowing hill streams of Borneo, found amid submerged leaf litter, tree roots, and overhanging bank vegetation. Subtly attractive with fine horizontal banding. Pairs and small groups can be maintained together if sufficient cover is provided. Prefers small live or frozen invertebrates. Requires a tight-fitting lid and leaf-litter dÃ©cor for natural behavior.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "wine-red-betta",
@@ -19600,6 +19666,7 @@
     "description": "A diminutive, deep wine-red betta from blackwater peat swamps of Sumatra and Malaysia. Males display vivid crimson bodies with iridescent green fin margins. Bubble-nesting species that requires very soft, acidic blackwater with minimal hardness. Aggressive toward conspecifics â€” best kept as a solitary individual or as a single pair with dense cover. Prone to obesity; feed sparingly with live or frozen micro-foods.",
     "waterType": "freshwater",
     "tankRegion": "top",
+        "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
     "reproduction": "Bubble nest builder; male guards the nest and fry.",
     "dimorphism": "Males are more intensely coloured with longer fins, while females are duller."
   },
@@ -19626,7 +19693,9 @@
     "description": "One of the smallest members of the coccina complex, from highly acidic peat swamp forests in Sarawak and adjacent Malaysia. Brown base coloration with a striking iridescent blue-green spot on the flank. Demands extreme blackwater conditions with very low hardness and negligible dissolved minerals. Bubble-nesting species; best kept as a solitary individual or single pair. Feed tiny live or frozen invertebrates.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "selangor-betta",
@@ -19652,7 +19721,9 @@
     "description": "A tiny, Endangered bubble-nesting betta endemic to a very small area of peat swamp forest in Selangor, Malaysia. Among the most specialized blackwater bettas â€” requires extremely acidic water with near-zero hardness in a well-shaded, densely planted tank. Closely related to B. coccina and B. brownorum. Captive breeding populations are vital for conservation. Not a fish for the average aquarist.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "tussya-betta",
@@ -19678,7 +19749,9 @@
     "description": "A tiny coccina-group bubble-nesting betta from extremely acidic peat swamps south of Pekan, Pahang, Malaysia. Among the more temperature-sensitive wild bettas, preferring cooler conditions than most tropical species. Demands near-zero hardness blackwater with very low pH. Males display reddish coloration typical of the coccina group. Best kept alone or as a single pair in a dedicated blackwater setup.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "redfin-betta",
@@ -19703,7 +19776,9 @@
     "description": "A diminutive coccina-group betta from blackwater peat swamp forests with very little sunlight in West Kalimantan. Males display vivid red finnage against a darker body. Requires extreme blackwater conditions with negligible hardness and highly acidic pH. Keeps well only in a dedicated species tank or blackwater setup. Feeds on tiny live or frozen invertebrates such as Daphnia and Artemia nauplii.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "persephone-betta",
@@ -19729,7 +19804,9 @@
     "description": "A tiny Endangered betta from the blackwater peat swamps of Johor, Malaysia, threatened by oil palm plantation expansion. Males are largely blue-black with a striking dark, jewel-like appearance. Like all coccina-group bettas, demands highly acidic, extremely soft blackwater with minimal flow. A bubble-nesting species. Captive breeding programs are helping preserve this rare and exquisite fish.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "hendra-betta",
@@ -19754,7 +19831,9 @@
     "description": "A Critically Endangered coccina-group betta described in 2013, from shallow peat swamps of the Sebangau drainage in Central Kalimantan. Inhabits water just 5â€“50 cm deep among dense aquatic vegetation. Requires highly acidic blackwater with near-zero hardness. Only available through specialist breeders. Like all coccina-group bettas, best kept in a single-species blackwater setup.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "burdigala-betta",
@@ -19780,7 +19859,9 @@
     "description": "One of the smallest coccina-group bettas, endemic to peat swamp and secondary forest habitats on Bangka Island, Indonesia. Named for its wine-burgundy coloration. Requires extremely acidic, soft blackwater with virtually no dissolved minerals. Rarely available except through specialist breeders. Best kept in a tiny, dedicated blackwater species tank with dim lighting and dense floating vegetation.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "dwarf-mouthbrooding-betta",
@@ -19806,7 +19887,9 @@
     "description": "A Vulnerable paternal mouthbrooding betta from swamp forests and forest streams in West Kalimantan, Borneo. One of the smaller mouthbrooding bettas. Requires soft, acidic water and live or frozen invertebrate foods. Can be kept as a pair or small group with adequate shelter and a heavily planted blackwater setup. Rarely seen in the hobby outside specialist circles.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“3 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“3 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "foersch-betta",
@@ -19831,7 +19914,9 @@
     "description": "A paternal mouthbrooding betta from forest swamp streams with dense vegetation in Central and West Kalimantan, Indonesian Borneo. Males display orange-red opercular bars and extended finnage. Requires soft, acidic blackwater conditions and a diet of live or frozen invertebrates. Best kept as a single pair or alone; males can be aggressive with each other. A firm favourite among Betta enthusiasts.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "strohi-betta",
@@ -19856,7 +19941,9 @@
     "description": "A paternal mouthbrooding betta from the peat swamp forests of South Kalimantan, Borneo, closely related to B. foerschi. Males display attractive reddish-brown coloration with elongated finnage. Requires acidic, soft blackwater and a carnivore diet of live or frozen invertebrates. Best kept as a single pair in a dedicated blackwater species tank. Infrequently available in the hobby.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks."
+    "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
+    "reproduction": "Paternal mouthbrooder; male incubates for approximately 2 weeks.",
+    "dimorphism": "Males are more vividly colored and develop longer fins; females are smaller and plainer, typically showing a white ovipositor spot when gravid."
   },
   {
     "id": "toba-betta",
@@ -19882,6 +19969,7 @@
     "description": "An Endangered paternal mouthbrooding betta endemic to peat swamps of northern Sumatra near Lake Toba. Despite its common name, not closely related to B. splendens â€” males do not build bubble nests. Requires highly acidic, soft blackwater typical of Sumatran peat swamps. Males display vivid coloration. A sought-after species among wild Betta enthusiasts; only available through specialist breeders.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates the brood for approximately 2 weeks.",
     "dimorphism": "Males are more colourful and develop more-extended unpaired fins than females."
   },
@@ -19909,6 +19997,7 @@
     "description": "A paternal mouthbrooding betta from limestone hill streams and sluggish marshes of Krabi Province, southern Thailand. Unusual among wild bettas for its preference for neutral to slightly alkaline water â€” reflecting its limestone karst habitat. Less aggressive than most bettas and can be kept as a pair or small group. Feeds on small aquatic and terrestrial invertebrates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates the brood for 2â€“3 weeks.",
     "dimorphism": "Males grow larger with a broader head, more iridescent head scaling and more extended fins than females."
   },
@@ -19936,6 +20025,7 @@
     "description": "A paternal mouthbrooding betta from swamps in South Kalimantan, Indonesian Borneo. One of the larger mouthbrooding bettas; requires a longer tank footprint than smaller species. Subdued but attractive coloration. Feeds on small live or frozen invertebrates; reluctant with dried food alone. Best kept alone or as a single pair with plenty of cover. A tightly fitted lid is essential.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "Less combative than bubble-nesting bettas; males may coexist in a heavily planted species tank with distinct territories. Pairs are secretive and prefer low-flow, dimly lit conditions with dense vegetation. Breathes atmospheric air via the labyrinth organ; surface must remain unobstructed.",
     "reproduction": "Paternal mouthbrooder; male incubates the brood for approximately 2 weeks.",
     "dimorphism": "Males grow larger with a broader head, more iridescent head scaling and more extended fins than females."
   },
@@ -19963,7 +20053,9 @@
     "description": "A large, slender bubble-nesting betta from peat swamp streams of Sumatra and the Malay Peninsula, primarily hunting insects â€” especially damselfly larvae â€” at the water surface. One of the less commonly kept large bettas; requires a spacious, covered tank with acidic, soft water. Aggressive with conspecifics; best kept individually or as a single pair. Accepts dried food but does best on live or frozen invertebrates.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Bubble nest builder; male guards the nest and fry."
+    "behavior": "Males are highly territorial toward other males and will fight when in sight of each other; keep only one male per tank unless heavily planted to break sightlines. Generally peaceful toward dissimilar species. Breathes atmospheric air via labyrinth organ and must have unobstructed surface access.",
+    "reproduction": "Bubble nest builder; male guards the nest and fry.",
+    "dimorphism": "Males are considerably more colorful and develop longer, more elaborate fins; females are smaller and duller, typically displaying a white ovipositor spot when gravid."
   },
   {
     "id": "keyhole-cichlid",
@@ -20042,7 +20134,9 @@
     "description": "A Vulnerable cichlid endemic to Pacific-slope streams and lakes of Costa Rica. Named for the T-shaped bar pattern on the flank. Both sexes are attractively colored. Males can be highly aggressive toward females not in spawning condition â€” provide ample space and separate if necessary. Strong biparental care instincts; excellent parents. Omnivorous and undemanding in feeding.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents guard eggs and fry aggressively."
+    "behavior": "Monogamous pair-bonder that vigorously defends its territory during breeding, sometimes harassing or injuring other tank inhabitants. Generally calmer outside the breeding season. Digs substrate and may uproot plants when spawning.",
+    "reproduction": "Open spawner; both parents guard eggs and fry aggressively.",
+    "dimorphism": "Males grow somewhat larger; females develop brighter belly coloration during spawning condition. Sexes are otherwise difficult to distinguish."
   },
   {
     "id": "cutteri-cichlid",
@@ -20068,7 +20162,9 @@
     "description": "A moderately sized Central American cichlid from Atlantic-slope rivers of Honduras and Guatemala. Males are larger and display more vivid coloration than females. Territorial during spawning but manageable in a spacious tank with robust tankmates. Biparental care; both parents defend eggs and fry. An undemanding feeder that accepts most prepared foods alongside live and frozen items.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents guard eggs and fry."
+    "behavior": "Monogamous pair-bonder that vigorously defends its territory during breeding, sometimes harassing or injuring other tank inhabitants. Generally calmer outside the breeding season. Digs substrate and may uproot plants when spawning.",
+    "reproduction": "Open spawner; both parents guard eggs and fry.",
+    "dimorphism": "Males grow somewhat larger; females develop brighter belly coloration during spawning condition. Sexes are otherwise difficult to distinguish."
   },
   {
     "id": "honduran-red-point",
@@ -20120,7 +20216,9 @@
     "description": "A handsome cichlid from Atlantic-slope rivers and lakes from Belize to Nicaragua, named for its striking blue eyes. Blue body with black vertical stripes; females develop vivid orange bellies during spawning. Tolerates a wide temperature range. Territorial during breeding but moderately manageable for a Central American cichlid. Both parents provide care for eggs and fry.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "Monogamous pair-bonder that vigorously defends its territory during breeding, sometimes harassing or injuring other tank inhabitants. Generally calmer outside the breeding season. Digs substrate and may uproot plants when spawning.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males grow somewhat larger; females develop brighter belly coloration during spawning condition. Sexes are otherwise difficult to distinguish."
   },
   {
     "id": "nicaragua-cichlid",
@@ -20146,6 +20244,7 @@
     "description": "A large, spectacular cichlid from Lake Nicaragua and the San Juan River drainage, displaying stunning mosaic coloration with orange and green flanks. Relatively peaceful for its size among Central American cichlids. Prefers hard, alkaline water; will not thrive in acidic conditions. Digs enthusiastically â€” avoid delicate plants. Omnivorous; accepts pellets, frozen foods, and vegetables.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "A moderately aggressive Central American cichlid that forms monogamous pairs. Territorial during breeding, sometimes uprooting plants and rearranging substrate; generally manageable with other medium-sized, robust fish.",
     "reproduction": "Open spawner or cave spawner; strong biparental care.",
     "dimorphism": "Males grow larger and develop a nuchal hump with the lateral stripe reduced to a flank spot, while the smaller females are more intensely coloured and keep the full black stripe."
   },
@@ -20173,7 +20272,9 @@
     "description": "A Lake Nicaragua cichlid named for its resemblance to the African Tropheus in behavior and diet. Grazes on aufwuchs â€” algae and organic material covering rocks and submerged wood. Colorful and active; prefers rocky dÃ©cor with algae growth. Diet must include significant vegetable matter or spirulina-based foods. Territorial with its own kind; provide ample space and structure.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents guard eggs and fry."
+    "behavior": "A moderately aggressive Central American cichlid that forms monogamous pairs. Territorial during breeding, sometimes uprooting plants and rearranging substrate; generally manageable with other medium-sized, robust fish.",
+    "reproduction": "Open spawner; both parents guard eggs and fry.",
+    "dimorphism": "Males grow larger with more pointed dorsal and anal fins; females are typically smaller and display brighter orange-red coloration on the abdomen during spawning."
   },
   {
     "id": "green-texas-cichlid",
@@ -20199,6 +20300,7 @@
     "description": "A large, iridescent cichlid from Atlantic-slope rivers of northeastern Mexico, covered in brilliant pearl-green spotting. Often confused with the Texas cichlid (H. cyanoguttatus). Highly territorial, especially during breeding â€” treats smaller fish as prey. Digs enthusiastically. Despite its aggression, an undemanding feeder that accepts pellets, frozen food, and vegetables. Best with similarly aggressive, large tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "A large, robust cichlid that establishes a firm territory and may uproot plants and rearrange substrate. Aggressive toward tankmates, especially during breeding; best kept with other large, robust fish.",
     "reproduction": "Open spawner; strong biparental care of eggs and fry.",
     "dimorphism": "Females carry a black blotch on the dorsal fin and are often longer and deeper-bodied, while males develop a nuchal hump with age."
   },
@@ -20226,7 +20328,9 @@
     "description": "An Endangered cichlid endemic to the springs and karst systems of the upper RÃ­o Verde and La Media Luna in San Luis PotosÃ­, Mexico. Adults display distinctive black-and-white to grey polymorphic coloration that deepens during breeding. Prefers hard, alkaline spring water. Feeds on fish, aquatic insects, algae, and invertebrates. Population has declined dramatically since the 1950s; captive stocks assist conservation.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "A large, robust cichlid that establishes a firm territory and may uproot plants and rearrange substrate. Aggressive toward tankmates, especially during breeding; best kept with other large, robust fish.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males grow considerably larger and may develop a pronounced nuchal hump with age; females are smaller and lack the hump."
   },
   {
     "id": "yellow-labridens-cichlid",
@@ -20252,7 +20356,9 @@
     "description": "A large cichlid from the warm karstic spring of La Media Luna and the Panuco River system in Mexico. Named for its distinctive thick lips adapted for scraping aufwuchs and extracting molluscs. Yellow color morph most common in the hobby. Requires hard, alkaline water and a large tank. Moderately territorial; manageable with large, robust tankmates. An impressive species for the large cichlid enthusiast.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "A large, robust cichlid that establishes a firm territory and may uproot plants and rearrange substrate. Aggressive toward tankmates, especially during breeding; best kept with other large, robust fish.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males grow considerably larger and may develop a pronounced nuchal hump with age; females are smaller and lack the hump."
   },
   {
     "id": "ellioti-firemouth",
@@ -20278,7 +20384,9 @@
     "description": "A close relative of the common firemouth cichlid from the PapaloapÃ¡n River basin in Mexico. Displays the classic fire-throat threat display when intimidated, spreading its gill covers to reveal brilliant red coloration. Moderately territorial; typically more peaceful than larger Central American cichlids. Omnivorous and undemanding. Provides attentive biparental care; pairs defend eggs and fry vigorously.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "Displays a characteristic threat posture by flaring gill covers to expose red, eye-like markings on the lower gill membranes. Generally less aggressive than other Central American cichlids of similar size; pairs defend territory actively during breeding.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males are generally larger with a more pronounced forehead profile; females tend to be smaller with slightly more intense red on the belly during spawning."
   },
   {
     "id": "blue-firemouth",
@@ -20304,7 +20412,9 @@
     "description": "A firemouth relative from lakes and warm lagoons of Belize and the Motagua River basin in Honduras. Distinguished from the common firemouth by more intense blue iridescence and a slightly different flank pattern. Performs the same impressive gill-flare threat display. Prefers warm, hard, alkaline water typical of Central American lowland lakes. Relatively peaceful except during spawning; forms strong pair bonds.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "Displays a characteristic threat posture by flaring gill covers to expose red, eye-like markings on the lower gill membranes. Generally less aggressive than other Central American cichlids of similar size; pairs defend territory actively during breeding.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males are generally larger with a more pronounced forehead profile; females tend to be smaller with slightly more intense red on the belly during spawning."
   },
   {
     "id": "pasion-firemouth",
@@ -20329,7 +20439,9 @@
     "description": "A firemouth cichlid from the Usumacinta River drainage of Mexico and Guatemala. Distinguishable from the common firemouth by a dark gullet coloration visible during the gill-flare display. Prefers harder, more alkaline water than most firemouth relatives. Territorial during breeding. Both parents provide strong biparental care. Omnivorous and accepts most prepared and frozen cichlid foods.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "Displays a characteristic threat posture by flaring gill covers to expose red, eye-like markings on the lower gill membranes. Generally less aggressive than other Central American cichlids of similar size; pairs defend territory actively during breeding.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males are generally larger with a more pronounced forehead profile; females tend to be smaller with slightly more intense red on the belly during spawning."
   },
   {
     "id": "redhead-cichlid",
@@ -20381,7 +20493,9 @@
     "description": "A large, elegant cichlid from the Usumacinta River drainage of Mexico, named for its silvery-white base coloration. Related to the redhead cichlid but smaller and less frequently encountered in the hobby. Moderately aggressive; manageable with large, similarly sized tankmates in a spacious tank. Omnivorous and accepts most prepared cichlid foods. Provides strong parental care during breeding.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "A mid-sized Central American cichlid that is territorial, especially when breeding. Pairs bond strongly and defend their spawning site aggressively; best kept with similarly robust tankmates.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males grow larger; females may show brighter belly coloration during spawning condition."
   },
   {
     "id": "pearsei-cichlid",
@@ -20485,7 +20599,9 @@
     "description": "A large, highly predatory cichlid from Atlantic-slope rivers of Central America, closely related to the guapote. Distinguished by a spotted yellow pattern â€” the 'yellow jacket.' Feeds primarily on live fish; a major piscivore. Aggressive and territorial; only suitable for very large tanks with no smaller tankmates. Both parents produce large clutches of 500â€“700 eggs and guard them intensively.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental guarding of large egg clutches."
+    "behavior": "A large, highly predatory cichlid that consumes any fish small enough to swallow whole. Strongly territorial; adults are best kept as a single specimen or as a proven pair in a large tank with only very robust, similarly sized tankmates.",
+    "reproduction": "Open spawner; biparental guarding of large egg clutches.",
+    "dimorphism": "Males grow significantly larger; females may show more intense spotting or brighter coloration during spawning."
   },
   {
     "id": "motaguense-cichlid",
@@ -20511,7 +20627,9 @@
     "description": "A large, predatory guapote-type cichlid from the Motagua River drainage of Guatemala and Honduras, with some populations on the Pacific slope. Sometimes called the false yellow jacket for its resemblance to P. friedrichsthalii. Hunts fish, aquatic insects, and terrestrial insects in moderate to fast-flowing river sections. Highly aggressive; requires a very large dedicated tank.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; strong biparental care of eggs and fry."
+    "behavior": "A large, highly predatory cichlid that consumes any fish small enough to swallow whole. Strongly territorial; adults are best kept as a single specimen or as a proven pair in a large tank with only very robust, similarly sized tankmates.",
+    "reproduction": "Open spawner; strong biparental care of eggs and fry.",
+    "dimorphism": "Males grow significantly larger; females may show more intense spotting or brighter coloration during spawning."
   },
   {
     "id": "regani-cichlid",
@@ -20536,7 +20654,9 @@
     "description": "A large herbivorous cichlid from the Coatzacoalcos River basin in Mexico, grazing on aufwuchs, vegetable bottom debris, and algae. Not a commonly available species outside specialist cichlid circles. Requires a diet dominated by plant matter and a relatively narrow temperature range. Moderately territorial during spawning; manageable with robust tankmates in a spacious tank with rocky dÃ©cor.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+    "behavior": "A mid-sized Central American cichlid that is territorial, especially when breeding. Pairs bond strongly and defend their spawning site aggressively; best kept with similarly robust tankmates.",
+    "reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males grow larger; females may show brighter belly coloration during spawning condition."
   },
   {
     "id": "haitian-cichlid",
@@ -20614,6 +20734,7 @@
     "description": "A large, disc-shaped cichlid from the Amazon basin, named for the prominent dark triangular blotch on its flank that becomes more intense during spawning. Surprisingly peaceful for its size â€” can be kept with smaller fish including tetras. Primarily herbivorous; will consume aquarium plants so provide vegetable matter in the diet. Best kept as a pair or small group with plenty of open swimming space.",
     "waterType": "freshwater",
     "tankRegion": "middle",
+        "behavior": "A peaceful, slow-moving cichlid closely related to discus; thrives in groups and pairs. Sensitive to water quality; requires warm, soft, acidic water and a well-maintained tank. May nibble soft-leaved plants.",
     "reproduction": "Open spawner; both parents guard eggs and fry on flat surfaces.",
     "dimorphism": "The sexes are not noticeably dimorphic and are difficult to tell apart externally."
   },
@@ -20641,7 +20762,9 @@
     "description": "A rare blackwater uaru from the Atabapo River in Venezuela, classified as Vulnerable by the IUCN due to gold mining threatening its habitat. Distinguished from the common uaru by a panda-like black-and-white pattern. Requires very warm temperatures and extremely soft, acidic blackwater. Peaceful and social; best kept in small groups. Rarely available in the hobby and commands high prices when offered.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental guarding of eggs and fry."
+    "behavior": "A peaceful, slow-moving cichlid closely related to discus; thrives in groups and pairs. Sensitive to water quality; requires warm, soft, acidic water and a well-maintained tank. May nibble soft-leaved plants.",
+    "reproduction": "Open spawner; biparental guarding of eggs and fry.",
+    "dimorphism": "Males grow somewhat larger; females develop a rounder abdomen when gravid. Sexes are otherwise difficult to distinguish outside the breeding season."
   },
   {
     "id": "spotted-severum",
@@ -20746,7 +20869,9 @@
     "description": "A medium-large ambush predator from the Amazon and its tributaries including the Madeira and Branco drainages. Lurks among marginal vegetation waiting to engulf prey. Similar in biology to the better-known C. myersi but with a more southerly range in the Amazon basin proper. Not community-compatible with smaller fish; will consume anything that fits in its large mouth. Both parents guard eggs and fry aggressively.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; strong biparental care of large egg clutches."
+    "behavior": "A large-mouthed ambush predator that consumes fish and invertebrates whole. Territorial and aggressive; best kept as a specimen fish with only very robust or considerably larger tankmates.",
+    "reproduction": "Open spawner; strong biparental care of large egg clutches.",
+    "dimorphism": "Males grow larger than females; subtle color differences may appear during spawning condition."
   },
   {
     "id": "myers-basketmouth",
@@ -20772,7 +20897,9 @@
     "description": "A large-mouthed ambush predator from the Putumayo and Napo rivers of the upper Amazon, sharing the family's characteristic ability to rapidly expand its mouth to engulf prey. Accepts a wide temperature range in captivity. Highly piscivorous; not safe with fish smaller than itself. Both parents deposit and guard over 1,000 eggs on open substrates. Rarely seen in the trade outside specialist cichlid circles.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents guard large clutches of eggs and fry."
+    "behavior": "A large-mouthed ambush predator that consumes fish and invertebrates whole. Territorial and aggressive; best kept as a specimen fish with only very robust or considerably larger tankmates.",
+    "reproduction": "Open spawner; both parents guard large clutches of eggs and fry.",
+    "dimorphism": "Males grow larger than females; subtle color differences may appear during spawning condition."
   },
   {
     "id": "purple-chocolate-cichlid",
@@ -20850,6 +20977,7 @@
     "description": "A graceful substrate-sifting eartheater from the Amazon basin, best kept in groups of 5â€“8 where it establishes stable dominance hierarchies and poses little threat to fish larger than a few millimetres. Named for its noticeably high forehead. Requires a deep sandy substrate and pristine water quality; extremely sensitive to dissolved organics. Ovophilic mouthbrooder â€” females incubate eggs in the mouth.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
     "reproduction": "Ovophilic mouthbrooder; female incubates eggs and broods fry in the mouth.",
     "dimorphism": "No external differences are apparent except during spawning, when the female's ovipositor becomes visible."
   },
@@ -20877,7 +21005,9 @@
     "description": "A mid-sized eartheater restricted to the Tocantins drainage of central Brazil. Like all Geophagus eartheaters, it sifts fine substrate through its gill rakers to extract invertebrates and detritus. Group-living and generally peaceful outside spawning; lone specimens become stressed and may be bullied. Requires excellent water quality with a sand substrate and regular large water changes.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Ovophilic mouthbrooder; female holds eggs and fry in the buccal cavity."
+    "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
+    "reproduction": "Ovophilic mouthbrooder; female holds eggs and fry in the buccal cavity.",
+    "dimorphism": "Males grow larger and develop longer, more pointed dorsal and anal fins; sexual distinction is subtle outside of breeding condition."
   },
   {
     "id": "winemiller-eartheater",
@@ -20902,7 +21032,9 @@
     "description": "A blackwater eartheater from the Casiquiare canal region and the upper Negro in Venezuela, inhabiting some of the most ion-poor waters on earth. Tolerates a wide pH range but thrives in soft, slightly acidic conditions. Group-living and peaceful; requires groups of at least 5 to form stable hierarchies and reduce intra-group aggression. Extremely sensitive to dissolved organics â€” pristine water quality is essential.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Ovophilic mouthbrooder; female incubates eggs and fry orally."
+    "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
+    "reproduction": "Ovophilic mouthbrooder; female incubates eggs and fry orally.",
+    "dimorphism": "Males grow larger and develop longer, more pointed dorsal and anal fins; sexual distinction is subtle outside of breeding condition."
   },
   {
     "id": "dicrozoster-eartheater",
@@ -20927,7 +21059,9 @@
     "description": "A large Geophagus eartheater from Venezuela, largely unstudied in the hobby. Shares the characteristic substrate-sifting feeding behavior of the genus, sifting mouthfuls of sand to filter out invertebrates. Requires groups of 5â€“8 individuals, fine sand substrate, and exceptional water quality with regular large water changes. Rarely available outside specialist importers.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Ovophilic mouthbrooder; female incubates eggs and fry in the buccal cavity."
+    "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
+    "reproduction": "Ovophilic mouthbrooder; female incubates eggs and fry in the buccal cavity.",
+    "dimorphism": "Males grow larger and develop longer, more pointed dorsal and anal fins; sexual distinction is subtle outside of breeding condition."
   },
   {
     "id": "pearl-cichlid",
@@ -20953,6 +21087,7 @@
     "description": "One of the most cold-tolerant cichlids, native to coastal Brazilian and Uruguayan drainages where water temperatures can dip to near 18Â°C. Males can reach 28cm and become territorial when breeding; females and juveniles are more subdued. Substrate sifter but also consumes plant matter, invertebrates, and fish fry. More forgiving of harder water and wider pH than most South American cichlids.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
     "reproduction": "Open spawner; biparental guarding of eggs and fry on substrate.",
     "dimorphism": "Males grow larger than females, often considerably so, and dominant individuals develop a nuchal hump."
   },
@@ -20980,6 +21115,7 @@
     "description": "One of the most widely distributed and commonly kept Satanoperca eartheaters, found throughout much of the Amazon basin. Peaceful and gregarious; must be kept in groups of at least 5 to prevent aggression toward the weakest individuals. A dedicated substrate sifter that requires fine sand and pristine water quality. Tolerates a wide pH range but is extremely sensitive to dissolved organics â€” large weekly water changes are non-negotiable.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
     "reproduction": "Delayed mouthbrooder; eggs spawned on substrate then picked up for incubation.",
     "dimorphism": "Adult females grow slightly smaller than males and become deeper-bodied when gravid."
   },
@@ -21007,6 +21143,7 @@
     "description": "A smaller Satanoperca eartheater from Guyana and Suriname, covered in pale iridescent spots that give rise to its common name. Like all Satanoperca, it sifts mouthfuls of substrate for invertebrates and organic matter. Peaceful and social; requires groups to thrive and fine sandy substrate for normal feeding behaviour. Susceptible to deteriorating water quality â€” powerful filtration and weekly large water changes are essential.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
+        "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
     "reproduction": "Delayed mouthbrooder; eggs are picked up and incubated in the mouth.",
     "dimorphism": "Very few external differences are seen, though adult males grow somewhat larger than the slightly deeper-bodied females."
   },
@@ -21034,7 +21171,9 @@
     "description": "A large, demanding blackwater eartheater from the upper Negro and Orinoco, distinguished by three spots arranged diagonally along the flank. Requires very soft, highly acidic water â€” pH above 6.0 is stressful long-term. One of the more challenging Satanoperca species, as it cannot tolerate any compromise in water chemistry. Groups of 5â€“8 establish stable hierarchies; solo specimens suffer and decline.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Delayed mouthbrooder; eggs laid on substrate then incubated buccally."
+    "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
+    "reproduction": "Delayed mouthbrooder; eggs laid on substrate then incubated buccally.",
+    "dimorphism": "Males grow larger and develop longer, more pointed dorsal and anal fins; sexual distinction is subtle outside of breeding condition."
   },
   {
     "id": "lilith-eartheater",
@@ -21060,7 +21199,9 @@
     "description": "A large, beautiful eartheater from the central Amazon and Negro basins, tolerating a wider pH range than some of its genus-mates. Distinguished from the demon eartheater by subtle scaling and colour differences. Peaceful and gregarious; best maintained in groups with a sand substrate and excellent water quality. Like all Satanoperca, extremely vulnerable to deteriorating water conditions â€” nitrate must be kept very low.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Delayed mouthbrooder; eggs transferred to mouth shortly after spawning."
+    "behavior": "Sifts substrate continuously for edible particles, excavating and redepositing sand throughout the day. Peaceful toward similarly sized tankmates; males may dispute territory with conspecifics near spawning time. Requires excellent filtration and regular water changes.",
+    "reproduction": "Delayed mouthbrooder; eggs transferred to mouth shortly after spawning.",
+    "dimorphism": "Males grow larger and develop longer, more pointed dorsal and anal fins; sexual distinction is subtle outside of breeding condition."
   },
   {
     "id": "paraguay-eartheater",
@@ -26367,6 +26508,7 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Highly aggressive and territorial â€” among the most pugnacious aquarium cichlids. Best kept alone or only with large, robust fish. Digger that will rearrange substrate and decor.",
+        "reproduction": "Substrate spawner; the pair cleans a flat rock or pit in the substrate and deposits eggs, guarding them fiercely until they hatch and the fry are free-swimming. Parental care continues for several weeks.",
     "dimorphism": "Males grow larger and may develop a nuchal hump; females are smaller and often show black spots in the dorsal fin."
   },
   {
