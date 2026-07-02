@@ -5029,7 +5029,9 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 12,
-    "behavior": "A benthic grazer that clings to rocks, driftwood, and glass; spends most of its time rasping surfaces for algae and biofilm. Active at dusk and night; prefers areas of strong current. Territorial toward conspecifics but ignores most other species."
+    "behavior": "A benthic grazer that clings to rocks, driftwood, and glass; spends most of its time rasping surfaces for algae and biofilm. Active at dusk and night; prefers areas of strong current. Territorial toward conspecifics but ignores most other species.",
+    "reproduction": "Egg-depositor that spawns in crevices among rocks in fast-flowing water; the male guards and fans the egg mass; rarely bred in captivity.",
+    "dimorphism": "Males develop prominent odontodes (bristle-like spines) on the snout and cheeks when mature; females noticeably plumper when gravid, lacking odontodes."
   },
   {
     "id": "midas-cichlid",
@@ -5091,7 +5093,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 12,
-    "behavior": "Extremely territorial and aggressive toward all tankmates; best kept as a solitary specimen. Known for bold, interactive behaviour with its keeper â€” often tracks movement outside the tank and responds to feeding routines."
+    "behavior": "Extremely territorial and aggressive toward all tankmates; best kept as a solitary specimen. Known for bold, interactive behaviour with its keeper â€” often tracks movement outside the tank and responds to feeding routines.",
+    "reproduction": "Easily bred; pairs spawn on a cleaned flat surface and may deposit several hundred eggs; both parents guard eggs and fry aggressively.",
+    "dimorphism": "Males typically larger with a more pronounced nuchal hump (kok) and more vivid coloration; females smaller with a rounder, plainer body."
   },
   {
     "id": "auratus-cichlid",
@@ -5251,7 +5255,9 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
-    "behavior": "A monogamous, cave-dwelling pair-bonder that claims and fiercely defends a rock territory. Aggressive toward any fish entering its space; will consume fry of other species. Stays close to the rockwork at all times."
+    "behavior": "A monogamous, cave-dwelling pair-bonder that claims and fiercely defends a rock territory. Aggressive toward any fish entering its space; will consume fry of other species. Stays close to the rockwork at all times.",
+    "reproduction": "Monogamous cave-spawner; pairs deposit eggs in a concealed crevice and share guarding duties; fry emerge quickly and remain near the cave entrance.",
+    "dimorphism": "Sexes virtually identical externally; females may be marginally rounder when gravid; sex is reliably confirmed only by venting or observing spawning behavior."
   },
   {
     "id": "multifasciatus",
@@ -6095,7 +6101,8 @@
     "behavior": "Obligate air-breather; surfaces regularly with an audible gulp. Powerful and potentially dangerous â€” lifting the fish clear of the water can rupture spinal blood vessels. Strong jumper requiring secure barriers. Builds 15 cm nests in sandy substrates for spawning.",
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
-    "reproduction": "Builds a shallow nest in a muddy bottom and the male mouthbroods and guards the young for three to six months, secreting a nutrient-rich head fluid for the fry while the female fends off predators."
+    "reproduction": "Builds a shallow nest in a muddy bottom and the male mouthbroods and guards the young for three to six months, secreting a nutrient-rich head fluid for the fry while the female fends off predators.",
+    "dimorphism": "Females grow substantially larger than males; sexes are otherwise externally similar with no consistent color difference."
   },
   {
     "id": "datnoid",
@@ -6183,7 +6190,9 @@
     "description": "The largest solitary piranha; a true specimen fish that must be kept alone and will kill any tankmate including conspecifics. Recognised by its dark body and striking red iris. Cryptic and timid in captivity â€” spends most time hiding and striking suddenly at prey. More dangerous to handle than social piranhas. Place all heaters externally â€” fish will bite equipment.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "behavior": "Strictly solitary. Cryptic ambush predator â€” hides in cover and strikes suddenly. Primarily active at low light. Will bite through heaters, sensors, and silicone; position equipment externally. Feed 2â€“3 times per week."
+    "behavior": "Strictly solitary. Cryptic ambush predator â€” hides in cover and strikes suddenly. Primarily active at low light. Will bite through heaters, sensors, and silicone; position equipment externally. Feed 2â€“3 times per week.",
+    "reproduction": "Egg-scatterer; pairs deposit adhesive eggs over submerged vegetation or substrate; no parental care after spawning; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder and grow larger than males when gravid."
   },
   {
     "id": "pacu",
@@ -6241,7 +6250,9 @@
     "description": "Florida's endemic gar species, found in the state's lakes, canals, and lowland streams. Very similar to the spotted gar in care. Facultative air-breather using a modified swim bladder. Voracious ambush predator; max wild size 132 cm, typical captive adult 55â€“90 cm. Note: roe is highly toxic.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "behavior": "Facultative air-breather; surfaces regularly to gulp air. Slow-moving ambush predator. Needs a secure lid. Roe is highly toxic to mammals."
+    "behavior": "Facultative air-breather; surfaces regularly to gulp air. Slow-moving ambush predator. Needs a secure lid. Roe is highly toxic to mammals.",
+    "reproduction": "Communal spawner; multiple males pursue a single female in shallow, weedy water; adhesive eggs are scattered over vegetation with no parental care.",
+    "dimorphism": "Females grow substantially larger than males; sexes otherwise similar externally."
   },
   {
     "id": "african-lungfish",
@@ -6270,7 +6281,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Obligate air-breather; must access the surface at least every 30 minutes. Aestivates by sealing itself in a mucus cocoon within hardened mud. Aggressive and capable of strong bites â€” handle with extreme caution. Will uproot all substrate and decor.",
-    "reproduction": "Spawns at the onset of the rainy season in burrows. Male guards the nest and fans the eggs to maintain oxygen levels."
+    "reproduction": "Spawns at the onset of the rainy season in burrows. Male guards the nest and fans the eggs to maintain oxygen levels.",
+    "dimorphism": "Males grow branching, feathery appendages on the pelvic fins during the breeding season that function as accessory respiratory organs to oxygenate the nest burrow; females lack these."
   },
   {
     "id": "south-american-lungfish",
@@ -6300,7 +6312,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 20,
     "behavior": "Obligate air-breather; must access surface regularly. Aestivates by burrowing in mud when water recedes, sealed in a mucus cocoon. Adults need feeding only once weekly. Minimum water movement required.",
-    "reproduction": "Males develop highly vascularised fin filaments that release oxygen directly beside the eggs during brooding, aerating the clutch in the burrow nest."
+    "reproduction": "Males develop highly vascularised fin filaments that release oxygen directly beside the eggs during brooding, aerating the clutch in the burrow nest.",
+    "dimorphism": "Males develop elaborate, bright red, gill-like vascular appendages on the pelvic fins during breeding that oxygenate the nest; females lack these structures."
   },
   {
     "id": "jardini-arowana",
@@ -6331,7 +6344,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Highly aggressive surface predator. Leaps from the water to take prey; requires a very secure, heavy lid. Territorial toward conspecifics and attacks most tankmates. Prone to drop-eye syndrome if kept under bright overhead lighting.",
-    "reproduction": "A mouthbrooder in which the parent carries the brood and signals the fry to return to the mouth when danger approaches."
+    "reproduction": "A mouthbrooder in which the parent carries the brood and signals the fry to return to the mouth when danger approaches.",
+    "dimorphism": "Sexes are virtually identical externally; males tend to have a proportionally larger mouth cavity used for brooding eggs and fry."
   },
   {
     "id": "black-arowana",
@@ -6361,7 +6375,9 @@
     "tankRegion": "top",
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
-    "behavior": "Surface predator. Leaps to catch prey; secure lid essential. Aggressive toward conspecifics; best kept alone. Mouthbrooder â€” male carries the eggs and fry. Sensitive to water hardness; performs best in soft, slightly acidic water."
+    "behavior": "Surface predator. Leaps to catch prey; secure lid essential. Aggressive toward conspecifics; best kept alone. Mouthbrooder â€” male carries the eggs and fry. Sensitive to water hardness; performs best in soft, slightly acidic water.",
+    "reproduction": "Paternal mouthbrooder; the male incubates large, yolk-rich eggs and wrigglers in his mouth for several weeks until the young are large enough to be released.",
+    "dimorphism": "Sexes difficult to distinguish externally; females may be slightly larger and fuller-bodied; males have a proportionally larger mouth used for brooding."
   },
   {
     "id": "golden-cobra-snakehead",
@@ -6419,7 +6435,9 @@
     "description": "The largest snakehead species; wild individuals reportedly reach 183 cm TL, with captive adults typically 50â€“65 cm. Pelagic and active, requiring extensive open swimming space. Obligate air-breather. Juveniles can be relatively tolerant but become highly aggressive at sexual maturity â€” realistically a public aquarium species.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "behavior": "Obligate air-breather. Pelagic; needs large open water. Builds floating weed nests and provides brood care. Extremely aggressive at maturity; best kept alone."
+    "behavior": "Obligate air-breather. Pelagic; needs large open water. Builds floating weed nests and provides brood care. Extremely aggressive at maturity; best kept alone.",
+    "reproduction": "Open-water spawner; pairs may construct a loose surface nest among floating plants or spawn without one; males may guard fry briefly after hatching.",
+    "dimorphism": "Sexes similar; males may have a more slender profile; females rounder when gravid and may grow larger."
   },
   {
     "id": "golden-snakehead",
@@ -6447,7 +6465,9 @@
     "description": "A small hill-stream snakehead from the eastern Himalayas (Assam, Arunachal Pradesh, Nepal). Common in the aquarium trade. Care is similar to Channa bleheri; seasonal temperature variation is recommended. Obligate air-breather requiring a secure lid.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Obligate air-breather; must access the surface. Aggressive toward conspecifics. Inhabits ponds and hill streams."
+    "behavior": "Obligate air-breather; must access the surface. Aggressive toward conspecifics. Inhabits ponds and hill streams.",
+    "reproduction": "Bubble-nest builder; the male constructs a nest at the surface among vegetation; both sexes guard eggs and newly hatched fry.",
+    "dimorphism": "Sexes similar; females rounder when gravid; males may display slightly more vivid patterning."
   },
   {
     "id": "spotted-gar",
@@ -6604,7 +6624,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 25,
-    "behavior": "Highly aggressive apex predator. Solitary in captivity â€” cannot be housed with smaller fish. Ambushes prey using acute eyesight and lateral line detection. Juveniles may shoal briefly."
+    "behavior": "Highly aggressive apex predator. Solitary in captivity â€” cannot be housed with smaller fish. Ambushes prey using acute eyesight and lateral line detection. Juveniles may shoal briefly.",
+    "reproduction": "Migratory spawner; adults move upstream to spawn in fast-flowing water; eggs drift with the current and hatch rapidly; no parental care.",
+    "dimorphism": "Sexes similar in patterning; females grow larger and are rounder when gravid."
   },
   {
     "id": "leaf-fish",
@@ -6664,7 +6686,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 22,
     "behavior": "Largely nocturnal, slow-moving bottom dweller. Nearly blind; navigates and hunts using weak electric pulses (electroreception). Surfaces regularly to breathe air. Can deliver a powerful electric shock when stressed or attacking prey.",
-    "reproduction": "Males build a foam nest from saliva and guard eggs. Rarely bred in captivity."
+    "reproduction": "Males build a foam nest from saliva and guard eggs. Rarely bred in captivity.",
+    "dimorphism": "Sexes are externally identical; females may grow slightly larger on average."
   },
   {
     "id": "banded-knifefish",
@@ -6693,7 +6716,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "behavior": "Nocturnal and reclusive; hides in PVC tubes, caves, or dense cover by day. Generates weak electric fields for electroreception. Extremely territorial with its own kind â€” no two adults can share the same tank."
+    "behavior": "Nocturnal and reclusive; hides in PVC tubes, caves, or dense cover by day. Generates weak electric fields for electroreception. Extremely territorial with its own kind â€” no two adults can share the same tank.",
+    "reproduction": "Males construct a nest among dense aquatic plants and guard the egg mass; the electric field of the attending male may help aerate the eggs; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "fahaka-puffer",
@@ -6751,7 +6776,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "behavior": "Ambush predator that rests motionless on the substrate for extended periods, then strikes with explosive speed. Extremely aggressive and must be kept alone. Will attempt to bite during tank maintenance."
+    "behavior": "Ambush predator that rests motionless on the substrate for extended periods, then strikes with explosive speed. Extremely aggressive and must be kept alone. Will attempt to bite during tank maintenance.",
+    "reproduction": "Egg-scatterer; pairs spawn over substrate in fast-moving water; no parental care; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder when gravid and may develop a pale ventral stripe."
   },
   {
     "id": "palembang-puffer",
@@ -6779,7 +6806,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "behavior": "Nocturnal hunter; most active after dark. Rests motionless by day. Puffs up defensively when threatened. Territorial toward conspecifics."
+    "behavior": "Nocturnal hunter; most active after dark. Rests motionless by day. Puffs up defensively when threatened. Territorial toward conspecifics.",
+    "reproduction": "Spawns over substrate or among plants; no parental care reported; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "red-eye-puffer",
@@ -7386,7 +7415,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "behavior": "Solitary and territorial; attacks conspecifics and other large catfish. Piscivorous but can be weaned onto dead meaty foods. Most active at night."
+    "behavior": "Solitary and territorial; attacks conspecifics and other large catfish. Piscivorous but can be weaned onto dead meaty foods. Most active at night.",
+    "reproduction": "Reproductive details poorly documented in captivity; presumed to scatter eggs like other large pimelodid catfish, with no parental care.",
+    "dimorphism": "Sexes similar; females grow larger and are rounder when gravid."
   },
   {
     "id": "sun-catfish",
@@ -7414,7 +7445,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "behavior": "Moderately active; patrols the lower water column. Peaceful toward similarly-sized companions but ambushes and swallows smaller fish. Most active at dusk and night."
+    "behavior": "Moderately active; patrols the lower water column. Peaceful toward similarly-sized companions but ambushes and swallows smaller fish. Most active at dusk and night.",
+    "reproduction": "Presumed egg-scatterer among plants and substrate; no parental care; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder and generally larger when mature."
   },
   {
     "id": "banjo-catfish",
@@ -7472,7 +7505,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
-    "behavior": "Nocturnal; hides by day in caves or dense cover. Territorial toward bottom-dwelling conspecifics and similar species. Piscivorous at night; keeps to itself during daylight."
+    "behavior": "Nocturnal; hides by day in caves or dense cover. Territorial toward bottom-dwelling conspecifics and similar species. Piscivorous at night; keeps to itself during daylight.",
+    "reproduction": "Presumed cave or crevice spawner like related bagrid catfish; reproductive details in captivity are poorly documented.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "toadhead-catfish",
@@ -7500,7 +7535,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "behavior": "Completely motionless ambush predator. Lies on the substrate and uses lure-like movements of its barbels to attract prey. Very rarely moves except to strike. Highly piscivorous."
+    "behavior": "Completely motionless ambush predator. Lies on the substrate and uses lure-like movements of its barbels to attract prey. Very rarely moves except to strike. Highly piscivorous.",
+    "reproduction": "Presumed substrate spawner; reproductive details in captivity are poorly documented; not commonly bred.",
+    "dimorphism": "Sexes similar; females rounder and somewhat larger."
   },
   {
     "id": "gulper-catfish",
@@ -7529,7 +7566,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "behavior": "Solitary ambush predator. Hides among submerged wood and roots until prey passes. Extremely distensible stomach allows it to swallow fish almost as large as itself. Feeds infrequently â€” 1â€“2 meals per week for adults."
+    "behavior": "Solitary ambush predator. Hides among submerged wood and roots until prey passes. Extremely distensible stomach allows it to swallow fish almost as large as itself. Feeds infrequently â€” 1â€“2 meals per week for adults.",
+    "reproduction": "Reproductive details not documented in captivity; presumed to scatter eggs with no parental care.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "petricola-catfish",
@@ -7589,7 +7628,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 12,
-    "behavior": "Nocturnal and somewhat secretive; hides in caves or under wood by day. Becomes slightly territorial toward other bottom-dwellers as it matures. Will swim upside-down near the surface, typical of the genus."
+    "behavior": "Nocturnal and somewhat secretive; hides in caves or under wood by day. Becomes slightly territorial toward other bottom-dwellers as it matures. Will swim upside-down near the surface, typical of the genus.",
+    "reproduction": "Presumed egg-scatterer; may parasitize mouthbrooding cichlids using the cuckoo strategy documented in related species; rarely bred intentionally in captivity.",
+    "dimorphism": "Sexes similar; females generally larger and rounder when gravid."
   },
   {
     "id": "nigrita-synodontis",
@@ -7618,7 +7659,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 12,
-    "behavior": "Nocturnal; hides during the day in caves or dense cover. Mildly territorial toward other Synodontis and bottom-dwelling catfish. Exhibits the characteristic upside-down swimming posture near the surface."
+    "behavior": "Nocturnal; hides during the day in caves or dense cover. Mildly territorial toward other Synodontis and bottom-dwelling catfish. Exhibits the characteristic upside-down swimming posture near the surface.",
+    "reproduction": "Presumed egg-scatterer; may use a cuckoo parasitism strategy on mouthbrooding cichlids like related species; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females larger and rounder when gravid."
   },
   {
     "id": "schoutedeni-synodontis",
@@ -7737,7 +7780,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "behavior": "Strictly solitary and aggressive; cannot be housed with any other fish. Nocturnal ambush predator that stuns prey with electric discharges before consuming it. Burrows into soft substrate when available."
+    "behavior": "Strictly solitary and aggressive; cannot be housed with any other fish. Nocturnal ambush predator that stuns prey with electric discharges before consuming it. Burrows into soft substrate when available.",
+    "reproduction": "Spawns in a burrow or crevice excavated by the male; the male guards the eggs; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder and somewhat larger when mature."
   },
   {
     "id": "brown-ghost-knifefish",
@@ -7765,7 +7810,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
-    "behavior": "Nocturnal and cryptic; generates a weak electric organ discharge to navigate in low-light conditions. Territorial toward its own kind but generally peaceful toward fish too large to eat."
+    "behavior": "Nocturnal and cryptic; generates a weak electric organ discharge to navigate in low-light conditions. Territorial toward its own kind but generally peaceful toward fish too large to eat.",
+    "reproduction": "Little is documented about captive breeding; in the wild spawning is seasonal; eggs are presumed to be scattered with no parental care.",
+    "dimorphism": "Sexes similar; males may be slightly more slender; females rounder when gravid."
   },
   {
     "id": "zigzag-eel",
@@ -7792,7 +7839,9 @@
     "description": "A compact burrowing spiny eel from South Asia named for its distinctive zigzag stripe along the lateral line and yellow-tipped tail. One of the smaller Macrognathus species at under 20 cm, suitable for a 190-litre aquarium. Semi-aggressive toward very small fish it can swallow. Requires a sand substrate for burrowing and a tightly sealed lid.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Nocturnal burrower that spends much of its time buried in substrate with only its head exposed. An accomplished escape artist capable of squeezing through very small gaps in the lid."
+    "behavior": "Nocturnal burrower that spends much of its time buried in substrate with only its head exposed. An accomplished escape artist capable of squeezing through very small gaps in the lid.",
+    "reproduction": "Egg-scatterer among fine-leaved plants or near the surface; eggs float briefly before sinking; no parental care; can be bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder and grow larger when gravid."
   },
   {
     "id": "halfbanded-spiny-eel",
@@ -7820,7 +7869,9 @@
     "description": "A slender spiny eel from Southeast Asia with distinctive half-bands along its flank. Wild specimens can reach 29 cm but aquarium-kept individuals rarely exceed 20 cm. Generally peaceful except toward very small fish or shrimp that it will consume. Requires sand substrate to burrow into and a tightly sealed aquarium lid.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Shy, nocturnal burrower that hides during the day. Despite a generally peaceful disposition, adults will prey on neon-tetra-sized fish or shrimp. A skilled escape artist."
+    "behavior": "Shy, nocturnal burrower that hides during the day. Despite a generally peaceful disposition, adults will prey on neon-tetra-sized fish or shrimp. A skilled escape artist.",
+    "reproduction": "Egg-scatterer near the water surface or among floating plants; eggs float then sink; no parental care.",
+    "dimorphism": "Sexes similar; females rounder and generally larger when gravid."
   },
   {
     "id": "wolf-cichlid",
@@ -7941,7 +7992,9 @@
     "description": "A slender, elongated piscivore from the blackwater rivers of Brazil's Negro basin, resembling a freshwater barracuda with spotted flanks and a pointed snout. Formerly classified as Crenicichla lenticulata, reclassified to Lugubria lenticulata in 2023. Extremely territorial and aggressive; will consume any fish small enough to swallow. Requires large tanks with plenty of cover and slightly acidic water.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "behavior": "Ambush predator that lurks among vegetation and driftwood before striking at prey fish. Highly territorial; males will attack conspecifics on sight. Best maintained as a single specimen or as a carefully managed mated pair."
+    "behavior": "Ambush predator that lurks among vegetation and driftwood before striking at prey fish. Highly territorial; males will attack conspecifics on sight. Best maintained as a single specimen or as a carefully managed mated pair.",
+    "reproduction": "Substrate spawner; pairs clean a flat surface or crevice and deposit eggs that both parents guard actively; fry are moved to shallow pits by the parents.",
+    "dimorphism": "Males larger with more vivid spotting and a longer, more pointed dorsal fin; females smaller and rounder when gravid."
   },
   {
     "id": "laetacara-curviceps",
@@ -8004,7 +8057,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
-    "behavior": "Highly aggressive and territorial toward other fish; voracious predator of crustaceans and fish. Active and powerful swimmer that will rearrange all dÃ©cor. Juveniles are sold in the trade but rapidly outgrow home aquariums."
+    "behavior": "Highly aggressive and territorial toward other fish; voracious predator of crustaceans and fish. Active and powerful swimmer that will rearrange all dÃ©cor. Juveniles are sold in the trade but rapidly outgrow home aquariums.",
+    "reproduction": "Reproductive details in captivity are poorly documented; presumed egg-scatterer like other large bagrid catfish, with no parental care.",
+    "dimorphism": "Sexes similar; females grow larger and are rounder when gravid."
   },
   {
     "id": "wels-catfish",
@@ -8065,7 +8120,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
-    "behavior": "Active schooling catfish that patrols the mid-water and bottom. Gregarious â€” groups of 3+ are noticeably calmer and less prone to erratic dashes. Will eat very small fish and invertebrates at night."
+    "behavior": "Active schooling catfish that patrols the mid-water and bottom. Gregarious â€” groups of 3+ are noticeably calmer and less prone to erratic dashes. Will eat very small fish and invertebrates at night.",
+    "reproduction": "Egg-scatterer; spawns in open water with no parental care; can be bred in large aquaria or ponds but rarely done intentionally.",
+    "dimorphism": "Sexes similar; females rounder and generally grow larger when gravid."
   },
   {
     "id": "featherfin-synodontis",
@@ -9400,7 +9457,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
-    "behavior": "A very peaceful, mid-water shoaling tetra best kept in groups of six or more; it does not compete well with boisterous or much larger tankmates."
+    "behavior": "A very peaceful, mid-water shoaling tetra best kept in groups of six or more; it does not compete well with boisterous or much larger tankmates.",
+    "reproduction": "Egg-scatterer; pairs spawn among fine-leaved plants; eggs are light-sensitive and hatch in 24–36 hours; no parental care; parents should be removed after spawning.",
+    "dimorphism": "Females rounder and slightly larger when gravid; males more slender with a slightly more intense red body coloration."
   },
   {
     "id": "garnet-tetra",
@@ -9592,7 +9651,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
-    "behavior": "An active shoaling tetra with a reputation as a fin-nipper, so it suits robust, fast-moving tankmates rather than long-finned ones and is best kept in a group of six or more to curb the nipping."
+    "behavior": "An active shoaling tetra with a reputation as a fin-nipper, so it suits robust, fast-moving tankmates rather than long-finned ones and is best kept in a group of six or more to curb the nipping.",
+    "reproduction": "Egg-scatterer; pairs spawn among fine plants or over substrate; eggs are semi-adhesive; no parental care.",
+    "dimorphism": "Females rounder when gravid; males more slender and may show a brighter red-and-blue coloration."
   },
   {
     "id": "dawn-tetra",
@@ -9623,7 +9684,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "A very active schooling tetra that is unusually nippy and aggressive toward similar-sized, smaller or slow-moving fish, so it is an unreliable community fish; keep it in a group of six or more of its own kind.",
-    "reproduction": "An egg-scattering free spawner with no parental care."
+    "reproduction": "An egg-scattering free spawner with no parental care.",
+    "dimorphism": "Females rounder and slightly larger when gravid; males more slender with a brighter red flush on the body."
   },
   {
     "id": "glass-bloodfin-tetra",
@@ -9652,7 +9714,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 5,
-    "behavior": "A generally peaceful, active tetra that swims in the upper water layers and is kept in groups of six or more to spread out male rivalry."
+    "behavior": "A generally peaceful, active tetra that swims in the upper water layers and is kept in groups of six or more to spread out male rivalry.",
+    "reproduction": "Egg-scatterer; spawns among fine-leaved plants; no parental care; eggs hatch in 24–36 hours.",
+    "dimorphism": "Females rounder when gravid; males have a small hook on the anal fin used during spawning."
   },
   {
     "id": "red-eye-tetra",
@@ -9682,7 +9746,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
-    "behavior": "A robust, very active mid-water shoaler that can nip fins when kept in too small a group; a shoal of six to eight curbs the nipping and adds constant movement to the tank."
+    "behavior": "A robust, very active mid-water shoaler that can nip fins when kept in too small a group; a shoal of six to eight curbs the nipping and adds constant movement to the tank.",
+    "reproduction": "Egg-scatterer; pairs spawn freely among plants; eggs are adhesive and hatch quickly; no parental care; parents should be removed to prevent predation.",
+    "dimorphism": "Females rounder and fuller-bodied when gravid; males more slender with a subtle blue iridescence on the body."
   },
   {
     "id": "glass-tetra",
@@ -9712,7 +9778,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
-    "behavior": "A very peaceful, mid-water shoaling tetra that is best kept in a group of six or more, ideally ten, where it settles and shows natural behaviour."
+    "behavior": "A very peaceful, mid-water shoaling tetra that is best kept in a group of six or more, ideally ten, where it settles and shows natural behaviour.",
+    "reproduction": "Egg-scatterer; pairs spawn among plants; no parental care.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "silver-tetra",
@@ -9865,7 +9933,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
-    "behavior": "A peaceful, gregarious tetra of the middle to upper water column that shoals loosely and behaves more naturally in a group of eight or more; it can be shy when kept alone or in small numbers."
+    "behavior": "A peaceful, gregarious tetra of the middle to upper water column that shoals loosely and behaves more naturally in a group of eight or more; it can be shy when kept alone or in small numbers.",
+    "reproduction": "Presumed egg-scatterer like related small characins; rarely kept in sufficient numbers to document captive breeding.",
+    "dimorphism": "Sexes similar; females slightly rounder when gravid; males may show slightly brighter coloration."
   },
   {
     "id": "jellybean-tetra",
@@ -9992,7 +10062,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
     "behavior": "A vigorous, fast-moving schooling characin that competes keenly for food and needs a group of six or more with plenty of open water for cruising.",
-    "reproduction": "Not easily bred in aquaria; a conditioned pair scatters 200-300 eggs in soft, acidic, well-planted water, after which the parents are removed and the eggs hatch in roughly four to six days."
+    "reproduction": "Not easily bred in aquaria; a conditioned pair scatters 200-300 eggs in soft, acidic, well-planted water, after which the parents are removed and the eggs hatch in roughly four to six days.",
+    "dimorphism": "Males more slender with brighter overall coloration; females larger and rounder when gravid."
   },
   {
     "id": "splash-tetra",
@@ -10087,7 +10158,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "A small, fairly peaceful lebiasinid that spends much of its time near the surface among plants; males hold small territories, particularly when breeding.",
-    "reproduction": "A substrate spawner rather than a scatterer: the eggs are laid on a leaf or similar surface and guarded by the male alone for about a day until they hatch."
+    "reproduction": "A substrate spawner rather than a scatterer: the eggs are laid on a leaf or similar surface and guarded by the male alone for about a day until they hatch.",
+    "dimorphism": "Males more intensely pigmented with vivid red markings on the body; females rounder when gravid and slightly larger."
   },
   {
     "id": "sailfin-tetra",
@@ -10683,7 +10755,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "behavior": "Swims in the characteristic head-down posture of the anostomids and tends to nip long or trailing fins; best kept singly or in a larger group rather than as a pair."
+    "behavior": "Swims in the characteristic head-down posture of the anostomids and tends to nip long or trailing fins; best kept singly or in a larger group rather than as a pair.",
+    "reproduction": "Presumed egg-scatterer; details of captive breeding are poorly documented; not commonly bred.",
+    "dimorphism": "Sexes similar; females rounder and grow larger when gravid."
   },
   {
     "id": "spotted-headstander",
@@ -10709,7 +10783,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
-    "behavior": "A relatively shy, peaceful headstander that dislikes boisterous tankmates; it can be kept in a group where some squabbling occurs but real damage is rare if plenty of cover is provided."
+    "behavior": "A relatively shy, peaceful headstander that dislikes boisterous tankmates; it can be kept in a group where some squabbling occurs but real damage is rare if plenty of cover is provided.",
+    "reproduction": "Egg-scatterer; pairs spawn in open water near the surface; eggs are non-adhesive and sink; no parental care; not commonly bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder when gravid and grow larger."
   },
   {
     "id": "sixbar-distichodus",
@@ -10736,7 +10812,8 @@
     "lifeExpectancyYears": 10,
     "behavior": "Juveniles shoal together peacefully, but this fish grows large and increasingly aggressive, with adults often becoming spiteful toward tankmates and demanding a very large tank.",
     "adultSizeMinCm": 40,
-    "reproduction": "Not known to have been bred in captivity."
+    "reproduction": "Not known to have been bred in captivity.",
+    "dimorphism": "Sexes similar in coloration; females grow larger and are noticeably rounder when gravid."
   },
   {
     "id": "longsnout-distichodus",
@@ -10762,7 +10839,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
     "behavior": "Unpredictable as it matures: some stay peaceful with similarly-sized fish while others turn spiteful, so it needs a large tank and is best housed in a group with ample space to spread out aggression.",
-    "reproduction": "Breeding is unrecorded in the hobby."
+    "reproduction": "Breeding is unrecorded in the hobby.",
+    "dimorphism": "Sexes similar in coloration; females grow larger and rounder when gravid."
   },
   {
     "id": "silver-distichodus",
@@ -11036,7 +11114,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "behavior": "A peaceful schooling silver dollar that spends most of its time in the middle and upper water; keep it in a group with similarly sized, non-aggressive tankmates.",
-    "reproduction": "An egg-scatterer that spawns near the bottom in soft, warm, dimly lit water, a female releasing on the order of 2,000 eggs that are left unguarded."
+    "reproduction": "An egg-scatterer that spawns near the bottom in soft, warm, dimly lit water, a female releasing on the order of 2,000 eggs that are left unguarded.",
+    "dimorphism": "Sexes similar; females rounder and slightly fuller-bodied when gravid, with a firmer belly."
   },
   {
     "id": "disk-pacu",
@@ -11062,7 +11141,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "behavior": "A generally peaceful, schooling serrasalmid that may nonetheless intimidate smaller or slower tankmates; a fruit- and seed-eater in the wild, it browses soft plants in the aquarium."
+    "behavior": "A generally peaceful, schooling serrasalmid that may nonetheless intimidate smaller or slower tankmates; a fruit- and seed-eater in the wild, it browses soft plants in the aquarium.",
+    "reproduction": "Presumed egg-scatterer in open water; spawning details in captivity poorly documented; not commonly bred.",
+    "dimorphism": "Sexes similar; females rounder and develop a firmer, more convex belly when gravid."
   },
   {
     "id": "redbellied-pacu",
@@ -11196,7 +11277,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "behavior": "A solitary, highly aggressive piranha that feeds on the fins and scales of other fish and cannot be trusted with any tankmate; conspecifics fight until only one remains, so it must be kept alone."
+    "behavior": "A solitary, highly aggressive piranha that feeds on the fins and scales of other fish and cannot be trusted with any tankmate; conspecifics fight until only one remains, so it must be kept alone.",
+    "reproduction": "Presumed egg-scatterer like other serrasalmid piranhas; no parental care; rarely bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder and grow larger when gravid."
   },
   {
     "id": "manueli-piranha",
@@ -11222,7 +11305,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
     "behavior": "A large, aggressive and territorial piranha that must be kept singly - housing two is impractical without an enormous tank - and is strictly a fish for experienced predator keepers.",
-    "reproduction": "Not bred in captivity; aquarium fish are wild-caught."
+    "reproduction": "Not bred in captivity; aquarium fish are wild-caught.",
+    "dimorphism": "Sexes similar in color and pattern; females rounder when gravid and typically grow larger."
   },
   {
     "id": "gery-piranha",
@@ -11273,7 +11357,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "behavior": "An aggressive piranha that turns on both other species and its own kind; like most of its genus it is best kept singly by experienced predator keepers."
+    "behavior": "An aggressive piranha that turns on both other species and its own kind; like most of its genus it is best kept singly by experienced predator keepers.",
+    "reproduction": "Presumed egg-scatterer; no parental care; captive breeding rarely documented.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "spotted-piranha",
@@ -11325,7 +11411,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
-    "behavior": "A solitary, unpredictable piranha that does not make a reliable tankmate for anything, including its own kind, and is safest kept alone."
+    "behavior": "A solitary, unpredictable piranha that does not make a reliable tankmate for anything, including its own kind, and is safest kept alone.",
+    "reproduction": "Presumed egg-scatterer like other serrasalmids; no parental care; captive breeding rarely documented.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "hujeta-gar",
@@ -11351,7 +11439,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 10,
-    "behavior": "A near-exclusive surface hunter that is surprisingly peaceful toward anything too large to swallow; juveniles school strongly while adults grow more solitary, so it is best kept in a group of four or more."
+    "behavior": "A near-exclusive surface hunter that is surprisingly peaceful toward anything too large to swallow; juveniles school strongly while adults grow more solitary, so it is best kept in a group of four or more.",
+    "reproduction": "Egg-scatterer; pairs spawn in open water; eggs are non-adhesive and sink; no parental care.",
+    "dimorphism": "Females noticeably larger and rounder when gravid; sexes otherwise similar."
   },
   {
     "id": "spotted-pike-characin",
@@ -11377,7 +11467,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 10,
-    "behavior": "A surface-dwelling predator that is peaceful toward fish it cannot eat and shoals as a juvenile before becoming more solitary; it is skittish and a prodigious jumper, so a tightly covered tank is essential."
+    "behavior": "A surface-dwelling predator that is peaceful toward fish it cannot eat and shoals as a juvenile before becoming more solitary; it is skittish and a prodigious jumper, so a tightly covered tank is essential.",
+    "reproduction": "Presumed egg-scatterer in open water; breeding details in captivity poorly documented.",
+    "dimorphism": "Sexes similar; females larger and rounder when gravid."
   },
   {
     "id": "lucius-pike-characin",
@@ -11430,7 +11522,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
     "behavior": "An extremely aggressive shoaling predator that hunts in packs in the wild and will tear apart anything smaller without warning; it is best kept alone or with similarly sized conspecifics in a very large tank.",
-    "reproduction": "Has been bred in aquaria but little reliable information exists, as it is normally a migratory spawner."
+    "reproduction": "Has been bred in aquaria but little reliable information exists, as it is normally a migratory spawner.",
+    "dimorphism": "Sexes similar in patterning; females generally grow larger and are rounder when gravid."
   },
   {
     "id": "african-pike-characin",
@@ -11455,7 +11548,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "behavior": "A lightning-fast ambush predator that lies in wait and strikes suddenly; it can be kept in a group but bullies smaller individuals and may turn territorial enough to harass tankmates to death."
+    "behavior": "A lightning-fast ambush predator that lies in wait and strikes suddenly; it can be kept in a group but bullies smaller individuals and may turn territorial enough to harass tankmates to death.",
+    "reproduction": "Builds a floating foam nest; eggs are deposited in the nest and guarded by one or both parents until hatching.",
+    "dimorphism": "Sexes similar; females grow larger and are rounder when gravid."
   },
   {
     "id": "armatus-payara",
@@ -11480,7 +11575,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
-    "behavior": "An aggressive, obligate fish-eater that can take prey up to half its own length and is especially hostile toward its own kind and similar-looking fish, so it needs a very large tank and careful tankmate choices."
+    "behavior": "An aggressive, obligate fish-eater that can take prey up to half its own length and is especially hostile toward its own kind and similar-looking fish, so it needs a very large tank and careful tankmate choices.",
+    "reproduction": "Presumed migratory spawner in fast-flowing rivers; breeding in captivity not documented; no parental care expected.",
+    "dimorphism": "Sexes similar; females grow larger and rounder."
   },
   {
     "id": "biara",
@@ -11505,7 +11602,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
-    "behavior": "A slender, obligate piscivore and a prodigious jumper that can be skittish in close quarters but is otherwise peaceful toward fish too large to swallow; it needs a long, securely covered tank."
+    "behavior": "A slender, obligate piscivore and a prodigious jumper that can be skittish in close quarters but is otherwise peaceful toward fish too large to swallow; it needs a long, securely covered tank.",
+    "reproduction": "Presumed egg-scatterer in open water; breeding details in captivity poorly documented.",
+    "dimorphism": "Sexes similar; females rounder and grow larger."
   },
   {
     "id": "cachorro",
@@ -11532,7 +11631,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
     "behavior": "An active, semi-aggressive 'freshwater barracuda' that hunts the upper water and swallows any fish small enough to fit its mouth; it feels secure only in a group of its own kind and is a determined jumper, so a tight lid is essential.",
-    "reproduction": "Only very rarely bred in captivity, apparently needing the seasonal water-condition changes of its native rivers."
+    "reproduction": "Only very rarely bred in captivity, apparently needing the seasonal water-condition changes of its native rivers.",
+    "dimorphism": "Sexes similar; females rounder when gravid and typically grow larger than males."
   },
   {
     "id": "spotted-cachorro",
@@ -11559,7 +11659,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "behavior": "A powerful, pelagic 'freshwater barracuda' that hunts smaller fish and insects in open water; a shoaling predator that grows stressed if kept alone and an explosive jumper, so it needs a large, securely covered tank and tankmates too big to eat.",
-    "reproduction": "Not known to be bred in aquaria."
+    "reproduction": "Not known to be bred in aquaria.",
+    "dimorphism": "Sexes similar; females rounder when gravid and generally grow larger."
   },
   {
     "id": "black-ruby-barb",
@@ -11727,7 +11828,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 4,
-    "behavior": "A generally very peaceful, mid-water schooling barb that suits a community tank and behaves most naturally in a group of six or more."
+    "behavior": "A generally very peaceful, mid-water schooling barb that suits a community tank and behaves most naturally in a group of six or more.",
+    "reproduction": "Egg-scatterer; pairs spawn among fine-leaved plants; eggs are light-sensitive; no parental care; parents should be removed after spawning.",
+    "dimorphism": "Males more intensely colored with red-orange fins and a slimmer profile; females plumper and paler when gravid."
   },
   {
     "id": "filament-barb",
@@ -11866,7 +11969,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "behavior": "A large, active barb from clear, rocky hill streams that needs plenty of swimming room; lively and boisterous, it can bully much smaller tankmates as it grows.",
-    "reproduction": "An egg-scatterer that drops its eggs over the substrate and then abandons them."
+    "reproduction": "An egg-scatterer that drops its eggs over the substrate and then abandons them.",
+    "dimorphism": "Males more slender; females rounder and grow larger when gravid."
   },
   {
     "id": "dunckers-barb",
@@ -11893,7 +11997,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "behavior": "An active, peaceful schooling barb with bold colours; a lively swimmer that needs a roomy tank and the company of its own kind.",
-    "reproduction": "An egg-scatterer that is fairly easy to breed: in the morning the female scatters small, non-adhesive eggs over fine-leaved plants or a spawning mop and the male fertilises them."
+    "reproduction": "An egg-scatterer that is fairly easy to breed: in the morning the female scatters small, non-adhesive eggs over fine-leaved plants or a spawning mop and the male fertilises them.",
+    "dimorphism": "Sexes similar; females rounder and slightly larger when gravid."
   },
   {
     "id": "striped-barb",
@@ -11947,7 +12052,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
-    "behavior": "A peaceful, mid-water schooling barb best kept in a group of eight or more; it is easily out-competed for food, so it should not share a tank with boisterous or very vigorous species."
+    "behavior": "A peaceful, mid-water schooling barb best kept in a group of eight or more; it is easily out-competed for food, so it should not share a tank with boisterous or very vigorous species.",
+    "reproduction": "Egg-scatterer; spawns among fine-leaved plants; no parental care; parents should be removed to prevent egg predation.",
+    "dimorphism": "Males more colorful with a warmer body flush; females plumper and paler when gravid."
   },
   {
     "id": "sixbanded-barb",
@@ -11974,7 +12081,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
     "behavior": "A peaceful, gregarious little barb of shaded, acidic blackwater swamps; it shoals in the lower and middle water and does best in soft, dim, gently flowing conditions.",
-    "reproduction": "Little documented; it is presumed to scatter its eggs among fine-leaved plants much as its close relatives do."
+    "reproduction": "Little documented; it is presumed to scatter its eggs among fine-leaved plants much as its close relatives do.",
+    "dimorphism": "Males more slender with a subtle red flush at spawning time; females rounder and grow larger when gravid."
   },
   {
     "id": "butterfly-barb",
@@ -12224,7 +12332,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 6,
-    "behavior": "A very peaceful, active mid-water rasbora that is gregarious by nature and should be kept in a group of six or more with room to swim."
+    "behavior": "A very peaceful, active mid-water rasbora that is gregarious by nature and should be kept in a group of six or more with room to swim.",
+    "reproduction": "Egg-scatterer; pairs spawn among plants; eggs are non-adhesive and hatch quickly; no parental care.",
+    "dimorphism": "Sexes similar; females rounder and grow slightly larger when gravid."
   },
   {
     "id": "emerald-eye-rasbora",
@@ -12280,7 +12390,8 @@
     "lifeExpectancyYears": 8,
     "behavior": "A gregarious, fast-swimming rasbora that holds near the surface and is an accomplished jumper able to slip through the smallest gap, so it needs a group of six or more and a tightly covered tank.",
     "maxGroupSize": 10,
-    "reproduction": "An egg-scattering, continuous spawner that exhibits no parental care."
+    "reproduction": "An egg-scattering, continuous spawner that exhibits no parental care.",
+    "dimorphism": "Sexes similar in coloration; females rounder and grow larger when gravid."
   },
   {
     "id": "yellowtail-rasbora",
@@ -12307,7 +12418,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 6,
     "behavior": "A large, active, open-water rasbora that swims in fast-moving shoals; keep it in good numbers and a long tank to settle its nerves and bring out a natural display.",
-    "reproduction": "A non-guarding egg-scatterer; the eggs hatch in roughly one to two days and the fry are free-swimming a day or two after that."
+    "reproduction": "A non-guarding egg-scatterer; the eggs hatch in roughly one to two days and the fry are free-swimming a day or two after that.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "porthole-rasbora",
@@ -12362,7 +12474,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
     "behavior": "A large, powerful rasbora that needs plenty of open swimming room; an active shoaling fish that leaves plants alone and is best kept in a group in a long tank.",
-    "reproduction": "A non-guarding egg-scatterer that spawns among plants and gives the eggs no care."
+    "reproduction": "A non-guarding egg-scatterer that spawns among plants and gives the eggs no care.",
+    "dimorphism": "Sexes similar; females rounder and slightly larger when gravid."
   },
   {
     "id": "glowlight-rasbora",
@@ -12587,7 +12700,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 4,
-    "behavior": "A timid, gregarious shoaler of densely planted tanks that holds in the mid-to-lower water column; males spar among themselves but stay peaceful toward tankmates, and the fish grow bolder in large groups of twenty or more."
+    "behavior": "A timid, gregarious shoaler of densely planted tanks that holds in the mid-to-lower water column; males spar among themselves but stay peaceful toward tankmates, and the fish grow bolder in large groups of twenty or more.",
+    "reproduction": "Egg-scatterer among plants; pairs spawn in short bursts, depositing eggs freely that hatch in 48–72 hours; no parental care.",
+    "dimorphism": "Males vivid with turquoise-and-copper banding; females larger, paler, and rounder when gravid."
   },
   {
     "id": "rose-danio",
@@ -12726,7 +12841,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 5,
-    "behavior": "A gregarious, surface-dwelling shoaler that should be kept in a group of eight or more and is an accomplished jumper, so the tank needs a tight-fitting cover."
+    "behavior": "A gregarious, surface-dwelling shoaler that should be kept in a group of eight or more and is an accomplished jumper, so the tank needs a tight-fitting cover.",
+    "reproduction": "Egg-scatterer; pairs may leap from the water to deposit eggs on overhanging plants or scatter eggs near the surface; no parental care.",
+    "dimorphism": "Sexes similar; females rounder and grow larger when gravid."
   },
   {
     "id": "indian-glass-barb",
@@ -12752,7 +12869,9 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 5,
-    "behavior": "A surface-shoaling barb that swims in a group at or just below the waterline and is an accomplished jumper, so it needs a group of eight or more and a tightly covered tank."
+    "behavior": "A surface-shoaling barb that swims in a group at or just below the waterline and is an accomplished jumper, so it needs a group of eight or more and a tightly covered tank.",
+    "reproduction": "Egg-scatterer; pairs spawn near the water surface, depositing floating eggs that hatch quickly; no parental care.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "vietnamese-white-cloud",
@@ -12778,7 +12897,9 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
-    "behavior": "A very peaceful, mid-water schooling fish that prefers a group of ten or more and appreciates gentle water movement in the tank."
+    "behavior": "A very peaceful, mid-water schooling fish that prefers a group of ten or more and appreciates gentle water movement in the tank.",
+    "reproduction": "Egg-scatterer among fine-leaved plants; no parental care; eggs hatch in 48–72 hours.",
+    "dimorphism": "Males more colorful with brighter red and white fin markings; females larger, plainer, and rounder when gravid."
   },
   {
     "id": "bala-shark",
@@ -12834,7 +12955,8 @@
     "lifeExpectancyYears": 25,
     "behavior": "A large, belligerent and aggressively territorial bottom-dweller, especially toward its own kind and similarly shaped fish in tight spaces, so it is best kept singly in a very large tank.",
     "adultSizeMinCm": 50,
-    "reproduction": "A seasonal spawner at the onset of the wet season in nature; breeding is not established in home aquaria."
+    "reproduction": "A seasonal spawner at the onset of the wet season in nature; breeding is not established in home aquaria.",
+    "dimorphism": "Sexes similar; females may grow larger and are somewhat rounder when gravid."
   },
   {
     "id": "red-eye-labeo",
@@ -12860,7 +12982,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "A rock-grazing algae-eater of clear, running rivers that becomes territorial as it matures, growing aggressive toward similar-shaped or similar-sized fish, so it is usually kept singly.",
-    "reproduction": "A migratory spawner that runs upstream in numbers to breed, even climbing wet barrier rocks; it is essentially not bred in home aquaria, needing migration triggers it cannot get there."
+    "reproduction": "A migratory spawner that runs upstream in numbers to breed, even climbing wet barrier rocks; it is essentially not bred in home aquaria, needing migration triggers it cannot get there.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "harlequin-shark",
@@ -12885,7 +13008,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "A highly aggressive, strictly solitary 'shark' that holds a territory around a cave or piece of wood and relentlessly bullies bottom-dwellers and similar-shaped fish; only one can ever be kept per tank.",
-    "reproduction": "Not bred in the home aquarium."
+    "reproduction": "Not bred in the home aquarium.",
+    "dimorphism": "Sexes similar; females rounder and may grow larger when gravid."
   },
   {
     "id": "false-siamese-algae-eater",
@@ -12911,7 +13035,9 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
-    "behavior": "A bottom-dwelling algae and biofilm grazer that turns aggressive toward similarly shaped fish when kept singly but settles into a hierarchy in a group of three or more."
+    "behavior": "A bottom-dwelling algae and biofilm grazer that turns aggressive toward similarly shaped fish when kept singly but settles into a hierarchy in a group of three or more.",
+    "reproduction": "Presumed egg-scatterer in flowing water; breeding details in captivity poorly documented.",
+    "dimorphism": "Sexes similar; females rounder when gravid; males may develop small tubercles on the snout during the breeding season."
   },
   {
     "id": "panda-garra",
@@ -13022,7 +13148,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
     "behavior": "A fast, active open-water cyprinid that grows to around a metre and is far too big for home aquaria; broadly peaceful, but it readily eats any fish small enough to swallow.",
-    "reproduction": "A large-river, migratory spawner that is not bred in home aquaria."
+    "reproduction": "A large-river, migratory spawner that is not bred in home aquaria.",
+    "dimorphism": "Sexes similar in coloration; females grow substantially larger and are rounder when gravid."
   },
   {
     "id": "hampala-barb",
@@ -13049,7 +13176,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
     "behavior": "A large, active visual predator that hunts smaller fish and invertebrates with ambushes and bursts of speed; gregarious, it forms a pecking order and pack-feeds in a group, but switches between shoaling and solitary hunting.",
-    "reproduction": "A big-river species essentially not bred in home aquaria."
+    "reproduction": "A big-river species essentially not bred in home aquaria.",
+    "dimorphism": "Sexes similar in patterning; females grow larger and are rounder when gravid."
   },
   {
     "id": "bonylip-barb",
@@ -13076,7 +13204,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 12,
     "behavior": "A large, peaceful, plant-grazing cyprinid of slow streams and floodplains that browses aquatic plants, roots and algae; an active shoaler that needs a big tank and may nibble soft plants.",
-    "reproduction": "A seasonal, highly fecund open spawner that breeds in the rains, a single female releasing many thousands of eggs in one batch."
+    "reproduction": "A seasonal, highly fecund open spawner that breeds in the rains, a single female releasing many thousands of eggs in one batch.",
+    "dimorphism": "Sexes similar; females rounder and slightly larger when gravid."
   },
   {
     "id": "red-spot-hill-trout",
@@ -13160,7 +13289,8 @@
     "tankRegion": "top",
     "lifeExpectancyYears": 8,
     "behavior": "A mid-water schooler that establishes a clear pecking order within the group; peaceful toward large tankmates but a frenzied surface feeder that can intimidate timid species â€” best housed with robust, similarly-sized fish in a well-covered tank.",
-    "reproduction": "Breeding is not documented in the home aquarium."
+    "reproduction": "Breeding is not documented in the home aquarium.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "pygmy-cory",
@@ -14774,6 +14904,7 @@
     "lifeExpectancyYears": 20,
     "lifeExpectancyMaxYears": 30,
     "reproduction": "Not achieved in home aquaria; this large doradid is not known to have been bred in captivity.",
+    "dimorphism": "Sexes similar; females rounder when gravid and may grow slightly larger.",
     "behavior": "A gentle giant that is peaceful toward tankmates it cannot swallow; digs and sifts substrate like an oversized Corydoras and is easily tamed; best kept in groups as it is more confident and active with conspecifics."
   },
   {
@@ -15008,6 +15139,7 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "reproduction": "No reports of successful breeding in the hobby, as this migratory species needs environmental cues that are hard to replicate in an aquarium.",
+    "dimorphism": "Sexes similar; females rounder and grow larger when gravid.",
     "behavior": "A peaceful, dimly-lit schooling pim that is most active at dusk; tolerant of conspecifics and best kept in a small group in a spacious tank with plenty of open swimming space."
   },
   {
@@ -15036,6 +15168,7 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
     "reproduction": "Little is documented about captive breeding; in nature it spawns at the onset of the rainy season.",
+    "dimorphism": "Sexes similar; females rounder when gravid.",
     "behavior": "A nocturnal ambush predator that aggregates with conspecifics in the wild, resting together among grass thickets or submerged roots by day and hunting cooperatively at night; juveniles school tightly."
   },
   {
@@ -15120,6 +15253,7 @@
     "lifeExpectancyYears": 20,
     "lifeExpectancyMaxYears": 30,
     "reproduction": "Unrecorded in captivity, owing to a natural migration cycle that spans thousands of kilometres between spawning and nursery grounds.",
+    "dimorphism": "Sexes similar; females grow larger and are rounder when gravid.",
     "behavior": "A solitary apex predator that hunts at night and rests motionless during the day; peaceful toward fish too large to swallow but will eat anything smaller â€” in nature it predates piranha, large characins, and even other goliath catfish."
   },
   {
@@ -15147,7 +15281,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Sedentary ambush predator; spends most of its time motionless, buried in sand or lying on the bottom. Analogous in strategy to the Asian Chaca catfish despite distant relation.",
-    "reproduction": "A paternal nest-guarder that has occasionally spawned in aquaria, the male taking over and defending the nest of eggs and fry."
+    "reproduction": "A paternal nest-guarder that has occasionally spawned in aquaria, the male taking over and defending the nest of eggs and fry.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "jau-catfish",
@@ -15686,7 +15821,9 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
-    "behavior": "Clings to smooth rocks and wood using its flattened undersurface. Prefers moderate to strong flow and well-oxygenated water reflecting its torrent-stream habitat. Nocturnal feeder."
+    "behavior": "Clings to smooth rocks and wood using its flattened undersurface. Prefers moderate to strong flow and well-oxygenated water reflecting its torrent-stream habitat. Nocturnal feeder.",
+    "reproduction": "Presumed crevice spawner; deposits eggs in a sheltered cavity or among plant roots; poorly documented in captivity.",
+    "dimorphism": "Sexes similar; females slightly larger and rounder when gravid."
   },
   {
     "id": "port-hoplo",
@@ -15830,7 +15967,9 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
-    "behavior": "CAUTION: pectoral spines are venomous and cause severe pain. Use a wet towel or polythene bag when handling â€” never use a net. Obligate air-breather; must access the surface."
+    "behavior": "CAUTION: pectoral spines are venomous and cause severe pain. Use a wet towel or polythene bag when handling â€” never use a net. Obligate air-breather; must access the surface.",
+    "reproduction": "Egg-scatterer; pairs spawn in shallow, weedy water during the monsoon season; eggs are adhesive and attach to plants; no parental care.",
+    "dimorphism": "Sexes similar; females rounder and grow larger when gravid."
   },
   {
     "id": "frogmouth-catfish",
@@ -15856,7 +15995,9 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
-    "behavior": "Motionless ambush predator. Wiggles maxillary barbels as a lure to attract prey. Known to produce a clicking sound."
+    "behavior": "Motionless ambush predator. Wiggles maxillary barbels as a lure to attract prey. Known to produce a clicking sound.",
+    "reproduction": "Presumed crevice spawner; breeding details in captivity are not well documented.",
+    "dimorphism": "Sexes similar; females rounder and grow larger."
   },
   {
     "id": "wallago-catfish",
@@ -17376,7 +17517,9 @@
     "description": "A small, attractively patterned catfish from the blackwater rivers and peat swamps of Sumatra, recognizable by a dark spot on the shoulder and a second on the caudal peduncle. Peaceful with fish of all sizes. Requires warm, very soft, and acidic water that mirrors its natural peat-swamp habitat.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Primarily nocturnal and prefers dense cover or driftwood. Peaceful toward all other species and unlikely to bother even very small tankmates."
+    "behavior": "Primarily nocturnal and prefers dense cover or driftwood. Peaceful toward all other species and unlikely to bother even very small tankmates.",
+    "reproduction": "Presumed egg-scatterer like other mystus catfish; breeding in captivity rarely documented.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "norman-lampeye",
@@ -17403,7 +17546,9 @@
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 4,
-    "behavior": "Active shoaling species that spends most of its time near the surface. Best kept in groups of at least 6 to feel secure and display its best colors."
+    "behavior": "Active shoaling species that spends most of its time near the surface. Best kept in groups of at least 6 to feel secure and display its best colors.",
+    "reproduction": "Egg-scatterer among fine-leaved plants or moss; deposits a few eggs daily over several weeks; no parental care; eggs hatch in 7–10 days.",
+    "dimorphism": "Males more intensely colored with bright iridescent blue eyes and a more vivid body pattern; females larger, plainer, and rounder when gravid."
   },
   {
     "id": "large-lampeye",
@@ -17512,7 +17657,9 @@
     "description": "A vibrant rainbowfish endemic to a single highland lake in Papua New Guinea and listed as Vulnerable by the IUCN. Peaceful and best kept in schools of 6 or more. Wild specimens can reach 15 cm but aquarium-grown fish typically stay closer to 9 cm. Requires stable, alkaline water and ample open swimming space alongside dense plantings.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "behavior": "Active mid-water schooler. Males display vivid colors and spar harmlessly during courtship, but no injury results."
+    "behavior": "Active mid-water schooler. Males display vivid colors and spar harmlessly during courtship, but no injury results.",
+    "reproduction": "Egg-scatterer; pairs spawn daily among fine-leaved plants or spawning mops, depositing a few eggs at a time; no parental care.",
+    "dimorphism": "Males more vividly colored with a deeper body profile and more iridescent striping; females paler and slimmer."
   },
   {
     "id": "dwarf-rainbowfish",
@@ -21319,7 +21466,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Sifts mouthfuls of sand for food morsels all day. Groups form a dominance hierarchy; males get scrappy with each other during spawning.",
-    "reproduction": "Easily bred in captivity; a seasonal drop in temperature helps trigger spawning."
+    "reproduction": "Easily bred in captivity; a seasonal drop in temperature helps trigger spawning.",
+    "dimorphism": "Males slightly larger with a more pronounced dorsal fin and a subtle nuchal hump at maturity; females rounder when gravid."
   },
   {
     "id": "labiatus-eartheater",
@@ -21454,7 +21602,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Digs constantly and claims a cave or rock pile as its territory; squabbles are mostly display rather than damage.",
-    "reproduction": "A substrate and cave spawner that breeds several times a year; pairs guard their fry for weeks after hatching."
+    "reproduction": "A substrate and cave spawner that breeds several times a year; pairs guard their fry for weeks after hatching.",
+    "dimorphism": "Males slightly larger with a more pointed dorsal fin; females rounder when gravid."
   },
   {
     "id": "sphenozona-cichlid",
@@ -21531,7 +21680,9 @@
     "description": "A hardy acara from Panama and southern Costa Rica, freckled with pale blue spangles over an earthy body. Young fish are relatively docile, but adults grow territorial and will swallow anything bite-sized, so choose medium tankmates like larger tetras and armored catfish. Easy to feed and forgiving of varied water â€” a solid first medium cichlid.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Mellow when young, more territorial with age; best kept singly or as a bonded pair unless the tank is very large."
+    "behavior": "Mellow when young, more territorial with age; best kept singly or as a bonded pair unless the tank is very large.",
+    "reproduction": "Open substrate spawner; pairs clean a flat surface and deposit eggs in rows; both parents guard eggs and free-swimming fry.",
+    "dimorphism": "Males larger with more vivid blue-green spangling and a more pointed dorsal fin; females smaller and rounder."
   },
   {
     "id": "saddle-cichlid",
@@ -21583,7 +21734,9 @@
     "description": "A calm, regal-looking acara from clear- and blackwater streams of the upper Negro and Orinoco. Assertive enough to hold its ground but far from a thug â€” it fits mature communities of larger tetras, rainbowfish and moderate cichlids. Males don't tolerate each other, so keep one, or a bonded pair, among caves and driftwood.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Territorial mainly when breeding; otherwise an easy-going mid-size cichlid that appreciates cover and open swimming room."
+    "behavior": "Territorial mainly when breeding; otherwise an easy-going mid-size cichlid that appreciates cover and open swimming room.",
+    "reproduction": "Substrate spawner; pairs deposit eggs on a cleaned flat surface; both parents guard eggs and fry.",
+    "dimorphism": "Males slightly larger; females rounder when gravid."
   },
   {
     "id": "yellow-acara",
@@ -21607,7 +21760,9 @@
     "description": "A peaceful golden-hued acara from Colombia's Meta River, with a dark lateral stripe and warm yellow fins. One of the gentler mid-size cichlids â€” only breeding pairs get pushy â€” though it will still swallow truly tiny tankmates. Pairs nicely with firemouths, severums, bigger tetras and peaceful barbs in a sheltered, planted layout.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Mild for a cichlid; claims a small territory around its spawning site but otherwise cohabits well with similar-sized fish."
+    "behavior": "Mild for a cichlid; claims a small territory around its spawning site but otherwise cohabits well with similar-sized fish.",
+    "reproduction": "Substrate spawner; pairs clean and deposit eggs on a flat rock or broad leaf; both parents guard the brood.",
+    "dimorphism": "Males slightly larger with a more pointed dorsal fin; females rounder when gravid."
   },
   {
     "id": "redbreast-acara",
@@ -21632,7 +21787,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Quiet and a little shy outside of spawning, when pairs guard a small territory; sensitive to declining water quality.",
-    "reproduction": "Pairs spawn on a cleaned flat surface and tend the eggs and fry together."
+    "reproduction": "Pairs spawn on a cleaned flat surface and tend the eggs and fry together.",
+    "dimorphism": "Males slightly larger with more pointed dorsal and anal fins; breeding females develop a vivid red-orange breast coloration."
   },
   {
     "id": "port-cichlid",
@@ -21655,7 +21811,9 @@
     "description": "An old-school aquarium classic from the cool coastal lagoons of southern Brazil. Very peaceful outside of breeding, undemanding about food, and comfortable at room temperature â€” one of the few cichlids that suits an unheated indoor tank. Give it sand to dig in and a quiet community of similar easy-going fish.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Digs gently through the substrate and mostly keeps to itself; pairs guard their spawn but rarely cause real trouble."
+    "behavior": "Digs gently through the substrate and mostly keeps to itself; pairs guard their spawn but rarely cause real trouble.",
+    "reproduction": "Substrate spawner; pairs clean a flat surface and deposit several hundred eggs; both parents guard eggs and fry vigorously.",
+    "dimorphism": "Males slightly larger; females develop a reddish-orange belly flush during breeding."
   },
   {
     "id": "chanchito",
@@ -21680,7 +21838,9 @@
     "description": "The 'little pig' of subtropical South America â€” a barred, mood-ring cichlid whose colors shift in seconds. Famously cold-tolerant, it thrives in unheated indoor tanks, but it earns its Central-American-style reputation: it digs, uproots plants and turns fiercely territorial when breeding. Keep with robust fish of similar size and attitude.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "An active digger that rearranges its tank and defends a large breeding territory; color patterns flicker with mood."
+    "behavior": "An active digger that rearranges its tank and defends a large breeding territory; color patterns flicker with mood.",
+    "reproduction": "Substrate spawner; pairs clean a rock or pit and deposit eggs; both parents guard eggs and fry; can spawn multiple times per year.",
+    "dimorphism": "Males larger and more robust; females rounder when gravid and may develop a red-orange flush on the belly during breeding."
   },
   {
     "id": "paraguay-mouthbrooder",
@@ -21706,7 +21866,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "Calm and unobtrusive outside of breeding, when pairs guard a small territory around their chosen spawning leaf.",
-    "reproduction": "A biparental mouthbrooder: eggs are laid on a loose leaf the pair can drag to safety, then brooded in both parents' mouths."
+    "reproduction": "A biparental mouthbrooder: eggs are laid on a loose leaf the pair can drag to safety, then brooded in both parents' mouths.",
+    "dimorphism": "Males slightly larger; females rounder when gravid; both sexes participate in oral brooding of eggs and fry."
   },
   {
     "id": "speckled-peacock-bass",
@@ -21791,7 +21952,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
-    "behavior": "An active open-water hunter; grows fast and strikes hard at feeding time, so secure the lid and keep hands clear."
+    "behavior": "An active open-water hunter; grows fast and strikes hard at feeding time, so secure the lid and keep hands clear.",
+    "reproduction": "Substrate spawner; pairs excavate a shallow nest pit and deposit eggs that both parents guard; larvae are moved to pits by the parents.",
+    "dimorphism": "Males develop a pronounced nuchal hump when breeding and are generally larger; females rounder and slightly smaller."
   },
   {
     "id": "yellow-peacock-bass",
@@ -21818,7 +21981,9 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
-    "behavior": "Less frantic than larger Cichla but still an ambush-and-pursuit hunter; anything bite-sized is food."
+    "behavior": "Less frantic than larger Cichla but still an ambush-and-pursuit hunter; anything bite-sized is food.",
+    "reproduction": "Substrate spawner; pairs prepare a nest site and deposit eggs that both parents guard; males defend the perimeter while females attend the eggs.",
+    "dimorphism": "Males develop a nuchal hump during the breeding season and are generally larger; females rounder and slightly smaller."
   },
   {
     "id": "ringtail-pike-cichlid",
@@ -21842,7 +22007,9 @@
     "description": "An elongate, ambush-hunting pike cichlid from coastal drainages of the Guianas, named for the dark eyespot ringed in pale gold at the base of its tail. A serious predator that will eat any tankmate it can swallow and is often scrappy toward its own kind. Best kept singly or as a proven pair with robust, oversized companions, in a long tank with caves and driftwood.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Lurks among cover and ambushes prey; territorial and intolerant of most tankmates, especially conspecifics."
+    "behavior": "Lurks among cover and ambushes prey; territorial and intolerant of most tankmates, especially conspecifics.",
+    "reproduction": "Cave spawner; pairs select a sheltered crevice or PVC tube and deposit eggs that both parents guard closely.",
+    "dimorphism": "Males larger with more vivid overall patterning; females smaller, often with a red or pink belly and a black-edged ocellus on the dorsal fin."
   },
   {
     "id": "regani-dwarf-pike-cichlid",
@@ -21918,7 +22085,9 @@
     "description": "A blackwater dwarf pike from the Rio Negro (now genus Wallaciia), marked with a row of dark blotches and a tail-base eyespot. Wants soft, acidic, tannin-stained water and the same cave-rich layout as the other dwarf pikes. A small but determined predator best kept with peaceful, soft-water tankmates that are too large to be eaten.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Secretive among roots and leaf litter; ambushes small prey and defends a chosen cave."
+    "behavior": "Secretive among roots and leaf litter; ambushes small prey and defends a chosen cave.",
+    "reproduction": "Cave spawner; pairs spawn in a sheltered crevice or cave; both parents guard eggs and fry.",
+    "dimorphism": "Males larger and more boldly spotted; females smaller with a distinctive red or orange ventral coloration and a black ocellus on the dorsal fin."
   },
   {
     "id": "red-pike-cichlid",
@@ -21943,7 +22112,9 @@
     "description": "A large, vividly marked pike cichlid (now genus Lugubria) from the Rio Negro and Guiana drainages, with orange-red flushing and bold spotting in mature fish. A powerful open-water and ambush predator topping 30 cm; it eats fish wholesale and brooks little company. A specialist's fish for a big, well-filtered blackwater tank with sturdy, similar-sized tankmates.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Patrols and ambushes from cover; highly predatory and territorial, especially with other pikes."
+    "behavior": "Patrols and ambushes from cover; highly predatory and territorial, especially with other pikes.",
+    "reproduction": "Cave spawner; pairs deposit eggs in a hidden cavity; both parents guard the brood aggressively.",
+    "dimorphism": "Males larger with vivid red and black patterning on the body; females smaller with a brilliant red ventral surface and conspicuous black ocelli on the dorsal fin."
   },
   {
     "id": "trifasciata-apisto",
@@ -22334,7 +22505,9 @@
     "description": "A jewel-like blackwater dwarf cichlid, slender and silvery with iridescent gill-plate spangles, rarely seen outside specialist circles. Fragile and exacting: it needs very soft, warm, acidic water, a fine sand bed and deep leaf litter to feel secure. Largely non-territorial but easily intimidated, so house it only with tiny, gentle tankmates.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Picks tiny invertebrates from sand and leaf litter; peaceful but delicate and quick to stress in unstable water."
+    "behavior": "Picks tiny invertebrates from sand and leaf litter; peaceful but delicate and quick to stress in unstable water.",
+    "reproduction": "Cave spawner or substrate spawner; pairs deposit eggs in a sheltered site; both parents guard eggs and larvae.",
+    "dimorphism": "Males slightly larger with brighter overall coloration; females smaller and rounder when gravid."
   },
   {
     "id": "eunotus-apisto",
@@ -22506,7 +22679,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "A gregarious midwater cichlid, but the most conspecific-aggressive of the angelfish; keep 4 or more so no single fish is bullied.",
-    "reproduction": "Substrate spawner that pairs off from a group; rarely bred in aquaria, so trade fish are almost all wild imports."
+    "reproduction": "Substrate spawner that pairs off from a group; rarely bred in aquaria, so trade fish are almost all wild imports.",
+    "dimorphism": "Sexes virtually identical outside of breeding; breeding females develop a short, rounded ovipositor; males have a more pointed breeding tube."
   },
   {
     "id": "heckel-discus",
@@ -22535,7 +22709,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "A shy, calm, social cichlid that lives in groups with a pecking order and drifts slowly around the mid-water. Reported to be less territorial than other discus, turning quarrelsome only around breeding.",
-    "reproduction": "Open spawner that lays eggs on a vertical surface; the fry feed on a nutritious mucus secreted from the parents' skin. Very rarely bred in home aquaria â€” nearly all specimens are wild imports."
+    "reproduction": "Open spawner that lays eggs on a vertical surface; the fry feed on a nutritious mucus secreted from the parents' skin. Very rarely bred in home aquaria â€” nearly all specimens are wild imports.",
+    "dimorphism": "Sexes virtually identical in body pattern and color; breeding females develop a shorter, rounded ovipositor; males have a more pointed one."
   },
   {
     "id": "green-discus",
@@ -27513,7 +27688,8 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "behavior": "A powerful surface predator that is typically kept alone; highly territorial toward conspecifics and will consume any fish small enough to swallow. An accomplished jumper — a tight-fitting, weighted lid is essential at all times.",
-    "reproduction": "Paternal mouthbrooder. The male broods fertilized eggs and larvae in his mouth until the fry are large enough to be released. Females produce only 30–100 large eggs per spawn."
+    "reproduction": "Paternal mouthbrooder. The male broods fertilized eggs and larvae in his mouth until the fry are large enough to be released. Females produce only 30–100 large eggs per spawn.",
+    "dimorphism": "Sexes virtually identical externally; males tend to have a proportionally larger mouth used for brooding eggs and fry; females may be slightly fuller-bodied."
   },
   {
     "id": "alligator-gar",
@@ -27539,7 +27715,8 @@
     "lifeExpectancyYears": 50,
     "lifeExpectancyMaxYears": 95,
     "behavior": "An ambush predator that floats motionless near the water surface before striking prey with a rapid sideways lunge. Capable of breathing atmospheric air, allowing survival in low-oxygen environments. Tolerates a wide temperature range and mild salinity.",
-    "reproduction": "Broadcast spawner. Sticky eggs are deposited on submerged vegetation during spring flooding events, triggered by rising temperatures. Males release milt simultaneously as females shed eggs."
+    "reproduction": "Broadcast spawner. Sticky eggs are deposited on submerged vegetation during spring flooding events, triggered by rising temperatures. Males release milt simultaneously as females shed eggs.",
+    "dimorphism": "Females grow substantially larger than males; sexes otherwise similar externally with no consistent color difference."
   },
   {
     "id": "tropical-gar",
@@ -27587,7 +27764,9 @@
     "description": "A large nocturnal knifefish from the Mekong River, closely related to the clown knifefish but considerably larger. Occasionally available from specialist suppliers and sometimes mislabelled as the clown knifefish. Quickly outgrows most aquaria and requires powerful filtration, subdued lighting, and ample hiding spots. Highly territorial toward other knifefish; best housed alone or with very large, dissimilar tankmates.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "Nocturnal and largely solitary; rests in cover during daylight and hunts fish, crustaceans, and insects after dark. Highly territorial toward other knifefish and similar elongated species."
+    "behavior": "Nocturnal and largely solitary; rests in cover during daylight and hunts fish, crustaceans, and insects after dark. Highly territorial toward other knifefish and similar elongated species.",
+    "reproduction": "Egg-depositor; pairs or groups spawn on hard surfaces such as rocks or submerged logs; the male guards the eggs until hatching.",
+    "dimorphism": "Sexes similar; females rounder when gravid and may grow larger."
   },
   {
     "id": "slender-lungfish",
@@ -27612,7 +27791,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 20,
     "behavior": "A demersal, obligate air-breather that rises regularly to the surface to gulp air. In drought conditions it can seal itself in a mucus cocoon and aestivate, though captive specimens rarely encounter conditions that trigger this.",
-    "reproduction": "Males construct nests buried in mud and guard both eggs and larvae throughout incubation. Breeding occurs June to October; females do not participate in parental care."
+    "reproduction": "Males construct nests buried in mud and guard both eggs and larvae throughout incubation. Breeding occurs June to October; females do not participate in parental care.",
+    "dimorphism": "Males may develop elongated pelvic fin appendages during the breeding season; females otherwise similar."
   },
   {
     "id": "figure-eight-puffer",
@@ -27665,7 +27845,8 @@
     "lifeExpectancyYears": 2,
     "lifeExpectancyMaxYears": 5,
     "behavior": "A surface-oriented schooling fish capable of recognising conspecifics individually. Feeds on mosquito larvae, small invertebrates, and surface particles.",
-    "reproduction": "After fertilization, females carry egg clusters attached to their anal fin briefly before depositing them on aquatic plants or a spawning mop. Produces 10–20 eggs per spawn."
+    "reproduction": "After fertilization, females carry egg clusters attached to their anal fin briefly before depositing them on aquatic plants or a spawning mop. Produces 10–20 eggs per spawn.",
+    "dimorphism": "Males have a longer dorsal fin and a conspicuous cluster of rays on the anal fin used to bundle and carry eggs during spawning; females carry fertilized egg clusters briefly before depositing them on vegetation."
   },
   {
     "id": "daisy-ricefish",
@@ -27718,7 +27899,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Spits precise jets of water to knock insects off overhanging vegetation from distances of up to 2–3 metres. Groups of four or five reduce intraspecific aggression. Peaceful toward fish too large to eat.",
-    "reproduction": "Believed to migrate to full marine conditions to spawn; no documented spawning in captivity."
+    "reproduction": "Believed to migrate to full marine conditions to spawn; no documented spawning in captivity.",
+    "dimorphism": "Sexes similar externally; females grow slightly larger and are rounder when gravid."
   },
   {
     "id": "colombian-shark-catfish",
@@ -27768,7 +27950,9 @@
     "description": "A large, serpentine brackish goby from Atlantic coastal estuaries and mangroves of the Caribbean and northeastern South America, sometimes called the dragon goby for its imposing appearance. Despite looking aggressive, it is a gentle scavenger with poor eyesight that feeds mainly on algae, detritus, and small invertebrates. Requires a brackish setup with a deep, soft sand substrate for burrowing and is best kept alone or with other robust brackish species.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "behavior": "A demersal, serpentine fish that inhabits muddy bays, estuaries, and tidal river mouths. Despite its imposing teeth, it is a peaceful scavenger that uses a sucking action to rasp algae and detritus from the substrate. Poor eyesight makes it vulnerable to competition at feeding time."
+    "behavior": "A demersal, serpentine fish that inhabits muddy bays, estuaries, and tidal river mouths. Despite its imposing teeth, it is a peaceful scavenger that uses a sucking action to rasp algae and detritus from the substrate. Poor eyesight makes it vulnerable to competition at feeding time.",
+    "reproduction": "Spawns in burrows in soft substrate; the male guards the nest; breeding details in captivity are poorly documented.",
+    "dimorphism": "Sexes similar; females may be slightly rounder when gravid."
   },
   {
     "id": "placidochromis-milomo",
@@ -27819,7 +28003,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "A predatory fish that hunts smaller fish, crustaceans, and insect larvae. Adults can be intolerant of conspecifics, but juveniles may be group-housed in a species-only setup of five or more.",
-    "reproduction": "Year-round partial spawner in the wild; breeding in captivity is not documented."
+    "reproduction": "Year-round partial spawner in the wild; breeding in captivity is not documented.",
+    "dimorphism": "Sexes similar; females rounder when gravid and may grow larger."
   },
   {
     "id": "four-eyed-fish",
@@ -28087,7 +28272,8 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "behavior": "Spits precise jets of water to knock insects from overhanging vegetation. May show aggression toward conspecifics, but this decreases in groups of four or more. Peaceful toward fish too large to swallow.",
-    "reproduction": "No breeding recorded in captivity. In the wild it produces vast numbers of eggs; spawning is documented in freshwater habitats."
+    "reproduction": "No breeding recorded in captivity. In the wild it produces vast numbers of eggs; spawning is documented in freshwater habitats.",
+    "dimorphism": "Sexes similar externally; females grow slightly larger and are rounder when gravid."
   },
   {
     "id": "doria-bumblebee-goby",
@@ -28138,7 +28324,8 @@
     "waterType": "freshwater",
     "tankRegion": "top",
     "behavior": "A surface-dwelling micropredator that hunts aquatic and terrestrial invertebrates from beneath surface vegetation. Adapts readily to accept prepared foods in captivity.",
-    "reproduction": "Not difficult to breed. Females deposit eggs among plant roots, mosses, or algae; incubation takes 10–15 days. Fry require infusoria initially, then brine shrimp nauplii."
+    "reproduction": "Not difficult to breed. Females deposit eggs among plant roots, mosses, or algae; incubation takes 10–15 days. Fry require infusoria initially, then brine shrimp nauplii.",
+    "dimorphism": "Males more intensely colored with vivid blue-green iridescence and yellow fin margins; females larger, paler, and rounder when gravid."
   },
   {
     "id": "green-spotted-puffer",
@@ -28291,7 +28478,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "A solitary, sedentary predator that waits for prey rather than actively hunting. Adults are intolerant of conspecifics and best kept alone with large, dissimilar tankmates.",
-    "reproduction": "A partial spawner; breeds year-round in the wild. Breeding in captivity is not documented."
+    "reproduction": "A partial spawner; breeds year-round in the wild. Breeding in captivity is not documented.",
+    "dimorphism": "Sexes similar; females rounder when gravid."
   },
   {
     "id": "zebra-oto",
