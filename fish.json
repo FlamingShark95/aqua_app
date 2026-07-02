@@ -17979,7 +17979,9 @@
     "description": "A biologically unique all-female livebearer from southern Texas and northeastern Mexico that reproduces through gynogenesis â€” females require sperm from a related male molly species to trigger reproduction, but incorporate none of the male's DNA. Rarely sold commercially; mostly of interest to researchers and specialists. Peaceful and undemanding to keep.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "All-female species; reproduces gynogenetically using sperm from males of related Poecilia species as a developmental trigger without male genetic contribution."
+        "behavior": "Peaceful shoaling livebearer; a gynogenetic all-female species that uses sperm from related males to trigger development without incorporating paternal DNA; females form loose shoals near dense vegetation.",
+"reproduction": "All-female species; reproduces gynogenetically using sperm from males of related Poecilia species as a developmental trigger without male genetic contribution.",
+    "dimorphism": "All individuals are female; the species produces no males."
   },
   {
     "id": "spotted-blue-eye",
@@ -18113,7 +18115,9 @@
     "description": "A pike-shaped, highly predatory livebearer from weedy canals, lagoons, and marshes from Mexico to Nicaragua. Females are much larger than males and will eat fish approaching their own size. Must be kept with tankmates too large to swallow. Tolerates a wide range of temperatures and even brackish water. Not for community tanks with smaller fish.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Livebearer; females give birth to small broods of 10â€“30 large fry."
+        "behavior": "Solitary ambush predator that lurks motionless among vegetation and strikes at prey fish; aggressive toward anything it can swallow; best kept as a species tank with only robust, similarly-sized fish.",
+"reproduction": "Livebearer; females give birth to small broods of 10â€“30 large fry.",
+    "dimorphism": "Females substantially larger, reaching 18–20 cm; males much smaller at 6–8 cm, with a prominent gonopodium."
   },
   {
     "id": "variatus-platy",
@@ -18335,7 +18339,8 @@
     "description": "A small, attractive Cuban livebearer with a distinctive black stripe running along the male's underside. Females are notably larger than the slender males. Prefers medium-hard, slightly alkaline water and appreciates a well-planted tank with floating cover. Omnivorous; requires vegetable matter in the diet. Best kept as a species tank or with other hard-water tolerant small fish.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; gestation is approximately 24 days producing 15â€“30 fry.",
+        "behavior": "Active shoaling livebearer; males persistently court females with little respite; generally peaceful toward other species and does well in a heavily planted nano community.",
+"reproduction": "Livebearer; gestation is approximately 24 days producing 15â€“30 fry.",
     "dimorphism": "Males are smaller, with a gonopodium and a black stripe running from the mouth along the underside into the gonopodium, while females are larger."
   },
   {
@@ -18362,7 +18367,8 @@
     "description": "One of the world's smallest fish and the smallest North American livebearer, endemic to heavily vegetated, slow-moving waters of the southeastern United States. Uses superfoetation â€” continuously birthing single fry rather than discrete broods. Requires very gentle filtration, dense planting, and tankmates of similar size. Easy to keep but not suitable for typical community tanks due to its tiny size.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Livebearer with superfoetation; births 1â€“5 fry continuously over 10â€“14 days per cycle.",
+        "behavior": "Peaceful nano livebearer; females practice superfetation, carrying multiple broods at different developmental stages simultaneously; males are constantly active and court females persistently.",
+"reproduction": "Livebearer with superfoetation; births 1â€“5 fry continuously over 10â€“14 days per cycle.",
     "dimorphism": "Males are much smaller than females and possess a proportionately enormous gonopodium."
   },
   {
@@ -18389,7 +18395,9 @@
     "description": "A hardy, peaceful livebearer from Atlantic drainages of Guatemala through Panama, inhabiting swampy, vegetation-rich creeks and slow streams. Females are notably larger than the small, slender males. Feeds primarily on detritus, diatoms, and fine organic matter. Easy to keep and breed; a good alternative to the common guppy for soft-substrate, planted setups.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; females bear 10â€“80 fry after approximately 4 weeks gestation."
+        "behavior": "Peaceful, active livebearer; males display frequently but without aggression; a good community fish for small, well-planted tanks.",
+"reproduction": "Livebearer; females bear 10â€“80 fry after approximately 4 weeks gestation.",
+    "dimorphism": "Males smaller with a gonopodium and a distinctive black bar behind the gill cover; females larger with a rounded gravid spot."
   },
   {
     "id": "cardinal-brachy",
@@ -18415,7 +18423,9 @@
     "description": "An insectivorous livebearer from Pacific-slope streams of Costa Rica and Panama, known for attractive coloration and feisty behavior. Adults are highly cannibalistic toward their own fry, making breeding challenging without separation. Best kept as a species tank or with robust, similarly sized fish. Prefers live or frozen invertebrate foods alongside dry diets.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Livebearer; adults must be separated from fry immediately due to cannibalism."
+        "behavior": "Active livebearer; males spend much of their time pursuing females; can be nippy toward long-finned or slow-moving tankmates; best kept in a heavily planted tank with robust companions.",
+"reproduction": "Livebearer; adults must be separated from fry immediately due to cannibalism.",
+    "dimorphism": "Males smaller and more colorful with red-orange markings and a gonopodium; females larger, plainer, and develop a gravid spot."
   },
   {
     "id": "butterfly-goodeid",
@@ -18441,7 +18451,8 @@
     "description": "A striking goodeid livebearer endemic to the Ameca River drainage in Jalisco, Mexico, now critically endangered in the wild. Males display a vivid yellow-tipped tail. Voracious omnivore that will consume plant material, so use robust vegetation. Active and competitive; may nip fins of slower tankmates. An important species for conservation-minded aquarists, with captive populations preserving its survival.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Goodeid livebearer; fry are nourished via trophotaenia and born fully formed in broods of 10â€“30.",
+        "behavior": "Active, semi-aggressive goodeid; males establish dominance hierarchies and may nip at long-finned fish; best kept as a group with more females than males to reduce harassment.",
+"reproduction": "Goodeid livebearer; fry are nourished via trophotaenia and born fully formed in broods of 10â€“30.",
     "dimorphism": "Males are smaller and more colourful with a black-and-yellow band on the tail and a notched anal fin (andropodium), while females are larger and plainer."
   },
   {
@@ -18468,7 +18479,8 @@
     "description": "A boldly colored goodeid livebearer from the Grande de Santiago River basin in western Mexico, listed as Endangered in the wild. Males develop a vivid orange-red caudal peduncle. Tolerates a wide temperature range and is relatively undemanding, but may occasionally nip fins â€” this is reduced when kept in groups. Requires vegetable matter in the diet; an important species for goodeid conservation programs.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Goodeid livebearer; fry are nourished internally and born fully developed.",
+        "behavior": "Bold, active goodeid; males are territorial with one another and chase tankmates; keeping a larger group with excess females helps distribute aggression.",
+"reproduction": "Goodeid livebearer; fry are nourished internally and born fully developed.",
     "dimorphism": "Males are far more colourful with a higher back and a notched anal fin (andropodium), while females are larger and plainer."
   },
   {
@@ -18495,7 +18507,9 @@
     "description": "The most widespread goodeid, distributed across nine Mexican states from highland lakes and rivers. Larger and more robust than most goodeids, with males displaying dark fin margins. Prefers cool, hard, alkaline water â€” unsuitable for typical tropical setups. Feeds on algae, plant matter, and invertebrates. A hardy, long-lived goodeid with Least Concern conservation status, unlike many of its relatives.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Goodeid livebearer; fry are nourished via trophotaenia and born in moderate-sized broods."
+        "behavior": "Active goodeid; males spar with rivals and display to females; best kept in a group with more females than males in a well-planted tank.",
+"reproduction": "Goodeid livebearer; fry are nourished via trophotaenia and born in moderate-sized broods.",
+    "dimorphism": "Males smaller with a notched anal fin (andropodium) and brighter body coloration; females larger and olive-drab."
   },
   {
     "id": "golden-sailfin-goodeid",
@@ -18521,7 +18535,9 @@
     "description": "A tiny goodeid livebearer from the RÃ­o TeuchitlÃ¡n in Jalisco, Mexico, now Extinct in the Wild since 1996 due to competition from introduced platies. Survival depends entirely on captive breeding programs by dedicated goodeid enthusiasts. Grazes on benthic diatoms and algae; prefers a planted tank. Keeping this species is a genuine conservation act.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Goodeid livebearer; fry are nourished internally via trophotaenia."
+        "behavior": "Peaceful, active goodeid; shoals loosely and is generally tolerant of tankmates; males display to females with a sail-like dorsal but rarely harass them aggressively.",
+"reproduction": "Goodeid livebearer; fry are nourished internally via trophotaenia.",
+    "dimorphism": "Males smaller with an iridescent gold-green sheen, a large sail-like dorsal fin, and an andropodium; females larger and more uniformly colored."
   },
   {
     "id": "rainbow-goodeid",
@@ -18547,7 +18563,9 @@
     "description": "A critically endangered goodeid from shallow springs and marshes in Durango and Coahuila, Mexico. Males display attractive multi-colored flanks. Primarily herbivorous; feeds on algae and aquatic vegetation in heavily planted tanks. Threatened in the wild by invasive species and habitat loss â€” captive populations kept by specialist breeders are vital to the species' survival.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Goodeid livebearer; fry are nourished internally and born fully formed."
+        "behavior": "Active goodeid; males establish loose dominance hierarchies and display to females; best kept in a group with multiple females per male to spread male attention.",
+"reproduction": "Goodeid livebearer; fry are nourished internally and born fully formed.",
+    "dimorphism": "Males more colorful with red-orange on the body and an andropodium; females larger and more uniformly colored."
   },
   {
     "id": "celebes-halfbeak",
@@ -18573,7 +18591,9 @@
     "description": "A surface-dwelling livebearer from the fast-flowing mountain streams of South Sulawesi, featuring the characteristic elongated lower jaw of halfbeaks. Feeds primarily on flying insects at the surface; accepts floating dried foods but thrives on live or frozen invertebrates. Males may be aggressive toward each other; keep as a trio or more females than males. Requires a tightly covered tank as it jumps readily.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Livebearer; females produce small broods of 5â€“20 large, well-developed fry."
+        "behavior": "Surface-dwelling predator that snaps at small insects, fry, and floating foods; males are aggressive toward one another but generally peaceful toward unrelated species; prefers a calm, well-planted tank.",
+"reproduction": "Livebearer; females produce small broods of 5â€“20 large, well-developed fry.",
+    "dimorphism": "Males smaller with a fleshy appendage on the lower jaw and a modified anal fin; females larger with a visible gravid spot."
   },
   {
     "id": "forest-halfbeak",
@@ -18599,7 +18619,9 @@
     "description": "A slender, surface-cruising halfbeak from lowland forest streams, rivers, and swamps of southern Thailand, Malaysia, Singapore, and Indonesia. Feeds primarily on invertebrates at or above the water surface. Prefers soft, slightly acidic to neutral water with abundant floating cover. Males may spar; keep with ample space. A tight-fitting lid is essential as this species jumps.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Livebearer; produces small broods of large fry after extended gestation."
+        "behavior": "Slow-moving surface dweller that ambushes small prey near the water surface; peaceful with similarly-sized tankmates that do not compete at the surface; very sensitive to water quality.",
+"reproduction": "Livebearer; produces small broods of large fry after extended gestation.",
+    "dimorphism": "Males smaller with a modified anal fin (andropodium); females larger with a rounded, gravid abdomen."
   },
   {
     "id": "western-mosquitofish",
@@ -18627,7 +18649,9 @@
     "description": "A remarkably tough, adaptable livebearer native to the central and eastern United States, widely and controversially introduced worldwide for mosquito control. Highly aggressive toward other fish â€” notorious for fin-nipping and harassing tankmates far larger than itself. Not recommended for community tanks. Hardy across an exceptional temperature range. Considered an invasive pest in many countries outside its native range.",
     "waterType": "freshwater",
     "tankRegion": "top",
-    "reproduction": "Livebearer; females bear 50â€“200 fry multiple times per season after a single mating."
+        "behavior": "Hardy, aggressive livebearer; males relentlessly harass females and nip the fins of slower tankmates; best kept species-only or with only robust, fast-moving fish.",
+"reproduction": "Livebearer; females bear 50â€“200 fry multiple times per season after a single mating.",
+    "dimorphism": "Females substantially larger (up to 6 cm) with a prominent gravid spot; males much smaller (2–3 cm) with a gonopodium."
   },
   {
     "id": "chocolate-gourami",
@@ -18874,7 +18898,8 @@
     "description": "A large, hardy gourami widely distributed across Southeast Asia and commonly farmed as a food fish. Bears attractive snakeskin-patterned scaling. Primarily herbivorous, grazing heavily on algae, plant material, and phytoplankton. Generally peaceful but its size means it will consume very small tankmates. Tolerant of a wide range of water conditions; one of the most adaptable labyrinth fish.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; male constructs a large floating nest.",
+        "behavior": "Peaceful, large anabantoid; males build bubble nests and defend them during spawning but are otherwise tolerant of community tankmates; can be timid despite their size.",
+"reproduction": "Bubble nest builder; male constructs a large floating nest.",
     "dimorphism": "Males develop pointed dorsal and anal fins with orange or red ventral fins, while females are plumper."
   },
   {
@@ -18901,7 +18926,9 @@
     "description": "A rarely kept, elegant gourami from slow, heavily vegetated waters of India and Bangladesh. Notable for tolerating unusually cool temperatures. Often arrives in poor condition from import; susceptible to ectoparasites. Despite a peaceful disposition overall, adults can be openly hostile toward conspecifics â€” best kept singly or in a single pair in a well-planted, species-appropriate tank. Feeds on small live invertebrates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Mouthbrooder; male broods the eggs and fry."
+        "behavior": "Shy, slow-moving anabantoid that requires densely planted, very calm conditions; peaceful but easily outcompeted for food by boisterous tankmates.",
+"reproduction": "Mouthbrooder; male broods the eggs and fry.",
+    "dimorphism": "Males have slightly more vivid coloration and a more pointed dorsal fin; females are rounder-bodied with a yellowish belly."
   },
   {
     "id": "pikehead",
@@ -18927,7 +18954,9 @@
     "description": "A remarkable ambush predator from blackwater peat swamps with one of the most protrusible jaws of any fish, capable of extending its mouth a third of its body length in a lightning lunge. Primarily eats live fish; very difficult to wean onto dead prey. Requires highly acidic, very soft blackwater with minimal flow. For specialist aquarists only â€” not compatible with any fish it can swallow.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Mouthbrooder in some populations; incubation details vary by locality."
+        "behavior": "Solitary ambush predator; lies motionless among vegetation and strikes at small fish and invertebrates with a lightning lunge; highly territorial with conspecifics.",
+"reproduction": "Mouthbrooder in some populations; incubation details vary by locality.",
+    "dimorphism": "Males slightly smaller and slimmer; females noticeably larger with a distended abdomen when gravid."
   },
   {
     "id": "combtail-gourami",
@@ -19009,7 +19038,8 @@
     "description": "A small, strikingly banded African anabantoid from slow forest streams of the Congo Basin, including the Chiloango River. Very shy and easily intimidated; benefits from small dither fish and dense planting to encourage activity. Feeds on worms and aquatic invertebrates; requires live or frozen foods. Spawns nocturnally using a floating bubble nest like its relatives.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; spawns nocturnally among floating plants.",
+        "behavior": "Shy, peaceful anabantoid; hides among plants and roots during the day; males may spar briefly with rivals but rarely cause injury in a well-planted tank.",
+"reproduction": "Bubble nest builder; spawns nocturnally among floating plants.",
     "dimorphism": "Males are the larger, much more colourful sex and have white edges to the anal and dorsal fins, while females are plainer."
   },
   {
@@ -19036,7 +19066,9 @@
     "description": "A large, predatory African climbing perch from coastal rivers spanning Senegal to the Congo, inhabiting both slow and fast-moving waters. Will consume any fish or invertebrate that fits in its mouth. Patterned body provides excellent camouflage. Relatively hardy and tolerant of varied water parameters for an anabantoid. Best kept as a centrepiece predator with large, robust tankmates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Egg scatterer; pelagic eggs hatch in 24â€“36 hours with no parental care."
+        "behavior": "Bold, predatory anabantoid; lurks among plants and ambushes smaller fish; can be kept in a group but will consume anything it can fit in its mouth.",
+"reproduction": "Egg scatterer; pelagic eggs hatch in 24â€“36 hours with no parental care.",
+    "dimorphism": "Sexes similar in coloration; females rounder when gravid; mature males may develop faint spiny scalation on the cheek."
   },
   {
     "id": "roundtail-paradisefish",
@@ -19146,7 +19178,9 @@
     "description": "A small croaking gourami from rice paddies, marshes, and swamps of the Mekong basin, closely related to but larger than the dwarf croaking gourami. Like its relatives, produces audible croaking sounds during courtship and territorial encounters using its pectoral fins and swimbladder. Peaceful and undemanding; suitable for smaller planted community tanks. Feeds on small invertebrates.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; male guards the nest and fan the eggs."
+        "behavior": "Peaceful, small anabantoid; males produce audible croaking sounds during courtship and spawning; builds a bubble nest beneath floating plants; a good choice for quiet community tanks.",
+"reproduction": "Bubble nest builder; male guards the nest and fan the eggs.",
+    "dimorphism": "Males more colorful with red-edged fins and blue iridescence on the body; females plainer with a rounder belly."
   },
   {
     "id": "red-giant-gourami",
@@ -19172,7 +19206,9 @@
     "description": "A massive, endangered giant gourami endemic to the Kinabatangan and Segama river basins of Sabah, Borneo. Juveniles display vivid red fin coloration that develops fully with age. Like the common giant gourami, it requires a truly enormous tank and generates heavy bioload. Rarely caught even in the wild. An impressive, long-lived species for public aquaria or dedicated specialists with the space to house it properly.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Bubble nest builder; large nest constructed from plant material."
+        "behavior": "Large, inquisitive anabantoid; generally peaceful despite its size but will consume smaller tankmates; individuals often become interactive with keepers and can be hand-fed.",
+"reproduction": "Bubble nest builder; large nest constructed from plant material.",
+    "dimorphism": "Males develop a pronounced nuchal hump and more vivid red coloration when mature; females are rounder-bodied without the hump."
   },
   {
     "id": "spiketail-paradisefish",
@@ -19253,7 +19289,9 @@
     "description": "A tiny, exquisitely patterned anabantoid restricted to a small area of southwest Sri Lanka â€” one of the most geographically restricted labyrinth fish. Requires unusually cool temperatures for a tropical gourami. Only suitable for a dedicated species tank given its rarity and conservation value. Extremely shy; feeds exclusively on small live invertebrates. Captive breeding is a conservation priority.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Bubble nest builder in a cave or crevice; pair spawns in a small clutch."
+        "behavior": "Shy, delicate anabantoid; males build bubble nests among floating plants; best kept in a species tank or with very small, very peaceful companions in a heavily planted setup.",
+"reproduction": "Bubble nest builder in a cave or crevice; pair spawns in a small clutch.",
+    "dimorphism": "Males have dramatically elongated, ornate fins with vivid coloration; females are smaller with shorter fins and a rounder body."
   },
   {
     "id": "peaceful-betta",
@@ -20081,7 +20119,8 @@
     "description": "One of the most gentle cichlids available, from small, clear forest creeks of the Orinoco delta and coastal rivers of Guyana. Named for the keyhole-shaped marking on its flank. Shy and easily stressed; does best in a planted tank with leaf litter, driftwood, and small, non-aggressive tankmates. Susceptible to poor water quality â€” requires mature, well-filtered water. Excellent choice for soft-water community tanks.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner on flat surfaces; both parents guard eggs and fry.",
+        "behavior": "Extremely peaceful, shy cichlid; retreats and changes color to pale when stressed; forms a devoted monogamous pair that defends its spawn gently; one of the safest cichlids for a community tank.",
+"reproduction": "Open spawner on flat surfaces; both parents guard eggs and fry.",
     "dimorphism": "Adult males grow considerably larger than females and develop extended dorsal and anal fins."
   },
   {
@@ -20108,7 +20147,9 @@
     "description": "A colorful, hardy Central American cichlid from muddy lake and swamp habitats with dense vegetation. Males develop dazzling yellow and orange breeding colors. Tolerates an unusually wide temperature and pH range. Territorial with other males but manageable in a spacious setup. Both parents defend fry actively. A relatively easy cichlid well suited to community tanks with similarly sized fish.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents actively defend eggs and fry."
+        "behavior": "Small, relatively peaceful cichlid; pairs form strong bonds and vigorously defend their spawn, but are manageable in community tanks with similarly-sized fish outside of breeding.",
+"reproduction": "Open spawner; both parents actively defend eggs and fry.",
+    "dimorphism": "Males slightly larger with a more pointed dorsal fin; breeding females display a vivid red-orange belly and intensified black markings."
   },
   {
     "id": "sajica-cichlid",
@@ -20190,7 +20231,9 @@
     "description": "A compact, colorful cichlid from Atlantic-slope streams and lakes of Costa Rica, Nicaragua, and Honduras. Females display a distinctive bright orange abdominal spot; males bear bold black stripes. Forms strong monogamous pair bonds. Territorial during breeding; males can injure females outside spawning condition â€” ensure adequate space and escape routes. Excellent biparental care.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; monogamous pair provides biparental care."
+        "behavior": "Moderately aggressive convict-type cichlid; pairs bond strongly and defend their spawn vigorously; best kept with robust, similarly-sized tankmates that can hold their own.",
+"reproduction": "Open spawner; monogamous pair provides biparental care.",
+    "dimorphism": "Males larger with longer, more pointed dorsal and anal fins; females develop a distinctive pink-orange belly patch during breeding."
   },
   {
     "id": "blue-eyed-cichlid",
@@ -20467,7 +20510,9 @@
     "description": "A massive cichlid from the Usumacinta lowlands, male developing a spectacular bright-red head and nuchal hump with age. Primarily herbivorous/detritivorous; diet should include plant matter, algae wafers, and cichlid pellets supplemented with protein. Highly aggressive in captivity â€” only for very large setups with similarly sized robust tankmates. Strong parental care instincts.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; aggressive biparental care of eggs and fry."
+        "behavior": "Large, assertive cichlid; adults are territorial, especially during spawning; needs ample space and robust, similarly-sized companions to minimize aggression.",
+"reproduction": "Open spawner; aggressive biparental care of eggs and fry.",
+    "dimorphism": "Males develop a pronounced nuchal hump and more intensely red head coloration; females are slightly smaller."
   },
   {
     "id": "silver-cichlid",
@@ -20521,7 +20566,9 @@
     "description": "A large herbivorous cichlid from Atlantic-slope rivers and lake valleys of southeastern Mexico and northern Guatemala, including brackish-tolerant coastal habitats. Feeds predominantly on aquatic and terrestrial plant matter. Requires a diet rich in vegetable matter â€” algae wafers, blanched vegetables, and spirulina-based pellets. Moderately aggressive; best with large robust tankmates in a spacious, plant-tolerant setup.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+        "behavior": "Large, aggressive cichlid from Yucatan rivers; territorial and assertive; best kept with other large, robust cichlids or as a pair in a species tank; pairs defend spawning territories vigorously.",
+"reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males larger with a more developed nuchal hump and bolder markings; females slightly smaller and less prominently humped."
   },
   {
     "id": "trimac-cichlid",
@@ -20547,7 +20594,9 @@
     "description": "A very large, aggressive cichlid from slow-flowing lower river valleys of the Pacific slope of Central America. Rarely available in the hobby; possibly contributed to hybrid flowerhorn development. Feeds primarily on small fish and invertebrates. Only suitable for massive, dedicated tanks with carefully selected large tankmates. Both parents guard eggs fiercely. Requires significant space and robust filtration.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents guard eggs and fry aggressively."
+        "behavior": "Highly aggressive, large cichlid; territorial adults need substantial space; males will relentlessly harass females outside of spawning and attack most tankmates; often best kept alone.",
+"reproduction": "Open spawner; both parents guard eggs and fry aggressively.",
+    "dimorphism": "Males considerably larger with a prominent nuchal hump and more vivid spotting; females smaller and rounder."
   },
   {
     "id": "red-bay-snook",
@@ -20573,7 +20622,9 @@
     "description": "A massive ambush predator from slow-moving Central American rivers and lakes with one of the most extensible jaws of any cichlid â€” capable of extending to over a quarter of its body length to engulf prey. Coloration ranges from pink and red to gold. A pure piscivore that requires a very large tank and generates enormous bioload. Only for dedicated large-predator specialists with the facilities to match.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents guard eggs and fry."
+        "behavior": "Large piscivore that ambushes prey with a rapid jaw-extension strike; peaceful toward fish too large to eat but will swallow anything bite-sized; best kept with very large robust companions.",
+"reproduction": "Open spawner; both parents guard eggs and fry.",
+    "dimorphism": "Males larger with more vivid red-gold coloration; females rounder and less intensely colored."
   },
   {
     "id": "yellow-jacket-cichlid",
@@ -20682,7 +20733,9 @@
     "description": "A large cichlid endemic to Hispaniola, feeding primarily on aquatic plants, algae, and turret snails. One of only two cichlid species native to Hispaniola. Prefers hard, alkaline water reflecting its Caribbean island habitat. Aggressive toward conspecifics; needs a spacious tank with robust, similarly-sized tankmates. Not frequently kept outside cichlid enthusiast circles. Provide algae and plant matter in the diet.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; both parents guard eggs and fry."
+        "behavior": "Large, aggressive predator; highly territorial and best kept as a solitary specimen or a carefully introduced bonded pair; will attack and kill most tankmates.",
+"reproduction": "Open spawner; both parents guard eggs and fry.",
+    "dimorphism": "Males substantially larger with more intense black-and-white barred patterning; females smaller and less boldly marked."
   },
   {
     "id": "true-parrot-cichlid",
@@ -20708,7 +20761,9 @@
     "description": "The only member of its genus, this striking green and blue cichlid is a demanding blackwater specialist from the upper Rio Negro and Orinoco. The name comes from its high-domed forehead and rounded profile. Requires very soft, acidic, warm water with near-zero hardness â€” tolerates almost no deviation. Despite its size, relatively peaceful with similarly-sized species. Feed a varied diet of meaty foods.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+        "behavior": "Large, intelligent cichlid; generally calm for its size but pairs become intensely aggressive during spawning; best in a large, well-structured tank with other large, robust cichlids.",
+"reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males slightly larger; both sexes develop the species' distinctive steep forehead profile; females rounder when gravid."
   },
   {
     "id": "triangle-cichlid",
@@ -20790,7 +20845,8 @@
     "description": "The true spotted severum, only formally described in 2015 and rarely distinguished in the trade from the more common Heros efasciatus. Identifiable by a distinctive partial seventh body band. An omnivore consuming plant material and benthic invertebrates in the wild; prefers soft, slightly acidic water from its blackwater origins. Semi-aggressive during spawning but otherwise a manageable cichlid for an intermediate keeper.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry.",
+        "behavior": "Large, semi-aggressive cichlid; tolerant in community settings with similarly-sized fish but pairs aggressively defend their spawning territory; compatible with robust South American species.",
+"reproduction": "Open spawner; biparental care of eggs and fry.",
     "dimorphism": "Males develop facial and gill markings, more pointed fins and a slight nuchal hump, while females are plainer and often show a dark spot on the dorsal fin."
   },
   {
@@ -20817,7 +20873,9 @@
     "description": "The largest cichlid in the Americas and one of the largest in the world, reaching nearly 1 metre in the wild. A powerful ambush predator that eats any fish it can swallow whole. Requires a public-aquarium-scale tank â€” a minimum 10-foot footprint for a single adult. Only realistically kept by professional facilities or extremely dedicated specialists with the infrastructure to match. Not a home aquarium fish.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental guarding of eggs and fry on flat surfaces."
+        "behavior": "Apex piscivore; will consume any fish that fits in its mouth; generally solitary and aggressively territorial with conspecifics; requires a very large tank and only similarly-sized tankmates.",
+"reproduction": "Open spawner; biparental guarding of eggs and fry on flat surfaces.",
+    "dimorphism": "Males develop a pronounced nuchal hump during the breeding season; females slightly smaller and less boldly patterned."
   },
   {
     "id": "sixlined-rainbowfish",
@@ -20843,7 +20901,9 @@
     "description": "A small, active rainbowfish endemic to the upper Fly River in Papua New Guinea, listed as Endangered on the IUCN Red List due to its extremely restricted range. Males display striking horizontal striping along the flanks. Peaceful schooling species well suited to planted tanks with neutral to slightly alkaline water. Captive-bred specimens are the conservation-responsible choice; wild collection should be avoided.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Egg scatterer; spawns among fine-leaved plants."
+        "behavior": "Active, fast-moving rainbowfish; shoals enthusiastically and is peaceful toward all tankmates; males display vivid colors and spar briefly with rivals during courtship.",
+"reproduction": "Egg scatterer; spawns among fine-leaved plants.",
+    "dimorphism": "Males more vividly colored with a deeper body profile and more iridescent striping; females paler and slimmer."
   },
   {
     "id": "spectabilis-cichlid",
@@ -20925,7 +20985,9 @@
     "description": "A blackwater chocolate cichlid from the Negro, TapajÃ³s, and upper Orinoco rivers, related to Hypselecara temporalis but preferring more acidic conditions. Develops a rich purple-violet sheen over the chocolate base coloration. Requires soft, acidic blackwater in captivity. More peaceful than its size suggests; compatible with similarly-sized robust tankmates. Rarely encountered in the trade and commands premium prices.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental care of eggs and fry."
+        "behavior": "Peaceful, large cichlid; generally tolerant of tankmates outside of spawning; pairs form strong bonds and will vigorously defend their eggs and fry.",
+"reproduction": "Open spawner; biparental care of eggs and fry.",
+    "dimorphism": "Males slightly larger with a more pointed dorsal fin; females develop a more rounded belly and richer red-purple hues when breeding."
   },
   {
     "id": "orinoco-festivum",
@@ -20951,7 +21013,9 @@
     "description": "A flag cichlid relative from the Orinoco and upper Negro drainages, closely related to but distinct from the more common Mesonauta festivus. Tolerates a very wide pH range and is generally peaceful, making it one of the more beginner-friendly medium cichlids. The characteristic diagonal dark stripe from mouth to dorsal fin is present in all Mesonauta species. Pairs form stable bonds and share parental duties.",
     "waterType": "freshwater",
     "tankRegion": "middle",
-    "reproduction": "Open spawner; biparental guarding of eggs and fry."
+        "behavior": "Peaceful, tall-bodied cichlid; pairs bond and defend their spawning site but are compatible with robust community fish outside of breeding; best with large South American species.",
+"reproduction": "Open spawner; biparental guarding of eggs and fry.",
+    "dimorphism": "Males slightly larger with a more pointed dorsal fin tip; females rounder-bodied during the breeding season."
   },
   {
     "id": "altifrons-eartheater",
@@ -21227,7 +21291,8 @@
     "description": "A cool-water South American eartheater from the subtropical ParanÃ¡-Paraguay system. Unlike most cichlids, it thrives at lower temperatures and requires a cooler dormancy period of several months (16â€“18Â°C) each year to remain healthy long-term. Males develop a pronounced nuchal hump with age and become aggressive toward other males. Best kept as a harem of one male with multiple females. Substrate sifter; requires sand and vegetable matter in the diet.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "Delayed mouthbrooder; female incubates eggs and fry in the buccal cavity.",
+        "behavior": "Peaceful eartheater; sifts substrate continuously for organic matter; males display impressive finnage and posture during courtship; compatible with other medium-sized South American fish.",
+"reproduction": "Delayed mouthbrooder; female incubates eggs and fry in the buccal cavity.",
     "dimorphism": "Males are notably larger and more colourful with pointed dorsal and anal fins and a spectacular nuchal hump, while females remain smaller."
   },
   {
@@ -21414,7 +21479,8 @@
     "description": "A Suriname bandit cichlid with a wedge-shaped flank bar; the sought-after 'red spot' form adds crimson scale flecks. Intraspecific bickering is loud but rarely harmful, and it leaves dissimilar tankmates alone â€” a good cichlid for a roomy community of upper-water species. Wants sand to dig and rockwork to claim.",
     "waterType": "freshwater",
     "tankRegion": "bottom",
-    "reproduction": "A cave spawner: after cleaning a site, the pair attaches eggs to a vertical surface and defends the cave.",
+        "behavior": "Relatively peaceful, substrate-oriented cichlid; males are territorial with conspecifics but tolerate other species; pairs spawn on flat rock surfaces and defend the brood attentively.",
+"reproduction": "A cave spawner: after cleaning a site, the pair attaches eggs to a vertical surface and defends the cave.",
     "dimorphism": "Females stay around two-thirds of male size; old males develop a large, blocky head."
   },
   {
@@ -23766,7 +23832,8 @@
     "lifeExpectancyMaxYears": 8,
     "dimorphism": "Males are brilliantly colored with red-orange flanks and dark barring; females are plain brown with faint barring.",
     "adultSizeMinCm": 7.5,
-    "reproduction": "A maternal mouthbrooder: the female carries the eggs and fry in her mouth for about three weeks before releasing the free-swimming young."
+        "behavior": "Active, robust Lake Victoria cichlid; males are highly aggressive with one another and require a harem of multiple females to distribute their persistent courtship; best in a species-specific setup.",
+"reproduction": "A maternal mouthbrooder: the female carries the eggs and fry in her mouth for about three weeks before releasing the free-swimming young."
   },
   {
     "id": "blood-red-jewel",
