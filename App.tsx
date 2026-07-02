@@ -2,6 +2,7 @@ import { useCallback, useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { TankProvider } from "./TankContext";
 import { UnitProvider } from "./UnitContext";
+import { MaintenanceProvider } from "./MaintenanceContext";
 import { NavProvider, Suggestion } from "./NavContext";
 import { Fish } from "./fishData";
 import { Plant } from "./plantData";
@@ -9,16 +10,19 @@ import { COLORS } from "./fishDisplay";
 import TanksScreen from "./TanksScreen";
 import SearchScreen from "./SearchScreen";
 import PlantsScreen from "./PlantsScreen";
+import CareScreen from "./CareScreen";
 import SettingsScreen from "./SettingsScreen";
 import FishDetailScreen from "./FishDetailScreen";
 import PlantDetailScreen from "./PlantDetailScreen";
+import TankMaintenanceScreen from "./TankMaintenanceScreen";
 
-type Tab = "tanks" | "fish" | "plants" | "settings";
+type Tab = "tanks" | "fish" | "plants" | "care" | "settings";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "tanks", label: "Tanks" },
   { id: "fish", label: "Fish" },
   { id: "plants", label: "Plants" },
+  { id: "care", label: "Care" },
   { id: "settings", label: "Settings" },
 ];
 
@@ -29,12 +33,15 @@ export default function App() {
   // At most one is open at a time.
   const [selectedFish, setSelectedFish] = useState<Fish | null>(null);
   const [selectedPlant, setSelectedPlant] = useState<Plant | null>(null);
+  // The open tank-maintenance overlay, if any (by tank id).
+  const [careTankId, setCareTankId] = useState<string | null>(null);
   // Pending "suggest fish for tank X" request, consumed by SearchScreen.
   const [suggestion, setSuggestion] = useState<Suggestion | null>(null);
 
   const closeDetails = () => {
     setSelectedFish(null);
     setSelectedPlant(null);
+    setCareTankId(null);
   };
 
   // Switching tabs also dismisses an open detail.
@@ -45,12 +52,20 @@ export default function App() {
 
   const openFish = useCallback((fish: Fish | null) => {
     setSelectedPlant(null);
+    setCareTankId(null);
     setSelectedFish(fish);
   }, []);
 
   const openPlant = useCallback((plant: Plant | null) => {
     setSelectedFish(null);
+    setCareTankId(null);
     setSelectedPlant(plant);
+  }, []);
+
+  const openTankCare = useCallback((tankId: string) => {
+    setSelectedFish(null);
+    setSelectedPlant(null);
+    setCareTankId(tankId);
   }, []);
 
   const suggestFishForTank = useCallback((tankId: string) => {
@@ -63,12 +78,14 @@ export default function App() {
   return (
     <UnitProvider>
       <TankProvider>
-        <NavProvider
-          openFish={openFish}
-          openPlant={openPlant}
-          suggestFishForTank={suggestFishForTank}
-          suggestion={suggestion}
-        >
+        <MaintenanceProvider>
+          <NavProvider
+            openFish={openFish}
+            openPlant={openPlant}
+            suggestFishForTank={suggestFishForTank}
+            openTankCare={openTankCare}
+            suggestion={suggestion}
+          >
           <View style={styles.app}>
             <View style={styles.body}>
               {tab === "tanks" ? (
@@ -77,6 +94,8 @@ export default function App() {
                 <SearchScreen />
               ) : tab === "plants" ? (
                 <PlantsScreen />
+              ) : tab === "care" ? (
+                <CareScreen />
               ) : (
                 <SettingsScreen />
               )}
@@ -93,6 +112,14 @@ export default function App() {
                   <PlantDetailScreen
                     plant={selectedPlant}
                     onBack={() => setSelectedPlant(null)}
+                  />
+                </View>
+              )}
+              {careTankId && (
+                <View style={StyleSheet.absoluteFill}>
+                  <TankMaintenanceScreen
+                    tankId={careTankId}
+                    onBack={() => setCareTankId(null)}
                   />
                 </View>
               )}
@@ -117,7 +144,8 @@ export default function App() {
               ))}
             </View>
           </View>
-        </NavProvider>
+          </NavProvider>
+        </MaintenanceProvider>
       </TankProvider>
     </UnitProvider>
   );

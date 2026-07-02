@@ -45,7 +45,7 @@ export function TankCard({ tank }: { tank: Tank }) {
     removePlantFromTank,
   } = useTanks();
   const { system } = useUnits();
-  const { openFish, openPlant, suggestFishForTank } = useNav();
+  const { openFish, openPlant, suggestFishForTank, openTankCare } = useNav();
   const labels = unitLabels(system);
 
   const isActive = tank.id === activeTankId;
@@ -326,6 +326,9 @@ export function TankCard({ tank }: { tank: Tank }) {
         <Pressable onPress={() => suggestFishForTank(tank.id)} hitSlop={8}>
           <Text style={styles.suggestText}>Suggest fish</Text>
         </Pressable>
+        <Pressable onPress={() => openTankCare(tank.id)} hitSlop={8}>
+          <Text style={styles.careText}>Maintenance</Text>
+        </Pressable>
         <Pressable onPress={() => setSharing(true)} hitSlop={8}>
           <Text style={styles.shareText}>Share</Text>
         </Pressable>
@@ -497,7 +500,9 @@ const styles = StyleSheet.create({
   },
   actionsRow: {
     flexDirection: "row",
+    flexWrap: "wrap",
     justifyContent: "space-between",
+    rowGap: 8,
     marginTop: 14,
   },
   editText: {
@@ -507,6 +512,11 @@ const styles = StyleSheet.create({
   },
   suggestText: {
     color: COLORS.accent,
+    fontSize: 13,
+    fontWeight: "bold",
+  },
+  careText: {
+    color: COLORS.link,
     fontSize: 13,
     fontWeight: "bold",
   },
