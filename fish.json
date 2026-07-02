@@ -3538,7 +3538,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Active bottom forager that sifts the substrate in a loose shoal and surfaces now and then to gulp air; most settled in groups of six or more.",
-    "dimorphism": "Females grow larger and rounder, particularly when carrying eggs; males remain slimmer."
+        "reproduction": "Egg-scatterer; the male embraces the female in the T-position and she carries 1–4 fertilized eggs cupped between her pelvic fins to a pre-cleaned surface; repeated over several sessions; no parental care after spawning.",
+"dimorphism": "Females grow larger and rounder, particularly when carrying eggs; males remain slimmer."
   },
   {
     "id": "emerald-cory",
@@ -3570,7 +3571,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Active bottom forager that sifts sand with its barbels and periodically gulps air at the surface. Most confident and natural-looking in groups of six or more; will school loosely with other cory species.",
-    "dimorphism": "Females are larger, deeper-bodied and noticeably rounder when viewed from above, especially when full of eggs; males are slimmer."
+        "reproduction": "Egg-scatterer; the male embraces the female in the T-position and she carries 1–4 fertilized eggs cupped between her pelvic fins to a pre-cleaned surface; repeated over several sessions; no parental care after spawning.",
+"dimorphism": "Females are larger, deeper-bodied and noticeably rounder when viewed from above, especially when full of eggs; males are slimmer."
   },
   {
     "id": "adolfo-cory",
@@ -3700,7 +3702,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Spends the day completely hidden in a cave or wedged under driftwood; emerges only after lights-out to forage the bottom. Tolerates other individuals of its own species when adequate refuges are provided. Produces an audible creaking stridulation when handled or alarmed.",
-    "dimorphism": "Not reliably sexable externally; females may be slightly larger and fuller-bodied."
+        "reproduction": "Reproductive details in captivity poorly documented; presumed to scatter eggs in seasonally flooded areas; not commonly bred.",
+"dimorphism": "Not reliably sexable externally; females may be slightly larger and fuller-bodied."
   },
   {
     "id": "spotted-raphael",
@@ -3828,7 +3831,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Grazes algae from surfaces during the day; nocturnal for active feeding. Adults become highly territorial toward other plecos and bottom-dwellers of similar body shape, chasing and fin-clipping. Produces copious waste â€” needs powerful biological filtration.",
-    "dimorphism": "Males often develop odontodes (bristle-like growths) on the head and pectoral spines; females are plainer."
+        "reproduction": "Burrow spawner; the male excavates a cave in a riverbank; eggs are deposited inside and guarded by the male, who fans them continuously; rarely bred outside of large outdoor ponds.",
+"dimorphism": "Males often develop odontodes (bristle-like growths) on the head and pectoral spines; females are plainer."
   },
   {
     "id": "clown-pleco",
@@ -4155,7 +4159,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "A constantly active schooler that explores the full water column; males spar and display to each other in brief fin-spreading chases but rarely cause harm. Gets more active and natural-looking in larger groups.",
-    "dimorphism": "Males develop richer golden-red coloration and are slimmer; females are plainer and rounder, especially when full of eggs."
+        "reproduction": "Egg-scatterer; pairs spawn among fine-leaved plants; adhesive eggs fall to the substrate and hatch in 24–36 hours; no parental care; parents should be removed after spawning.",
+"dimorphism": "Males develop richer golden-red coloration and are slimmer; females are plainer and rounder, especially when full of eggs."
   },
   {
     "id": "five-banded-barb",
@@ -4186,7 +4191,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
     "behavior": "A tight schooler that moves in formation through the mid-water; settles best in a densely planted tank with gentle flow and dim lighting that mimics its peat-swamp habitat. Peaceful and harmless to all but the smallest invertebrates.",
-    "dimorphism": "Females are rounder and fuller-bodied; males are slimmer and may show brighter banding."
+        "reproduction": "Egg-scatterer; pairs spawn among fine-leaved plants; eggs fall to the substrate and hatch in 24–36 hours; no parental care.",
+"dimorphism": "Females are rounder and fuller-bodied; males are slimmer and may show brighter banding."
   },
   {
     "id": "giant-danio",
@@ -4218,7 +4224,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 7,
     "behavior": "An energetic open-water schooler that moves fast and covers the full length of the tank; needs plenty of swimming space. Can outcompete slower fish at feeding time. Groups of six or more are calmer and more cohesive than smaller numbers.",
-    "dimorphism": "Females are deeper-bodied and fuller; males are slimmer with brighter colour during spawning."
+        "reproduction": "Egg-scatterer; pairs or groups spawn among fine-leaved plants or over the substrate; eggs fall to the bottom and are not adhesive; no parental care; parents should be removed after spawning.",
+"dimorphism": "Females are deeper-bodied and fuller; males are slimmer with brighter colour during spawning."
   },
   {
     "id": "pearl-danio",
@@ -4249,7 +4256,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "An active mid-water to surface schooler that darts constantly across the tank; females tend to be rounder and slightly calmer than the faster-moving males. Strong jumper â€” a tight-fitting lid is essential.",
-    "dimorphism": "Females are rounder and deeper-bodied; males are slimmer with a brighter iridescent sheen, particularly during spawning."
+        "reproduction": "Egg-scatterer; pairs spawn in short bursts among plants or over the substrate; eggs are non-adhesive and fall to the bottom; no parental care.",
+"dimorphism": "Females are rounder and deeper-bodied; males are slimmer with a brighter iridescent sheen, particularly during spawning."
   },
   {
     "id": "exclamation-point-rasbora",
@@ -4476,7 +4484,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "Actively grazes algae from all surfaces throughout its life; can be kept alone or in small groups, though males may skirmish in very small tanks. Becomes more omnivorous with age but continues algae-grazing. Active swimmer â€” not a sedentary fish.",
-    "dimorphism": "Not reliably sexable externally; females may be slightly fuller-bodied."
+        "reproduction": "Reproductive biology in captivity not well documented; presumed to be an egg-scatterer in flowing water; not commonly bred in home aquaria.",
+"dimorphism": "Not reliably sexable externally; females may be slightly fuller-bodied."
   },
   {
     "id": "chinese-algae-eater",
@@ -4869,7 +4878,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "A slow-moving, deliberate fish that shares territory more readily than most large cichlids; bonded pairs are devoted parents. Needs warm, soft, acidic water consistently â€” does not tolerate hard alkaline conditions. Eats plants.",
-    "dimorphism": "Males grow larger and develop a small nuchal hump with age; females are slightly smaller and rounder."
+        "reproduction": "Open substrate spawner; pairs clean a flat surface and deposit eggs in rows; both parents guard the eggs and free-swimming fry actively.",
+"dimorphism": "Males grow larger and develop a small nuchal hump with age; females are slightly smaller and rounder."
   },
   {
     "id": "salvini-cichlid",
@@ -5160,7 +5170,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Males establish and defend territories among rocks; females and subordinate males form loose groups. A maternal mouthbrooder â€” females hold eggs and fry in the mouth for several weeks.",
-    "dimorphism": "Reversed colour dimorphism: females and juvenile males are pale blue with bold black vertical bars; adult males transform to bright yellow-orange with faint brown barring and plain yellow fins."
+        "reproduction": "Maternal mouthbrooder; spawning occurs on a flat rock or sandy substrate; the female takes fertilized eggs immediately into her mouth and broods for 3–4 weeks until the fry are free-swimming.",
+"dimorphism": "Reversed colour dimorphism: females and juvenile males are pale blue with bold black vertical bars; adult males transform to bright yellow-orange with faint brown barring and plain yellow fins."
   },
   {
     "id": "venustus",
@@ -5780,7 +5791,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Produces a continuous electric field for navigation and communication; does not swim with tail-powered strokes but ripples its anal fin. Groups establish dominance hierarchies.",
-    "dimorphism": "Males are typically larger and develop a longer body. Females tend to be shorter and may appear rounder when gravid."
+        "reproduction": "Egg-scatterer; pairs spawn seasonally during the rainy season among submerged vegetation; no parental care; rarely bred in captivity.",
+"dimorphism": "Males are typically larger and develop a longer body. Females tend to be shorter and may appear rounder when gravid."
   },
   {
     "id": "scarlet-badis",
@@ -6131,7 +6143,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "Lurking ambush predator. Highly aggressive toward conspecifics and similarly shaped fish. Adults must be kept alone. Can be difficult to transition to dead food after import. Juveniles may be raised in groups of 5+.",
-    "dimorphism": "Sexes cannot be reliably distinguished by external appearance."
+        "reproduction": "Migratory spawner in the wild; reproductive details in captivity poorly documented; not bred in home aquaria.",
+"dimorphism": "Sexes cannot be reliably distinguished by external appearance."
   },
   {
     "id": "red-bellied-piranha",
@@ -6656,7 +6669,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Extremely sedentary ambush predator. Drifts motionlessly imitating a leaf, then strikes when prey comes within range. Sensitive to disturbance; needs a quiet, dimly lit tank.",
-    "dimorphism": "Females are rounder and fuller-bodied than males; otherwise difficult to sex."
+        "reproduction": "Egg-depositor; pairs clean a broad leaf or flat surface and deposit eggs; the male guards and fans the clutch until the fry hatch and become free-swimming.",
+"dimorphism": "Females are rounder and fuller-bodied than males; otherwise difficult to sex."
   },
   {
     "id": "electric-eel",
@@ -6838,7 +6852,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Active and curious; patrols its territory and investigates everything in its environment. Will nip fins of slower or less aggressive tank mates. Needs snails or shelled invertebrates to prevent beak overgrowth.",
-    "dimorphism": "Males are slimmer with a reddish belly streak; females are rounder and more subdued in colour."
+        "reproduction": "Egg-scatterer; the male pursues the female through fine plants; eggs are scattered individually over vegetation or substrate; no parental care.",
+"dimorphism": "Males are slimmer with a reddish belly streak; females are rounder and more subdued in colour."
   },
   {
     "id": "jaguar-cichlid",
@@ -6931,7 +6946,8 @@
     "lifeExpectancyYears": 12,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Extremely territorial toward conspecifics and other fish. Monogamous pair-bonder with intense parental care. Aggression escalates sharply during breeding.",
-    "dimorphism": "Males are much larger (up to 45 cm) and orange-red with black bars. Females (~33 cm) are typically deeper red-orange and often more vividly patterned."
+        "reproduction": "Open substrate spawner; pairs clean a flat rock or pit and deposit eggs; both parents defend the brood aggressively; the female is particularly fierce during brooding.",
+"dimorphism": "Males are much larger (up to 45 cm) and orange-red with black bars. Females (~33 cm) are typically deeper red-orange and often more vividly patterned."
   },
   {
     "id": "nannacara",
@@ -6993,7 +7009,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Relatively peaceful but sensitive. Males may spar briefly; females guard eggs and fry alone after spawning. Very sensitive to water quality â€” requires pristine acidic conditions and zero ammonia.",
-    "dimorphism": "Males develop long filamentous caudal extensions and vivid colouration; females are rounder and more subdued."
+        "reproduction": "Cave or leaf spawner; the female deposits eggs in a small cave or on the underside of a broad leaf and raises the fry alone while the male defends the territory perimeter.",
+"dimorphism": "Males develop long filamentous caudal extensions and vivid colouration; females are rounder and more subdued."
   },
   {
     "id": "borellii-dwarf-cichlid",
@@ -7148,7 +7165,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "Highly territorial pair that defends a fixed area aggressively against all intruders. Patrols the open bottom around rocks. Cave-brooders; pairs show intense parental care.",
-    "dimorphism": "Males slightly larger; sex difficult to determine externally until breeding behaviour is observed."
+        "reproduction": "Cave spawner; pairs deposit eggs in a rocky crevice and guard them jointly; both parents defend the fry vigorously.",
+"dimorphism": "Males slightly larger; sex difficult to determine externally until breeding behaviour is observed."
   },
   {
     "id": "altolamprologus-compressiceps",
@@ -7178,7 +7196,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "Slow-moving crevice hunter. Not particularly territorial except during spawning. Peers into rock crevices and shell beds to extract invertebrates. Can be kept in pairs or small groups in larger aquaria.",
-    "dimorphism": "Males significantly larger (up to 13 cm); females smaller (~10 cm). Males develop a more pronounced forehead slope."
+        "reproduction": "Cave or shell spawner; the female deposits eggs deep inside a small shell or crevice that the male is too large to enter; the female alone tends the eggs while the male guards the territory entrance.",
+"dimorphism": "Males significantly larger (up to 13 cm); females smaller (~10 cm). Males develop a more pronounced forehead slope."
   },
   {
     "id": "marlieri-julie",
@@ -7237,7 +7256,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
     "behavior": "Pair explores rocks and open bottom together. Aggressive toward other Julidochromis and similar elongate species. Biparental cave-brooders. Requires rocky decor with multiple crevices.",
-    "dimorphism": "Males and females look very similar; sexing is difficult without observing spawning behaviour."
+        "reproduction": "Monogamous cave-spawner; pairs deposit eggs in a horizontal crevice or overhang; both parents share guarding duties and may rear multiple broods simultaneously.",
+"dimorphism": "Males and females look very similar; sexing is difficult without observing spawning behaviour."
   },
   {
     "id": "cyprichromis",
@@ -7297,7 +7317,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
     "behavior": "Shy and peaceful outside of breeding. Pairs form and substrate-spawn; both parents guard eggs and fry. Prefers shaded areas and dense planting.",
-    "dimorphism": "Males are larger and more intensely coloured; females develop a more rounded belly and vivid colouration during spawning."
+        "reproduction": "Substrate or cave spawner; pairs clean a flat surface or spawn inside a cave; both parents share guarding duties for the eggs and fry.",
+"dimorphism": "Males are larger and more intensely coloured; females develop a more rounded belly and vivid colouration during spawning."
   },
   {
     "id": "red-zebra",
@@ -7327,7 +7348,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
     "behavior": "Active and territorial rock-dweller. Males defend territories and display to females. Keep in harem groups (1 male : 2â€“3 females) to spread aggression. Maternal mouthbrooder.",
-    "dimorphism": "Males are vivid orange-red, blue, or yellow; females are uniformly orange. Males are larger."
+        "reproduction": "Maternal mouthbrooder; the female spawns on a flat surface and immediately takes the fertilized eggs into her mouth; brooding lasts 3–4 weeks.",
+"dimorphism": "Males are vivid orange-red, blue, or yellow; females are uniformly orange. Males are larger."
   },
   {
     "id": "elongatus",
@@ -7357,7 +7379,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 8,
     "behavior": "Extremely aggressive and territorial. Males compete intensely and will pursue and harass females relentlessly without adequate numbers of females. Maternal mouthbrooder.",
-    "dimorphism": "Males are larger (up to 14 cm) and more intensely coloured; females (~10 cm) are plainer. Males often show stronger vertical barring."
+        "reproduction": "Maternal mouthbrooder; spawning occurs on a flat rock or sandy substrate; the female broods the fertilized eggs in her mouth for 3–4 weeks until the fry are released.",
+"dimorphism": "Males are larger (up to 14 cm) and more intensely coloured; females (~10 cm) are plainer. Males often show stronger vertical barring."
   },
   {
     "id": "tiger-shovelnose",
@@ -7751,7 +7774,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "Nocturnal and reclusive; hides in caves during the day. Territorial with other Hypancistrus. Requires caves or PVC tubes for shelter and spawning. Appreciates stronger flow than most plecos.",
-    "dimorphism": "Males develop fine odontodes (bristles) around the head and pectoral fins; females are rounder when gravid."
+        "reproduction": "Cave spawner; the male claims a small cave and entices a female inside to spawn; the male guards and fans the large clutch until hatching, continuing to protect the wrigglers until they are free-swimming.",
+"dimorphism": "Males develop fine odontodes (bristles) around the head and pectoral fins; females are rounder when gravid."
   },
   {
     "id": "electric-catfish",
@@ -7933,7 +7957,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 15,
     "behavior": "Extremely aggressive and piscivorous; will attack and kill most tankmates. Males are particularly intolerant of conspecifics. Despite their aggression, umbee cichlids are intelligent and develop strong bonds with their keeper.",
-    "dimorphism": "Males grow larger and develop a more pronounced hump on the forehead with age; females are typically smaller and less intensely coloured."
+        "reproduction": "Large substrate spawner; pairs excavate a pit or clean a flat surface and deposit several hundred eggs; both parents defend the brood vigorously.",
+"dimorphism": "Males grow larger and develop a more pronounced hump on the forehead with age; females are typically smaller and less intensely coloured."
   },
   {
     "id": "black-belt-cichlid",
@@ -8152,7 +8177,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
     "behavior": "Nocturnal and crepuscular; hides in caves and under driftwood by day. May swim upside-down, typical of Synodontis. Peaceful toward most fish but will consume very small species or invertebrates.",
-    "dimorphism": "Females typically grow larger and are noticeably rounder when gravid; males are more slender."
+        "reproduction": "May use a cuckoo mouthbrooder strategy — releasing eggs during cichlid spawning so the cichlid female broods Synodontis fry alongside her own; details in captivity are poorly documented.",
+"dimorphism": "Females typically grow larger and are noticeably rounder when gravid; males are more slender."
   },
   {
     "id": "cuckoo-catfish",
@@ -8211,7 +8237,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "Grazes aufwuchs from rock and wood surfaces; needs extensive grazing area. Territorial toward other plecos and bottom-dwelling fish in smaller tanks. Requires high water oxygenation and moderate current.",
-    "dimorphism": "Males develop odontodes (bristle-like growths) along the snout and pectoral fins; females are plainer."
+        "reproduction": "Cave spawner; pairs spawn in a small cave; the male guards and fans the eggs until they hatch; requires soft, warm, well-oxygenated water to trigger spawning.",
+"dimorphism": "Males develop odontodes (bristle-like growths) along the snout and pectoral fins; females are plainer."
   },
   {
     "id": "leopard-frog-pleco",
@@ -8241,7 +8268,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "Cave-dwelling and territorial between males; a single male can be kept with females or other non-competing fish. Nocturnal but becomes active at dusk. Requires hiding spots.",
-    "dimorphism": "Males have a broader, flatter head and more vivid markings; females are rounder in the abdomen."
+        "reproduction": "Cave spawner; the male guards a small cave and spawns with one or more females inside; the male fans and protects the clutch until the fry are free-swimming.",
+"dimorphism": "Males have a broader, flatter head and more vivid markings; females are rounder in the abdomen."
   },
   {
     "id": "green-phantom-pleco",
@@ -8271,7 +8299,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
     "behavior": "Territorial toward other plecos but ignores mid-water fish. Prefers high-flow environments with rocky substrate. Nocturnal; more active after lights-out.",
-    "dimorphism": "Males develop inter-opercular odontodes (spiny bristles on the cheeks); females are generally plainer."
+        "reproduction": "Cave spawner; pairs spawn in a rocky crevice or cave tube; the male guards and fans the eggs; requires fast-flowing, highly oxygenated water to trigger breeding.",
+"dimorphism": "Males develop inter-opercular odontodes (spiny bristles on the cheeks); females are generally plainer."
   },
   {
     "id": "sunshine-pleco",
@@ -8300,7 +8329,8 @@
     "tankRegion": "bottom",
     "lifeExpectancyYears": 15,
     "behavior": "Territorial among males; best kept singly or as a single male with females in a very large tank. Requires strong water flow and high oxygen saturation. Grazes algae from rocks and accepts sinking carnivore pellets.",
-    "dimorphism": "Males are larger, develop odontodes on the cheeks and pectoral spines; females are less ornamented and broader in the abdomen."
+        "reproduction": "Cave spawner; pairs spawn inside a cave or hollow log; the male guards and fans the clutch; conditioning with high-protein foods and a temperature increase can trigger spawning.",
+"dimorphism": "Males are larger, develop odontodes on the cheeks and pectoral spines; females are less ornamented and broader in the abdomen."
   },
   {
     "id": "vampire-pleco",
@@ -8329,7 +8359,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Strongly territorial toward benthic species with similar coloration; ignores fish in higher water column. Primarily nocturnal; needs caves or PVC tubes to shelter in during the day.",
-    "dimorphism": "Males develop pronounced inter-opercular odontodes and are generally slimmer; females are broader in the abdomen when in breeding condition."
+        "reproduction": "Cave spawner; the male defends a cave and spawns with a female inside; eggs are large and relatively few; the male guards the clutch until fry are free-swimming.",
+"dimorphism": "Males develop pronounced inter-opercular odontodes and are generally slimmer; females are broader in the abdomen when in breeding condition."
   },
   {
     "id": "sailfin-pleco",
@@ -8360,7 +8391,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Mostly nocturnal but will graze during the day in established tanks. Peaceful with other species; territorial toward similarly-sized plecos. Gulps surface air if oxygen levels drop.",
-    "dimorphism": "Difficult to sex visually; males tend to be larger and develop a small papilla near the anal opening."
+        "reproduction": "Burrow spawner; the male excavates a long tunnel in a mudbank; eggs are deposited inside and guarded by the male; rarely bred in captivity outside of large ponds.",
+"dimorphism": "Difficult to sex visually; males tend to be larger and develop a small papilla near the anal opening."
   },
   {
     "id": "similis-cory",
@@ -8391,7 +8423,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Gregarious bottom-forager; shy when kept in small numbers, bold and active in groups of six or more. Peaceful with all other fish.",
-    "dimorphism": "Females are broader and rounder in the abdomen; males are slimmer."
+        "reproduction": "Egg-scatterer; the male embraces the female in the T-position and she carries 1–4 fertilized eggs cupped between her pelvic fins to a pre-cleaned surface; repeated over several sessions; no parental care after spawning.",
+"dimorphism": "Females are broader and rounder in the abdomen; males are slimmer."
   },
   {
     "id": "agassizii-cory",
@@ -8423,7 +8456,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Active bottom-forager that works sand with its sensitive barbels. Gregarious; displays bolder, more natural behaviour in groups. Peaceful with all tankmates.",
-    "dimorphism": "Females are broader across the belly, particularly when carrying eggs; males are slimmer and slightly smaller."
+        "reproduction": "Egg-scatterer; the male embraces the female in the T-position and she carries 1–4 fertilized eggs cupped between her pelvic fins to a pre-cleaned surface; repeated over several sessions; no parental care after spawning.",
+"dimorphism": "Females are broader across the belly, particularly when carrying eggs; males are slimmer and slightly smaller."
   },
   {
     "id": "elegans-cory",
@@ -10384,7 +10418,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "A peaceful pencilfish that shoals loosely rather than schooling tightly and is best kept in a group of ten or more.",
-    "dimorphism": "Males are slightly slimmer and noticeably more colourful than the fuller, plainer females."
+        "reproduction": "Egg-scatterer; pairs spawn among fine-leaved plants, depositing a few eggs at a time; no parental care; eggs are light-sensitive and hatch in 36–48 hours.",
+"dimorphism": "Males are slightly slimmer and noticeably more colourful than the fuller, plainer females."
   },
   {
     "id": "harrison-pencilfish",
@@ -10893,7 +10928,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "A small, shoaling Distichodus that grazes mainly on vegetation along with small bottom invertebrates; keep it as a group in a roomy, planted tank.",
-    "dimorphism": "Shows no obvious sexual dimorphism or colour difference between the sexes."
+        "reproduction": "Egg-scatterer; pairs spawn among fine-leaved plants or over the substrate; no parental care; not commonly bred in captivity.",
+"dimorphism": "Shows no obvious sexual dimorphism or colour difference between the sexes."
   },
   {
     "id": "african-darter-tetra",
@@ -11003,7 +11039,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "A large, active, open-water characin that lives in shoals and needs plenty of length to cruise; best kept as a group in a spacious tank.",
-    "dimorphism": "The sexes differ in the shape of the anal fin."
+        "reproduction": "Egg-scatterer; pairs spawn in open water or among plants; no parental care.",
+"dimorphism": "The sexes differ in the shape of the anal fin."
   },
   {
     "id": "spotted-metynnis",
@@ -11886,7 +11923,8 @@
     "tankRegion": "middle",
     "dimorphism": "Males develop extended dorsal fin rays and display more intense coloration; females are deeper-bodied.",
     "lifeExpectancyYears": 8,
-    "behavior": "An active, mid-water schooling barb that needs a group of eight or more and open swimming space; males form a hierarchy within the shoal while staying peaceful toward other fish."
+    "behavior": "An active, mid-water schooling barb that needs a group of eight or more and open swimming space; males form a hierarchy within the shoal while staying peaceful toward other fish.",
+    "reproduction": "Egg-scatterer; spawns over fine-leaved plants or the substrate; no parental care; not commonly bred in captivity."
   },
   {
     "id": "rohan-barb",
@@ -11913,7 +11951,8 @@
     "tankRegion": "middle",
     "lifeExpectancyYears": 8,
     "behavior": "A social, rather skittish and jumpy barb that needs a group of six or more (larger is better) in a covered tank; rival males chase one another, so it helps to keep more females than males.",
-    "dimorphism": "Breeding males show a red flush on the flanks, head tubercles and elongated, filamentous dorsal-fin rays and are more intensely coloured, while females are larger and more thickset; in some populations both sexes grow dorsal filaments."
+        "reproduction": "Egg-scatterer among fine-leaved plants; no parental care; not commonly bred in captivity.",
+"dimorphism": "Breeding males show a red flush on the flanks, head tubercles and elongated, filamentous dorsal-fin rays and are more intensely coloured, while females are larger and more thickset; in some populations both sexes grow dorsal filaments."
   },
   {
     "id": "clown-barb",
@@ -12164,7 +12203,8 @@
     "tankRegion": "middle",
     "dimorphism": "Males are iridescent silvery-blue with red snout and red tail lobes; females are duller with a dark pigmentation spot near the anus.",
     "lifeExpectancyYears": 3,
-    "behavior": "Peaceful toward other species but with lively male-to-male sparring, so it is best kept in a shoal of six or more skewed toward females to spread out the dominance disputes."
+    "behavior": "Peaceful toward other species but with lively male-to-male sparring, so it is best kept in a shoal of six or more skewed toward females to spread out the dominance disputes.",
+    "reproduction": "Egg-scatterer among fine-leaved plants or spawning mops, depositing a few eggs at a time; no parental care; not commonly bred in captivity."
   },
   {
     "id": "dwarf-rasbora",
@@ -13232,7 +13272,8 @@
     "tankRegion": "top",
     "lifeExpectancyYears": 8,
     "behavior": "A fast, active shoaling cyprinid of clear hill streams that is peaceful toward similar-sized fish; males compete vigorously for females and show their best colouration and nuptial tubercles in a group of six or more.",
-    "dimorphism": "Breeding males develop vivid orange colouration below the lateral line and nuptial tubercles on the snout; females are deeper-bodied and lack these markings."
+        "reproduction": "Egg-scatterer in fast-flowing, well-oxygenated water over gravel; no parental care; rarely bred in captivity.",
+"dimorphism": "Breeding males develop vivid orange colouration below the lateral line and nuptial tubercles on the snout; females are deeper-bodied and lack these markings."
   },
   {
     "id": "redtail-tinfoil-barb",
@@ -13926,7 +13967,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "A peaceful, gregarious bottom-dweller best kept in a group of at least six; more confident and active in conspecific company and sensitive to the warmer temperatures some other corys tolerate.",
-    "dimorphism": "Females are noticeably rounder and broader-bodied than males when viewed from above, especially when gravid."
+        "reproduction": "Egg-scatterer; the male embraces the female in the T-position and she carries 1–4 fertilized eggs cupped between her pelvic fins to a pre-cleaned surface; repeated over several sessions; no parental care after spawning.",
+"dimorphism": "Females are noticeably rounder and broader-bodied than males when viewed from above, especially when gravid."
   },
   {
     "id": "bluespotted-cory",
@@ -21549,7 +21591,8 @@
     "tankRegion": "bottom",
     "behavior": "Loosely gregarious sand-sifter that forms a dominance hierarchy; wilts quickly in hard or poorly maintained water.",
     "adultSizeMinCm": 9,
-    "dimorphism": "Unconfirmed, though males are said to grow larger than females and may develop slightly more-extended fins."
+        "reproduction": "Substrate spawner; pairs deposit eggs on a cleaned flat surface; both parents share guarding duties.",
+"dimorphism": "Unconfirmed, though males are said to grow larger than females and may develop slightly more-extended fins."
   },
   {
     "id": "threadfin-acara",
@@ -21656,7 +21699,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Territorial and increasingly pugnacious with age; sifts mouthfuls of fine substrate while feeding.",
-    "dimorphism": "Males grow larger and develop more extended fins and a nuchal hump with age."
+        "reproduction": "Open substrate spawner; pairs clean a flat rock or other surface and deposit eggs in neat rows; both parents guard eggs and wrigglers.",
+"dimorphism": "Males grow larger and develop more extended fins and a nuchal hump with age."
   },
   {
     "id": "coeruleopunctatus-acara",
@@ -22035,7 +22079,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Spends its time among caves and leaf litter; mild for a pike but territorial toward its own kind without ample hiding places.",
-    "dimorphism": "Females flush red in the belly when in breeding condition; males grow a little larger."
+        "reproduction": "Cave spawner; pairs select a sheltered crevice or cave tube and deposit eggs that both parents guard closely.",
+"dimorphism": "Females flush red in the belly when in breeding condition; males grow a little larger."
   },
   {
     "id": "dwarf-pike-cichlid",
@@ -22248,7 +22293,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Harem-forming cave spawner; the male defends the colony while females guard individual broods.",
-    "dimorphism": "Males larger with red-trimmed fins and stronger color; females smaller and plainer outside breeding."
+        "reproduction": "Cave spawner; the male defends a harem territory containing several caves; each female spawns inside her own cave, guards and fans the eggs alone, and raises the fry without male involvement.",
+"dimorphism": "Males larger with red-trimmed fins and stronger color; females smaller and plainer outside breeding."
   },
   {
     "id": "inka-apisto",
@@ -22326,7 +22372,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Shy and harem-forming; will only thrive and spawn in soft, acidic, immaculate water.",
-    "dimorphism": "Males are larger with extended lyre tails and dorsal filaments; females stay small and plain."
+        "reproduction": "Cave spawner; the male maintains a harem territory with several caves; females spawn inside their caves and raise the fry independently.",
+"dimorphism": "Males are larger with extended lyre tails and dorsal filaments; females stay small and plain."
   },
   {
     "id": "sunset-apisto",
@@ -22351,7 +22398,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Can be quarrelsome and choosy about mates; shy without cover and dither fish to lead it out.",
-    "dimorphism": "Males are larger and intensely red-orange; females are smaller and yellow, blackening when guarding eggs."
+        "reproduction": "Cave spawner; the male defends a harem territory; females spawn inside caves and raise the fry independently, rebuffing the male during brooding.",
+"dimorphism": "Males are larger and intensely red-orange; females are smaller and yellow, blackening when guarding eggs."
   },
   {
     "id": "barlow-apisto",
@@ -22403,7 +22451,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Peaceful for a cichlid; the female becomes a fierce fry-guard, turning checkered and driving off intruders.",
-    "dimorphism": "Males are much larger with a gold head and patterned body; females are small, plain, and checkered when brooding."
+        "reproduction": "Cave spawner; pairs spawn inside a small cave or crevice; the female guards the eggs and raises the fry while the male defends the territory.",
+"dimorphism": "Males are much larger with a gold head and patterned body; females are small, plain, and checkered when brooding."
   },
   {
     "id": "zebra-acara",
@@ -22429,7 +22478,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Pair aggression runs both ways, so a large footprint with sightline breaks is needed even for a single pair; shy in bright, open tanks.",
-    "dimorphism": "Males grow larger with stronger barring and a brighter face; females are smaller."
+        "reproduction": "Cave spawner; pairs spawn in a sheltered crevice and both parents guard the brood.",
+"dimorphism": "Males grow larger with stronger barring and a brighter face; females are smaller."
   },
   {
     "id": "spadetail-checkerboard",
@@ -22454,7 +22504,8 @@
     "waterType": "freshwater",
     "tankRegion": "middle",
     "behavior": "Gentle and slightly timid; thrives only in very soft, acidic water and dislikes brisk tankmates.",
-    "dimorphism": "Males have the spade-shaped tail and blue head sheen; females are plainer and similar in size or slightly larger."
+        "reproduction": "Cave or leaf spawner; the female deposits eggs on the underside of a broad leaf or in a cave and raises the fry largely on her own.",
+"dimorphism": "Males have the spade-shaped tail and blue head sheen; females are plainer and similar in size or slightly larger."
   },
   {
     "id": "dragonfish-cichlid",
@@ -22480,7 +22531,8 @@
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "behavior": "Males are intensely territorial with each other but the fish is otherwise shy; needs dense planting and hiding spots.",
-    "dimorphism": "Males are larger with elongated, colorful spade tails; females stay small and yellowish."
+        "reproduction": "Cave spawner; the female deposits eggs inside a small cave and guards the fry alone; the male defends the outer territory.",
+"dimorphism": "Males are larger with elongated, colorful spade tails; females stay small and yellowish."
   },
   {
     "id": "biotoecus-cichlid",
@@ -24094,7 +24146,8 @@
     "lifeExpectancyYears": 4,
     "lifeExpectancyMaxYears": 6,
     "behavior": "Inquisitive and intelligent; will investigate anything new in the tank. Males are territorial and may bite fins of slow-moving tankmates.",
-    "dimorphism": "Males are larger with a distinctive red tail fin; females are smaller and mottled brown without the red tail."
+        "reproduction": "Egg-scatterer; pairs spawn among fine-leaved plants, depositing eggs individually; no parental care; eggs hatch in 4–6 days.",
+"dimorphism": "Males are larger with a distinctive red tail fin; females are smaller and mottled brown without the red tail."
   },
   {
     "id": "indian-glassfish",
@@ -24181,7 +24234,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Active, social fish that recognize their owners and respond to feeding times. Common and comet varieties need substantial swimming space; fancy varieties are slower and prefer calmer water.",
-    "dimorphism": "Males develop white tubercles (spawning spots) on the gill covers and pectoral fins during breeding season; females appear rounder when gravid."
+        "reproduction": "Egg-scatterer; breeding is triggered by warming water in spring; males chase females vigorously over several hours; adhesive eggs are scattered over plants or substrate; no parental care; adults will eat their own eggs.",
+"dimorphism": "Males develop white tubercles (spawning spots) on the gill covers and pectoral fins during breeding season; females appear rounder when gravid."
   },
   {
     "id": "chinese-hifin-shark",
@@ -24209,7 +24263,8 @@
     "lifeExpectancyYears": 25,
     "lifeExpectancyMaxYears": 35,
     "behavior": "Docile and non-territorial even as adults. In public aquariums they are often kept in large groups. Juveniles school together; adults become more solitary.",
-    "dimorphism": "Females grow larger than males; males have more vivid banding as juveniles."
+        "reproduction": "Spawns seasonally in fast-flowing rivers; not bred in home aquaria; commercial stock is wild-caught or produced in large outdoor facilities.",
+"dimorphism": "Females grow larger than males; males have more vivid banding as juveniles."
   },
   {
     "id": "madagascar-cichlid",
@@ -24382,7 +24437,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Solitary ambush predator; highly intolerant of conspecifics, which often fight to the death. Active but stealthy; patrols the middle column.",
-    "dimorphism": "No clear external dimorphism; females may be somewhat plumper when gravid."
+        "reproduction": "Pairs spawn among aquatic vegetation; the male may guard the floating egg mass briefly; rarely bred in captivity.",
+"dimorphism": "No clear external dimorphism; females may be somewhat plumper when gravid."
   },
   {
     "id": "jeju-wolf-fish",
@@ -24410,7 +24466,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Solitary and highly territorial; consumes any fish it can fit in its mouth and will fight conspecifics to the death. A facultative air-breather; makes regular trips to the surface.",
-    "dimorphism": "No clear external dimorphism; females are somewhat plumper when gravid."
+        "reproduction": "Builds a bubble nest or constructs a floating plant nest near the surface; the male guards the nest and defends the eggs until they hatch.",
+"dimorphism": "No clear external dimorphism; females are somewhat plumper when gravid."
   },
   {
     "id": "worm-jawed-mormyrid",
@@ -24437,7 +24494,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Weakly electric; communicates and navigates by generating electric fields. Nocturnal and secretive, spending the day in hiding. Intolerant of other mormyrids.",
-    "dimorphism": "Sexes are externally similar; males may have slightly longer caudal peduncle."
+        "reproduction": "Reproductive details in captivity poorly documented; presumed to scatter eggs with no parental care; not commonly bred.",
+"dimorphism": "Sexes are externally similar; males may have slightly longer caudal peduncle."
   },
   {
     "id": "aba-aba-knifefish",
@@ -24968,7 +25026,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Extremely aggressive toward conspecifics; tolerates fish too large to swallow. Obligate air breather â€” keep the tank tightly covered.",
-    "dimorphism": "Males and females are similar; females may be slightly fuller-bodied."
+        "reproduction": "Builds a bubble nest at the water surface among floating plants; both parents may guard the nest and fry.",
+"dimorphism": "Males and females are similar; females may be slightly fuller-bodied."
   },
   {
     "id": "small-snakehead",
@@ -25027,7 +25086,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Extremely aggressive toward conspecifics and other snakeheads. Generally ignores fish it cannot swallow. Obligate air breather â€” requires a tight-fitting lid.",
-    "dimorphism": "Sexes appear similar; females may be fuller-bodied."
+        "reproduction": "Presumed surface spawner or mouthbrooder; reproductive details in captivity poorly documented; not commonly bred.",
+"dimorphism": "Sexes appear similar; females may be fuller-bodied."
   },
   {
     "id": "eyespot-snakehead",
@@ -25056,7 +25116,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Sociable with conspecifics when young; increasingly territorial as adults. Predatory toward fish small enough to swallow.",
-    "dimorphism": "Sexes are similar in appearance."
+        "reproduction": "Pairs spawn at the water surface among floating plants; eggs float and are guarded by both parents until they hatch.",
+"dimorphism": "Sexes are similar in appearance."
   },
   {
     "id": "blotched-snakehead",
@@ -25085,7 +25146,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Relatively calm juveniles; adults form pairs and defend large territories. Obligate air breather.",
-    "dimorphism": "Sexes are similar; females fuller-bodied when gravid."
+        "reproduction": "Open-water surface spawner; pairs spawn at the water surface and the eggs float; both parents may guard the area until hatching.",
+"dimorphism": "Sexes are similar; females fuller-bodied when gravid."
   },
   {
     "id": "forest-snakehead",
@@ -25144,7 +25206,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Nocturnal and reclusive; spends most of the day buried in sand or hiding in cover. Peaceful with tankmates too large to be considered prey.",
-    "dimorphism": "Females are slightly stockier when gravid; otherwise sexes appear similar."
+        "reproduction": "Egg-scatterer; pairs spawn near the water surface or among floating vegetation; eggs float briefly and then sink; no parental care.",
+"dimorphism": "Females are slightly stockier when gravid; otherwise sexes appear similar."
   },
   {
     "id": "zebra-spiny-eel",
@@ -25200,7 +25263,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Solitary and highly territorial; attacks most tankmates. Intelligent and interactive with its keeper.",
-    "dimorphism": "Females may be slightly rounder than males."
+        "reproduction": "Egg-scatterer among plants or over substrate; no parental care; rarely bred in captivity.",
+"dimorphism": "Females may be slightly rounder than males."
   },
   {
     "id": "arrowhead-puffer",
@@ -25227,7 +25291,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive fin nipper; cannot be trusted in community tanks. Likes to root around and explore the aquascape.",
-    "dimorphism": "Females may be slightly rounder-bodied than males."
+        "reproduction": "Egg-scatterer; pairs spawn over substrate or among plants; no parental care; rarely bred in captivity.",
+"dimorphism": "Females may be slightly rounder-bodied than males."
   },
   {
     "id": "golden-puffer",
@@ -25254,7 +25319,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Highly aggressive fin nipper; unsuitable for community tanks. Active and curious by day.",
-    "dimorphism": "Females tend to be rounder-bodied than males."
+        "reproduction": "Egg-scatterer; pairs spawn among plants; no parental care; rarely bred in captivity.",
+"dimorphism": "Females tend to be rounder-bodied than males."
   },
   {
     "id": "turgidus-puffer",
@@ -25282,7 +25348,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Solitary and territorial. Extremely aggressive toward other fish; must be kept alone. Crepuscular activity pattern.",
-    "dimorphism": "Females typically rounder-bellied than males."
+        "reproduction": "Egg-scatterer among plants or over substrate; no parental care; rarely bred in captivity.",
+"dimorphism": "Females typically rounder-bellied than males."
   },
   {
     "id": "cochin-puffer",
@@ -25311,7 +25378,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Highly aggressive; intolerant of all tankmates. Must be kept as a single specimen in a species-only aquarium.",
-    "dimorphism": "Females are rounder-bodied; males may show darker colouration when breeding."
+        "reproduction": "Egg-scatterer; pairs spawn over substrate in flowing water; no parental care; rarely bred in captivity.",
+"dimorphism": "Females are rounder-bodied; males may show darker colouration when breeding."
   },
   {
     "id": "mokele-bichir",
@@ -25338,7 +25406,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 25,
     "behavior": "Nocturnal bottom-dweller. Predatory toward small fish; generally tolerant of robust similarly-sized tankmates. Must have surface air access.",
-    "dimorphism": "Males have broader, thicker anal fins used in courtship; females are generally more robust-bodied."
+        "reproduction": "Males chase and mount females; fertilized eggs are scattered individually over vegetation or substrate; eggs are adhesive and hatch in 3–4 days; no parental care.",
+"dimorphism": "Males have broader, thicker anal fins used in courtship; females are generally more robust-bodied."
   },
   {
     "id": "gilled-lungfish",
@@ -25366,7 +25435,8 @@
     "lifeExpectancyYears": 20,
     "lifeExpectancyMaxYears": 25,
     "behavior": "Solitary and can be aggressive toward tankmates. Must surface regularly to breathe air. Tolerates a wide range of water parameters in the wild.",
-    "dimorphism": "No reliable external dimorphism; sexing requires internal examination."
+        "reproduction": "Males excavate a burrow in the substrate and guard the eggs; males develop gill-like vascular appendages on the pelvic fins to oxygenate the nest during incubation.",
+"dimorphism": "No reliable external dimorphism; sexing requires internal examination."
   },
   {
     "id": "striped-redeye-puffer",
@@ -25393,7 +25463,8 @@
     "lifeExpectancyYears": 4,
     "lifeExpectancyMaxYears": 6,
     "behavior": "Aggressive and territorial. Best kept alone or in a well-planted species tank. Males are particularly territorial toward each other.",
-    "dimorphism": "Males develop vivid red eyes and more intense striping; females are plainer with duller colouration.",
+        "reproduction": "Egg-scatterer; pairs spawn among fine plants; eggs are deposited individually; no parental care.",
+"dimorphism": "Males develop vivid red eyes and more intense striping; females are plainer with duller colouration.",
     "adultSizeMinCm": 4
   },
   {
@@ -25423,7 +25494,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive fin-nipper; best kept as a solitary specimen. Enjoys digging in sandy substrate. Most active during daylight hours.",
-    "dimorphism": "Females tend to be rounder-bellied than males."
+        "reproduction": "Egg-scatterer among plants or over substrate; no parental care; rarely bred in captivity.",
+"dimorphism": "Females tend to be rounder-bellied than males."
   },
   {
     "id": "black-diamond-stingray",
@@ -25509,7 +25581,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Generally peaceful toward suitable tankmates but predatory toward small fish and invertebrates. Active on the substrate; needs ample unobstructed floor space.",
-    "dimorphism": "Males have claspers near pelvic fins; females are typically broader-bodied."
+        "reproduction": "Ovoviviparous; females carry developing pups internally and give birth to 2–6 live young; gestation lasts several months; not bred regularly in home aquaria.",
+"dimorphism": "Males have claspers near pelvic fins; females are typically broader-bodied."
   },
   {
     "id": "porcupine-stingray",
@@ -25537,7 +25610,8 @@
     "lifeExpectancyYears": 12,
     "lifeExpectancyMaxYears": 18,
     "behavior": "Generally peaceful toward robust, similarly-sized tankmates but predatory toward small fish. Spends most time resting on the substrate. Venomous tail spine is a hazard during maintenance.",
-    "dimorphism": "Males have claspers visible near the pelvic fins; females tend to be broader-bodied."
+        "reproduction": "Ovoviviparous; females carry developing pups internally and give birth to 2–6 live young; not bred regularly in home aquaria.",
+"dimorphism": "Males have claspers visible near the pelvic fins; females tend to be broader-bodied."
   },
   {
     "id": "pearl-stingray",
@@ -25565,7 +25639,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Generally docile toward appropriately-sized tankmates but predatory toward small fish. Active on the substrate, requiring ample unobstructed floor space. Venomous tail spine demands cautious handling.",
-    "dimorphism": "Males have claspers near the pelvic fins; females are typically larger-bodied."
+        "reproduction": "Ovoviviparous; females give birth to live pups after an extended internal gestation; not bred regularly in home aquaria.",
+"dimorphism": "Males have claspers near the pelvic fins; females are typically larger-bodied."
   },
   {
     "id": "raspy-stingray",
@@ -25592,7 +25667,8 @@
     "lifeExpectancyYears": 12,
     "lifeExpectancyMaxYears": 18,
     "behavior": "Generally calm toward suitably-sized companions but predatory toward small fish. Sensitive to nitrite above 0.025 ppm; deteriorating water quality causes rapid loss of appetite.",
-    "dimorphism": "Males have claspers near the pelvic fins; females tend to be broader across the disc."
+        "reproduction": "Ovoviviparous; the female carries developing pups internally and gives birth to live young; not bred regularly in home aquaria.",
+"dimorphism": "Males have claspers near the pelvic fins; females tend to be broader across the disc."
   },
   {
     "id": "southern-saratoga",
@@ -25621,7 +25697,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Highly territorial and predatory. Must be kept alone; will attack and consume tankmates. A strong jumper â€” lid must be weighted and sealed.",
-    "dimorphism": "Females tend to be slightly deeper-bodied; males may show more vivid colouration during spawning season."
+        "reproduction": "Paternal mouthbrooder; the male carries large, yolk-rich eggs and wrigglers in his mouth for several weeks until the young are large enough to be released.",
+"dimorphism": "Females tend to be slightly deeper-bodied; males may show more vivid colouration during spawning season."
   },
   {
     "id": "dwarf-elephantnose",
@@ -25648,7 +25725,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Generally peaceful toward dissimilar fish but aggressive toward other mormyrids. Nocturnal. Uses weak electric organ discharges for navigation and communication.",
-    "dimorphism": "Males develop a notch in the anal fin during breeding season; females are typically plumper when gravid."
+        "reproduction": "Males construct a nest from plant material and guard it; the female deposits eggs that the male fertilizes and guards; known to spawn in captivity in heavily planted tanks.",
+"dimorphism": "Males develop a notch in the anal fin during breeding season; females are typically plumper when gravid."
   },
   {
     "id": "sand-knifefish",
@@ -25675,7 +25753,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Peaceful toward similarly-sized fish; can be kept in small groups. Nocturnal; uses weak electric organ discharges for navigation. Digs in sandy substrate.",
-    "dimorphism": "No reliable external dimorphism reported in aquarium literature."
+        "reproduction": "Reproductive details in captivity poorly documented; presumed egg-scatterer; rarely bred.",
+"dimorphism": "No reliable external dimorphism reported in aquarium literature."
   },
   {
     "id": "elephant-trunk-mormyrid",
@@ -25703,7 +25782,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Peaceful toward dissimilar fish but aggressive toward other mormyrids. Nocturnal. Uses unique electric organ discharges for individual recognition and communication.",
-    "dimorphism": "No reliable external dimorphism in aquarium literature."
+        "reproduction": "Reproductive details in captivity poorly documented; presumed egg-scatterer with no parental care; not commonly bred.",
+"dimorphism": "No reliable external dimorphism in aquarium literature."
   },
   {
     "id": "marcusenius",
@@ -25731,7 +25811,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Peaceful toward non-mormyrid tankmates but aggressive toward other mormyrids and electric fish. Nocturnal; most active after lights out. Uses weak electric organ discharges for navigation.",
-    "dimorphism": "No reliable external dimorphism in aquarium literature."
+        "reproduction": "Egg-scatterer or substrate spawner; reproductive details in captivity poorly documented; not commonly bred.",
+"dimorphism": "No reliable external dimorphism in aquarium literature."
   },
   {
     "id": "common-wolf-fish",
@@ -25760,7 +25841,8 @@
     "lifeExpectancyYears": 12,
     "lifeExpectancyMaxYears": 18,
     "behavior": "Highly aggressive and predatory; must be kept alone. Nocturnal ambush predator â€” relatively still during daylight. Strong jumper; secure all tank openings.",
-    "dimorphism": "No reliable external dimorphism; females may be slightly bulkier when gravid."
+        "reproduction": "Pairs spawn in a shallow nest among aquatic vegetation; the male guards the egg mass and protects the newly hatched fry for several days.",
+"dimorphism": "No reliable external dimorphism; females may be slightly bulkier when gravid."
   },
   {
     "id": "schomburgk-leaf-fish",
@@ -25787,7 +25869,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Slow-moving ambush predator. Floats motionless imitating dead leaves; strikes explosively at prey. Generally peaceful toward fish too large to consume.",
-    "dimorphism": "Males display darker colouration during breeding; females are more uniformly coloured and become gravid."
+        "reproduction": "Egg-depositor; the male guards eggs attached to the underside of a broad leaf or flat surface and fans them until hatching; fry are protected briefly by the male.",
+"dimorphism": "Males display darker colouration during breeding; females are more uniformly coloured and become gravid."
   },
   {
     "id": "gangetic-leaffish",
@@ -25814,7 +25897,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Predatory toward smaller fish; generally compatible with similarly-sized species. More active and bold than most leaffish. Will consume anything that fits in its mouth.",
-    "dimorphism": "Males develop more intense colouration and may be slightly slimmer; females become noticeably rounder when gravid."
+        "reproduction": "Egg-depositor; pairs spawn on a flat surface or among plants; the male guards the deposited eggs until they hatch.",
+"dimorphism": "Males develop more intense colouration and may be slightly slimmer; females become noticeably rounder when gravid."
   },
   {
     "id": "malayan-leaffish",
@@ -25842,7 +25926,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Semi-aggressive; predatory toward small fish but generally peaceful toward similarly-sized species. Can be kept in groups if given ample space and hiding spots.",
-    "dimorphism": "Males are typically more colourful and develop more intense banding; females are plumper when gravid."
+        "reproduction": "Substrate or leaf spawner; eggs are deposited on a cleaned leaf or flat surface; one or both parents may guard the clutch.",
+"dimorphism": "Males are typically more colourful and develop more intense banding; females are plumper when gravid."
   },
   {
     "id": "giant-wolf-fish",
@@ -25871,7 +25956,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 25,
     "behavior": "Extreme apex predator; must be kept alone. Largely sedentary â€” spends most time motionless near the bottom. Strikes prey explosively. A secured lid is essential.",
-    "dimorphism": "No reliable external dimorphism; females may be slightly bulkier when gravid."
+        "reproduction": "Pairs spawn over or among aquatic vegetation; the male may guard the eggs briefly; breeding in captivity is rarely documented.",
+"dimorphism": "No reliable external dimorphism; females may be slightly bulkier when gravid."
   },
   {
     "id": "humphead-glassfish",
@@ -25927,7 +26013,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Reclusive and territorial toward conspecifics; males will fight. Peaceful toward dissimilar fish but cannot compete with active feeders. Hides frequently in caves and dense plants.",
-    "dimorphism": "Males are brilliantly coloured in crimson and iridescent blue-green; females are drab and brownish."
+        "reproduction": "Cave spawner; the male defends a small crevice or cave and attracts a female to spawn inside; the male guards the eggs and fry alone.",
+"dimorphism": "Males are brilliantly coloured in crimson and iridescent blue-green; females are drab and brownish."
   },
   {
     "id": "koi",
@@ -25956,7 +26043,8 @@
     "lifeExpectancyYears": 20,
     "lifeExpectancyMaxYears": 35,
     "behavior": "Peaceful omnivore; thrives in groups. Social and will interact with keepers at feeding time. Unsuitable for aquaria as adults â€” requires a large pond.",
-    "dimorphism": "Mature females are noticeably rounder in the abdomen; males may develop white tubercles on the gill covers (pectoral fins area) during breeding season."
+        "reproduction": "Egg-scatterer; breeding triggered by warming water in spring; males pursue females vigorously for hours; thousands of adhesive eggs are scattered over aquatic plants; no parental care.",
+"dimorphism": "Mature females are noticeably rounder in the abdomen; males may develop white tubercles on the gill covers (pectoral fins area) during breeding season."
   },
   {
     "id": "crucian-carp",
@@ -25985,7 +26073,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Peaceful and sociable; best kept in groups. Cold-water species â€” unsuitable for tropical tanks. Forages along the bottom and mid-water.",
-    "dimorphism": "Females are typically deeper-bodied; males may develop breeding tubercles on the head during spawning season."
+        "reproduction": "Egg-scatterer; spawning occurs in warm, shallow, weedy areas in late spring; adhesive eggs are attached to submerged plants; no parental care; all-female populations can reproduce gynogenetically.",
+"dimorphism": "Females are typically deeper-bodied; males may develop breeding tubercles on the head during spawning season."
   },
   {
     "id": "pumpkinseed-sunfish",
@@ -26042,7 +26131,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 11,
     "behavior": "Semi-aggressive, especially during breeding. Territorial toward conspecifics but generally manageable with proper space. Forages actively in mid-water and near the bottom.",
-    "dimorphism": "Males develop more vivid colouration during breeding and have a distinctive dark blue-black ear flap; females are more olive-toned."
+        "reproduction": "Males excavate a nest depression in sandy substrate and guard it vigorously; females deposit eggs in the nest; the male fans and guards the eggs until hatching and continues to protect the fry.",
+"dimorphism": "Males develop more vivid colouration during breeding and have a distinctive dark blue-black ear flap; females are more olive-toned."
   },
   {
     "id": "blood-parrot-cichlid",
@@ -26068,7 +26158,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Semi-aggressive; less territorial than typical large cichlids. Social and interactive with keepers. Can be kept with similarly-sized peaceful to semi-aggressive fish.",
-    "dimorphism": "Males and females are difficult to distinguish visually; females are typically slightly rounder in the abdomen when gravid."
+        "reproduction": "Males are often sterile due to hybridization; females that pair with a fertile male (such as a convict cichlid) spawn on a flat surface and guard eggs and fry vigorously, though many eggs may be infertile.",
+"dimorphism": "Males and females are difficult to distinguish visually; females are typically slightly rounder in the abdomen when gravid."
   },
   {
     "id": "golden-orfe",
@@ -26097,7 +26188,8 @@
     "lifeExpectancyYears": 15,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Active, fast-swimming surface shoaler; keep in groups of three or more. Can prey on very small fish. Highly sensitive to low oxygen â€” needs a large, well-aerated pond.",
-    "dimorphism": "Males are slimmer and develop breeding tubercles on the head; females are deeper-bodied, especially when gravid."
+        "reproduction": "Egg-scatterer; spawning occurs in spring in shallow, weedy water; adhesive eggs are scattered over plants; no parental care.",
+"dimorphism": "Males are slimmer and develop breeding tubercles on the head; females are deeper-bodied, especially when gravid."
   },
   {
     "id": "rosy-red-minnow",
@@ -26125,7 +26217,8 @@
     "lifeExpectancyYears": 2,
     "lifeExpectancyMaxYears": 4,
     "behavior": "Peaceful, active shoaler; keep in groups of six or more. Extremely hardy and adaptable. Males become territorial around nest sites during breeding and guard the eggs.",
-    "dimorphism": "Breeding males develop a swollen, dark head with white breeding tubercles and a fleshy nape pad; females are smaller and plainer."
+        "reproduction": "Males excavate a nest beneath a flat stone or other surface and guard it; females deposit adhesive eggs on the underside; the male fans and guards the clutch until hatching.",
+"dimorphism": "Breeding males develop a swollen, dark head with white breeding tubercles and a fleshy nape pad; females are smaller and plainer."
   },
   {
     "id": "rosy-bitterling",
@@ -26211,7 +26304,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful, active shoaler; keep in groups of six or more for best colour and behaviour. Prefers cool, well-oxygenated water with gentle current.",
-    "dimorphism": "Breeding males are intensely coloured with iridescent pink-blue bodies and red-tipped fins; females are more silvery and subdued."
+        "reproduction": "Egg-scatterer; spawns over fine gravel substrate in flowing water; no parental care.",
+"dimorphism": "Breeding males are intensely coloured with iridescent pink-blue bodies and red-tipped fins; females are more silvery and subdued."
   },
   {
     "id": "red-shiner",
@@ -26269,7 +26363,8 @@
     "lifeExpectancyYears": 4,
     "lifeExpectancyMaxYears": 6,
     "behavior": "Highly social shoaler; keep in groups of six or more. Demands cool, very well-oxygenated water with strong current. Stressed if kept in small numbers or warm water.",
-    "dimorphism": "Breeding males develop a reddish belly, darker flanks, and white breeding tubercles; females are plainer and rounder when gravid."
+        "reproduction": "Egg-scatterer; spawns in gravel riffles in flowing water during spring; adhesive eggs fall between pebbles; no parental care.",
+"dimorphism": "Breeding males develop a reddish belly, darker flanks, and white breeding tubercles; females are plainer and rounder when gravid."
   },
   {
     "id": "gudgeon",
@@ -26298,7 +26393,8 @@
     "lifeExpectancyYears": 5,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Peaceful, sociable bottom-dweller; keep in groups of six or more. Forages constantly over sand and gravel. Prefers cool, well-oxygenated water.",
-    "dimorphism": "Sexes are very similar; breeding males develop white tubercles on the head and pectoral fins, and females are rounder when gravid."
+        "reproduction": "Egg-depositor; spawns over gravel substrate in flowing water; adhesive eggs are attached to the undersides of stones; no parental care.",
+"dimorphism": "Sexes are very similar; breeding males develop white tubercles on the head and pectoral fins, and females are rounder when gravid."
   },
   {
     "id": "banded-sunfish",
@@ -26356,7 +26452,8 @@
     "lifeExpectancyYears": 4,
     "lifeExpectancyMaxYears": 6,
     "behavior": "Peaceful and timid; prefers heavily planted tanks with shade and cover. Best kept in small groups with calm tankmates. Sensitive to poor water quality.",
-    "dimorphism": "Breeding males show more intense iridescent blue spotting; females are plainer and become rounder when gravid."
+        "reproduction": "Males prepare a nest depression among plants or in a small pit; females deposit eggs that the male guards and fans until hatching.",
+"dimorphism": "Breeding males show more intense iridescent blue spotting; females are plainer and become rounder when gravid."
   },
   {
     "id": "blackbanded-sunfish",
@@ -26384,7 +26481,8 @@
     "lifeExpectancyYears": 4,
     "lifeExpectancyMaxYears": 6,
     "behavior": "Peaceful and sociable; keep in groups of five or more. Becomes territorial during spawning. Coldwater species â€” needs cooling in summer. Often refuses dried foods.",
-    "dimorphism": "Breeding males are more intensely coloured with brighter fin markings; females are plainer and become rounder when gravid."
+        "reproduction": "Males prepare a nest among aquatic plants; females deposit eggs that the male guards until hatching.",
+"dimorphism": "Breeding males are more intensely coloured with brighter fin markings; females are plainer and become rounder when gravid."
   },
   {
     "id": "everglades-pygmy-sunfish",
@@ -26412,7 +26510,8 @@
     "lifeExpectancyYears": 2,
     "lifeExpectancyMaxYears": 3,
     "behavior": "Peaceful but territorial in a micro sense; males defend small display areas. Shy and best kept in a heavily planted species tank. Strongly prefers live and frozen foods.",
-    "dimorphism": "Courting males turn near-black with iridescent blue fin spangling; females remain mottled brown and are plumper."
+        "reproduction": "Egg-scatterer among fine-leaved plants; the male displays to the female; eggs are deposited individually and hatch in 2–3 days; no parental care.",
+"dimorphism": "Courting males turn near-black with iridescent blue fin spangling; females remain mottled brown and are plumper."
   },
   {
     "id": "okefenokee-pygmy-sunfish",
@@ -26440,7 +26539,8 @@
     "lifeExpectancyYears": 2,
     "lifeExpectancyMaxYears": 3,
     "behavior": "Aggressive and territorial despite its tiny size; best kept species-only. Males display vividly during breeding. Requires live foods and dense planting.",
-    "dimorphism": "Courting males turn dark with brilliant iridescent blue markings; females remain mottled brown and plainer."
+        "reproduction": "Egg-scatterer among fine-leaved plants; no parental care; eggs hatch in 2–3 days.",
+"dimorphism": "Courting males turn dark with brilliant iridescent blue markings; females remain mottled brown and plainer."
   },
   {
     "id": "rainbow-darter",
@@ -26498,7 +26598,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 4,
     "behavior": "Generally peaceful but males are aggressive toward each other during breeding. Bottom-dwelling; rests among rocks. Requires cold, oxygenated, flowing water and live foods.",
-    "dimorphism": "Breeding males show vivid blue-green bars and an orange throat and belly; females are mottled brown and much plainer."
+        "reproduction": "Egg-depositor; females deposit adhesive eggs on the underside of flat stones in flowing water; no parental care after spawning.",
+"dimorphism": "Breeding males show vivid blue-green bars and an orange throat and belly; females are mottled brown and much plainer."
   },
   {
     "id": "fantail-darter",
@@ -26526,7 +26627,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 4,
     "behavior": "Bottom-dwelling and territorial, especially males guarding eggs. Requires cool, fast-flowing, well-oxygenated water. Best fed live and frozen foods.",
-    "dimorphism": "Breeding males develop knob-tipped dorsal spines used to mimic eggs at the nest and are darker; females are plainer with a paler belly."
+        "reproduction": "Egg-depositor; the female deposits adhesive eggs on the underside of flat stones; the male guards the eggs and fans them until hatching.",
+"dimorphism": "Breeding males develop knob-tipped dorsal spines used to mimic eggs at the nest and are darker; females are plainer with a paler belly."
   },
   {
     "id": "golden-topminnow",
@@ -26554,7 +26656,8 @@
     "lifeExpectancyYears": 2,
     "lifeExpectancyMaxYears": 4,
     "behavior": "Peaceful surface-dweller; keep in small groups. Hardy and adaptable. A capable jumper â€” keep the tank well covered.",
-    "dimorphism": "Males are more vividly coloured with red speckling and brighter gold flecking; females are plainer and rounder-bodied."
+        "reproduction": "Egg-scatterer among fine-leaved plants; no parental care; eggs hatch in 7–10 days.",
+"dimorphism": "Males are more vividly coloured with red speckling and brighter gold flecking; females are plainer and rounder-bodied."
   },
   {
     "id": "bluefin-killifish",
@@ -26582,7 +26685,8 @@
     "lifeExpectancyYears": 2,
     "lifeExpectancyMaxYears": 3,
     "behavior": "Peaceful and somewhat skittish; more confident in groups and with dither fish. Prefers heavily planted tanks. Sensitive to sudden changes in water chemistry.",
-    "dimorphism": "Males display vivid blue, red, and black dorsal and anal fins; females have clear or pale fins and are plainer overall."
+        "reproduction": "Egg-scatterer among fine-leaved plants or spawning mops; pairs deposit a few eggs at a time over several days; no parental care; eggs hatch in 7–10 days.",
+"dimorphism": "Males display vivid blue, red, and black dorsal and anal fins; females have clear or pale fins and are plainer overall."
   },
   {
     "id": "central-mudminnow",
@@ -26609,7 +26713,8 @@
     "lifeExpectancyYears": 6,
     "lifeExpectancyMaxYears": 9,
     "behavior": "An ambush predator that lurks in plant thickets; will eat fish small enough to swallow. Tough and not easily bullied, but generally peaceful outside spawning. Tolerates low oxygen and acidic water.",
-    "dimorphism": "Sexes are similar; females tend to be larger and rounder, while breeding males may show a greenish sheen on the fins."
+        "reproduction": "Egg-scatterer; pairs spawn among dense vegetation in early spring; the female deposits small adhesive eggs on plant stems; no significant parental care.",
+"dimorphism": "Sexes are similar; females tend to be larger and rounder, while breeding males may show a greenish sheen on the fins."
   },
   {
     "id": "sterlet-sturgeon",
@@ -26666,7 +26771,8 @@
     "lifeExpectancyYears": 25,
     "lifeExpectancyMaxYears": 40,
     "behavior": "Peaceful, constantly cruising the bottom for food. Cannot compete with fast surface-feeders. Requires cool, fast-flowing, highly oxygenated water and dies quickly in warm or stagnant conditions.",
-    "dimorphism": "No reliable external dimorphism; females grow larger and rounder when carrying eggs."
+        "reproduction": "Migratory spawner; adults travel to fast-flowing river sections and scatter adhesive eggs over gravel; no parental care; not bred in home aquaria.",
+"dimorphism": "No reliable external dimorphism; females grow larger and rounder when carrying eggs."
   },
   {
     "id": "european-perch",
@@ -26694,7 +26800,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Active daytime predator; takes fish up to a third its length. Somewhat territorial toward conspecifics. Requires cool, well-oxygenated water with good current.",
-    "dimorphism": "No strong external dimorphism; females grow larger and become noticeably rounder when carrying eggs."
+        "reproduction": "Egg-depositor; females lay long, ribbon-like gelatinous egg strands over submerged vegetation or branches in spring; no parental care.",
+"dimorphism": "No strong external dimorphism; females grow larger and become noticeably rounder when carrying eggs."
   },
   {
     "id": "tench",
@@ -26723,7 +26830,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 20,
     "behavior": "Peaceful, sociable bottom-dweller; keep in groups of four or more. Roots through substrate for food. Extremely hardy and tolerant of low oxygen and warm water. A capable jumper.",
-    "dimorphism": "Males have larger, thicker pelvic fins with a noticeably enlarged second ray; females are plainer-finned and rounder when gravid."
+        "reproduction": "Egg-scatterer; spawning occurs in warm, shallow, weedy areas in late spring and summer; thousands of tiny adhesive eggs are scattered over submerged plants; no parental care.",
+"dimorphism": "Males have larger, thicker pelvic fins with a noticeably enlarged second ray; females are plainer-finned and rounder when gravid."
   },
   {
     "id": "red-texas-cichlid",
@@ -26779,7 +26887,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Peaceful toward dissimilar fish but territorial around its cave, especially when breeding. Forms cooperative colonies where older offspring help raise younger broods. Needs rockwork with caves.",
-    "dimorphism": "Males grow slightly larger with longer fin extensions; females are smaller and rounder when in breeding condition."
+        "reproduction": "Cooperative breeder; a dominant pair spawns in a cave while subordinate adults — often offspring from previous clutches — help defend the territory and assist with brood care.",
+"dimorphism": "Males grow slightly larger with longer fin extensions; females are smaller and rounder when in breeding condition."
   },
   {
     "id": "gold-occie",
@@ -26836,7 +26945,8 @@
     "lifeExpectancyYears": 6,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Relatively peaceful but territorial when breeding. Excavates sand pits and defends a small territory around its chosen shell or crevice. Good for mixed Tanganyikan setups with broken sightlines.",
-    "dimorphism": "Sexes are similar; males average slightly larger, and females become noticeably rounder when in spawning condition."
+        "reproduction": "Cave spawner; pairs deposit eggs in a small crevice or cave and both parents guard the eggs and fry.",
+"dimorphism": "Sexes are similar; males average slightly larger, and females become noticeably rounder when in spawning condition."
   },
   {
     "id": "cylindricus-cichlid",
@@ -26863,7 +26973,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Territorial, especially toward conspecifics; best kept as a single pair. Closely tied to rocky cover and darts into crevices when alarmed. Predatory feeder.",
-    "dimorphism": "Males grow larger with more pointed, extended fins; females are smaller and rounder, with a shorter genital papilla."
+        "reproduction": "Cave spawner; pairs deposit eggs in a rocky crevice and share parental duties; both parents defend the fry aggressively.",
+"dimorphism": "Males grow larger with more pointed, extended fins; females are smaller and rounder, with a shorter genital papilla."
   },
   {
     "id": "helianthus-cichlid",
@@ -26889,7 +27000,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressively territorial, especially toward other territorial species; best in a species tank or large mixed setup with niche separation. Stays close to rocky cover.",
-    "dimorphism": "Dominant males grow notably larger (to ~9 cm) than females; males develop more intense colour and longer finnage."
+        "reproduction": "Cave spawner; pairs spawn in a rocky crevice or cave; both parents guard the eggs and wrigglers.",
+"dimorphism": "Dominant males grow notably larger (to ~9 cm) than females; males develop more intense colour and longer finnage."
   },
   {
     "id": "firecracker-cichlid",
@@ -26915,7 +27027,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Extremely territorial for its size, especially toward same-sex conspecifics. Best kept as a single pair or with robust tankmates. Defends a rock or shell territory vigorously.",
-    "dimorphism": "Males grow larger with a more pronounced, steeper head profile; females are smaller and rounder when in spawning condition."
+        "reproduction": "Cave or crevice spawner; pairs deposit eggs in a sheltered rocky cavity; both parents guard the clutch; small cooperative groups may form.",
+"dimorphism": "Males grow larger with a more pronounced, steeper head profile; females are smaller and rounder when in spawning condition."
   },
   {
     "id": "chalinochromis",
@@ -26942,7 +27055,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive toward conspecifics and intolerant of crowding; keep one male with females or a single pair. Slips through rocky crevices hunting invertebrates. Needs robust tankmates.",
-    "dimorphism": "Sexes are very similar; males average slightly larger, and sexing usually requires venting or observing breeding behaviour."
+        "reproduction": "Monogamous cave-spawner; pairs deposit eggs in a rocky crevice and guard the eggs and fry cooperatively.",
+"dimorphism": "Sexes are very similar; males average slightly larger, and sexing usually requires venting or observing breeding behaviour."
   },
   {
     "id": "annectens-tropheus",
@@ -26970,7 +27084,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Highly aggressive toward conspecifics; must be kept in a large colony to spread aggression. A maternal mouthbrooder. Prone to fatal bloat if fed high-protein foods.",
-    "dimorphism": "Sexes are very similar; dominant males may show slightly more intense colour, and sexing typically requires venting."
+        "reproduction": "Maternal mouthbrooder; spawning occurs on a flat rock or sandy patch; the female immediately takes the large eggs into her mouth and broods for 4–5 weeks until the fry are fully free-swimming.",
+"dimorphism": "Sexes are very similar; dominant males may show slightly more intense colour, and sexing typically requires venting."
   },
   {
     "id": "trewavasae-petrochromis",
@@ -26997,7 +27112,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Extremely aggressive and territorial; needs a very large tank and a group to diffuse aggression. A specialised algae-grazer prone to bloat on protein-rich diets. Only for experienced keepers.",
-    "dimorphism": "Males grow larger with longer thread-like fin extensions and more intense colour; females are smaller with shorter fins."
+        "reproduction": "Maternal mouthbrooder; spawning occurs over rocky substrate; the female immediately takes the eggs into her mouth and broods for 4–5 weeks.",
+"dimorphism": "Males grow larger with longer thread-like fin extensions and more intense colour; females are smaller with shorter fins."
   },
   {
     "id": "famula-petrochromis",
@@ -27024,7 +27140,8 @@
     "lifeExpectancyYears": 10,
     "lifeExpectancyMaxYears": 12,
     "behavior": "Strongly territorial and aggressive; males are intolerant of each other, so keep one male with several females. Needs a large rocky tank. A specialised algae-rasper prone to bloat on rich diets.",
-    "dimorphism": "Sexes are similar; dominant males grow larger and more intensely coloured, but reliable sexing usually requires venting."
+        "reproduction": "Maternal mouthbrooder; spawning occurs over rocky substrate; the female broods the eggs in her mouth for 4–5 weeks until the fry are free-swimming.",
+"dimorphism": "Sexes are similar; dominant males grow larger and more intensely coloured, but reliable sexing usually requires venting."
   },
   {
     "id": "goby-cichlid",
@@ -27082,7 +27199,8 @@
     "lifeExpectancyYears": 6,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Territorial toward conspecifics; best kept as a bonded pair. A biparental mouthbrooder. Hops over rocks in the surge zone; needs oxygen-rich water and a herbivore diet to avoid bloat.",
-    "dimorphism": "Sexes are very similar; males may be marginally larger, and reliable sexing requires venting."
+        "reproduction": "Cave or crevice spawner; monogamous pairs spawn in a rocky crevice and share guarding duties for the eggs and fry.",
+"dimorphism": "Sexes are very similar; males may be marginally larger, and reliable sexing requires venting."
   },
   {
     "id": "spilopterus-sandsifter",
@@ -27109,7 +27227,8 @@
     "lifeExpectancyYears": 6,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Peaceful, open-sand colony fish; males become territorial only when breeding. Constantly sifts fine sand for food and builds sand nests. Needs open space and a deep sand bed rather than rockwork.",
-    "dimorphism": "Males develop slightly more intense colour and longer finnage in breeding condition; females are plainer."
+        "reproduction": "Biparental mouthbrooder; eggs are picked up by the female after fertilization and transferred between the male and female throughout the 3–4 week incubation.",
+"dimorphism": "Males develop slightly more intense colour and longer finnage in breeding condition; females are plainer."
   },
   {
     "id": "enantiopus",
@@ -27137,7 +27256,8 @@
     "lifeExpectancyYears": 6,
     "lifeExpectancyMaxYears": 8,
     "behavior": "Peaceful colony fish; males build and defend sand-crater nests when breeding. Sifts fine sand for food. Needs a large, open sand bed and a group of eight or more with a female-skewed sex ratio.",
-    "dimorphism": "Breeding males are vividly iridescent blue and yellow and build sand nests; females are silvery and far plainer."
+        "reproduction": "Biparental mouthbrooder; the pair passes the eggs back and forth between their mouths during the 3–4 week incubation period.",
+"dimorphism": "Breeding males are vividly iridescent blue and yellow and build sand nests; females are silvery and far plainer."
   },
   {
     "id": "blue-zaire-frontosa",
@@ -27194,7 +27314,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive ambush predator; will eat any fish small enough to swallow. Territorial, needs rockwork for ambush points. Keep only with robust tankmates too large to be prey.",
-    "dimorphism": "Males grow larger; sexes are otherwise similar and reliable sexing usually requires venting."
+        "reproduction": "Aggressive cave or substrate spawner; pairs deposit eggs in a sheltered site and guard them intensively, driving all other fish from the territory.",
+"dimorphism": "Males grow larger; sexes are otherwise similar and reliable sexing usually requires venting."
   },
   {
     "id": "nkambae-lamprologus",
@@ -27221,7 +27342,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive, territorial ambush predator; preys on smaller fish and invertebrates. Best in a species tank or with robust Tanganyikan tankmates. Needs rocky cover for ambush territories.",
-    "dimorphism": "Males grow larger; sexes are otherwise similar, with reliable sexing usually requiring venting."
+        "reproduction": "Cave or substrate spawner; pairs deposit eggs in a sheltered site and guard them actively.",
+"dimorphism": "Males grow larger; sexes are otherwise similar, with reliable sexing usually requiring venting."
   },
   {
     "id": "emperor-cichlid-tanganyika",
@@ -27249,7 +27371,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 15,
     "behavior": "Highly territorial open-water predator; becomes piscivorous as it grows. Forms strong biparental pairs that fiercely guard huge broods. Far outgrows normal aquaria â€” needs a pond-sized system as an adult.",
-    "dimorphism": "Males grow larger (to ~90 cm) than females (to ~70 cm); otherwise similar, with sexing easiest in mature paired fish."
+        "reproduction": "Open substrate spawner; the largest cichlid in Lake Tanganyika spawns on a flat rock or sandy clearing; both parents guard the massive clutch and herd the school of fry together.",
+"dimorphism": "Males grow larger (to ~90 cm) than females (to ~70 cm); otherwise similar, with sexing easiest in mature paired fish."
   },
   {
     "id": "tanganyika-killifish",
@@ -27277,7 +27400,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful but skittish open-water shoaler; keep in groups with a female-skewed ratio and only one male. A notorious jumper â€” needs a tight lid. Delicate; acclimatise very carefully.",
-    "dimorphism": "Males are larger and brilliantly spangled with iridescent blue-green; females are plainer and silvery."
+        "reproduction": "Egg-depositor; pairs or groups scatter small, sticky eggs among rocks in shallow water near the substrate; eggs have a long incubation period of 4–7 weeks; no parental care.",
+"dimorphism": "Males are larger and brilliantly spangled with iridescent blue-green; females are plainer and silvery."
   },
   {
     "id": "red-top-hongi",
@@ -27305,7 +27429,8 @@
     "lifeExpectancyYears": 7,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive mbuna; males are territorial toward each other, so keep one male with several females. Needs rockwork with caves and broken sightlines. A maternal mouthbrooder.",
-    "dimorphism": "Males are vivid blue with a red-orange dorsal and forehead; females are paler blue-grey with less intense colour."
+        "reproduction": "Maternal mouthbrooder; spawning occurs on a flat rock or sandy substrate; the female takes fertilized eggs into her mouth immediately and broods for 3–4 weeks.",
+"dimorphism": "Males are vivid blue with a red-orange dorsal and forehead; females are paler blue-grey with less intense colour."
   },
   {
     "id": "polystigma-cichlid",
@@ -27332,7 +27457,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive ambush predator; eats fish small enough to swallow and is highly territorial. Digs in sand and rearranges decor. Needs a large tank with robust tankmates.",
-    "dimorphism": "Males develop bright blue-and-yellow breeding colour; females and juveniles retain the blotched brown camouflage pattern."
+        "reproduction": "Maternal mouthbrooder; the male displays over a spawning site; the female takes the fertilized eggs into her mouth and broods for 3–4 weeks.",
+"dimorphism": "Males develop bright blue-and-yellow breeding colour; females and juveniles retain the blotched brown camouflage pattern."
   },
   {
     "id": "fuscotaeniatus-cichlid",
@@ -27359,7 +27485,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Aggressive, territorial piscivore; males are intolerant of each other. Hunts small fish among rocks and sand. Needs a large tank with robust tankmates and ample structure.",
-    "dimorphism": "Dominant males are vivid electric blue with dark bars and gold spotting; females and subdominant males are mottled brown."
+        "reproduction": "Maternal mouthbrooder; spawning occurs on a flat substrate; the female broods the eggs in her mouth for 3–4 weeks until the fry are free-swimming.",
+"dimorphism": "Dominant males are vivid electric blue with dark bars and gold spotting; females and subdominant males are mottled brown."
   },
   {
     "id": "star-sapphire-cichlid",
@@ -27387,7 +27514,8 @@
     "lifeExpectancyYears": 8,
     "lifeExpectancyMaxYears": 10,
     "behavior": "Relatively peaceful for a large hap; sifts sand for food and is generally calm with similarly-sized tankmates. Keep in groups of five or more with a female-skewed ratio. May eat very small fish.",
-    "dimorphism": "Mature males are solid electric blue with star-like white scale spangling and white lips; females are silvery-grey and much plainer."
+        "reproduction": "Maternal mouthbrooder; spawning occurs over sandy substrate; the female broods eggs and fry for 3–4 weeks.",
+"dimorphism": "Mature males are solid electric blue with star-like white scale spangling and white lips; females are silvery-grey and much plainer."
   },
   {
     "id": "mendez-apisto",
@@ -27415,7 +27543,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful toward dissimilar fish but territorial, especially when breeding. A cave-spawning harem breeder. Sensitive to water-chemistry swings; needs stable, soft, acidic blackwater.",
-    "dimorphism": "Males are larger and more colourful with extended finnage; females are smaller and turn bright yellow with black markings when guarding eggs."
+        "reproduction": "Cave spawner; females spawn independently inside caves within the male's harem territory, raising fry without male assistance.",
+"dimorphism": "Males are larger and more colourful with extended finnage; females are smaller and turn bright yellow with black markings when guarding eggs."
   },
   {
     "id": "gibbiceps-apisto",
@@ -27442,7 +27571,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful and somewhat shy; territorial only when breeding. A cave-spawning harem breeder. Prefers soft, acidic, dimly lit blackwater with plenty of cover.",
-    "dimorphism": "Males are larger with longer dorsal and caudal extensions; females are smaller and turn yellow when brooding."
+        "reproduction": "Cave spawner; the male defends a harem territory; females spawn inside caves and raise fry independently.",
+"dimorphism": "Males are larger with longer dorsal and caudal extensions; females are smaller and turn yellow when brooding."
   },
   {
     "id": "iniridae-apisto",
@@ -27469,7 +27599,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful and suited to gentle community tanks; territorial only when breeding. A cave-spawning harem breeder. Needs soft, acidic, well-planted blackwater conditions.",
-    "dimorphism": "Males are larger with extended thread-like dorsal rays and brighter colour; females are smaller and turn yellow when brooding."
+        "reproduction": "Cave spawner; the male maintains a harem; each female spawns inside her own cave and raises the fry alone.",
+"dimorphism": "Males are larger with extended thread-like dorsal rays and brighter colour; females are smaller and turn yellow when brooding."
   },
   {
     "id": "norberti-apisto",
@@ -27496,7 +27627,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 4,
     "behavior": "Peaceful and shy; can chase when breeding or guarding fry. A cave-spawning harem breeder. Prefers soft, acidic, heavily planted water with plenty of hiding places.",
-    "dimorphism": "Males are larger and more colourful with extended fins; females are smaller and turn bright yellow when guarding eggs."
+        "reproduction": "Cave spawner; females spawn in small caves within the male's territory and raise fry independently.",
+"dimorphism": "Males are larger and more colourful with extended fins; females are smaller and turn bright yellow when guarding eggs."
   },
   {
     "id": "pertensis-apisto",
@@ -27523,7 +27655,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful; territorial only during breeding. A cave-spawning harem breeder best kept as one male with several females. Prefers soft, acidic water and a sandy, well-planted tank.",
-    "dimorphism": "Males are larger and more colourful with extended finnage; females are smaller and turn yellow when brooding."
+        "reproduction": "Cave spawner; the male defends a harem territory; females spawn inside caves and raise fry without male assistance.",
+"dimorphism": "Males are larger and more colourful with extended finnage; females are smaller and turn yellow when brooding."
   },
   {
     "id": "personata-apisto",
@@ -27550,7 +27683,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful; territorial mainly when breeding. A cave-spawning harem breeder. Prefers soft, acidic, well-planted water with caves and leaf litter.",
-    "dimorphism": "Males are larger with a bold dark facial mask and extended finnage; females are smaller and turn yellow when guarding eggs."
+        "reproduction": "Cave spawner; the male defends a harem territory; females spawn inside small caves and raise fry independently.",
+"dimorphism": "Males are larger with a bold dark facial mask and extended finnage; females are smaller and turn yellow when guarding eggs."
   },
   {
     "id": "steindachner-apisto",
@@ -27607,7 +27741,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Semi-aggressive, especially toward similar species; territorial when breeding. A cave-spawning harem breeder. Requires very soft, highly acidic, warm blackwater and careful acclimatisation.",
-    "dimorphism": "Males are larger and vividly coloured in red-orange and blue with extended fins; females are smaller and turn yellow when brooding."
+        "reproduction": "Cave spawner; females spawn inside caves within the male's harem territory and raise fry independently.",
+"dimorphism": "Males are larger and vividly coloured in red-orange and blue with extended fins; females are smaller and turn yellow when brooding."
   },
   {
     "id": "cruzi-apisto",
@@ -27635,7 +27770,8 @@
     "lifeExpectancyYears": 3,
     "lifeExpectancyMaxYears": 5,
     "behavior": "Peaceful; territorial mainly during breeding. A cave-spawning harem breeder best kept as one male with several females. Prefers soft to neutral, slightly acidic, well-planted water.",
-    "dimorphism": "Males are larger and more colourful with extended fins; females are smaller and turn yellow when guarding eggs."
+        "reproduction": "Cave spawner; the male defends a harem territory; each female spawns inside her cave and raises the fry without male assistance.",
+"dimorphism": "Males are larger and more colourful with extended fins; females are smaller and turn yellow when guarding eggs."
   },
   {
     "id": "apistogrammoides-cichlid",
@@ -27663,7 +27799,8 @@
     "lifeExpectancyYears": 2,
     "lifeExpectancyMaxYears": 4,
     "behavior": "Placid but territorial when spawning and touchy toward conspecifics. A cave-spawning harem breeder. More tolerant of neutral water than most dwarf cichlids; needs plenty of small caves.",
-    "dimorphism": "Males are larger with more extended finnage; females are tiny and turn yellow when guarding eggs and fry."
+        "reproduction": "Cave spawner; females spawn in small caves within the male's territory and raise fry largely independently.",
+"dimorphism": "Males are larger with more extended finnage; females are tiny and turn yellow when guarding eggs and fry."
   },
   {
     "id": "asian-arowana",
