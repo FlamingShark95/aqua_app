@@ -551,7 +551,7 @@
   },
   {
     "id": "rummynose-tetra",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Hemigrammus_rhodostomus.jpg/1280px-Hemigrammus_rhodostomus.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Petitella_rhodostomus_%28Hemigrammus_rhodostomus%29%2C_2013.jpg/1280px-Petitella_rhodostomus_%28Hemigrammus_rhodostomus%29%2C_2013.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Hemigrammus_rhodostomus.jpg/1280px-Hemigrammus_rhodostomus.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Petitella_rhodostomus_%28Hemigrammus_rhodostomus%29%2C_2013.jpg/1280px-Petitella_rhodostomus_%28Hemigrammus_rhodostomus%29%2C_2013.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/84949518/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/311056385/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/85899509/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 6,
@@ -1500,7 +1500,7 @@
   },
   {
     "id": "bristlenose-pleco",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Ancistrus_sp._%28aka%29.jpg/1280px-Ancistrus_sp._%28aka%29.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Ancistrus_sp._%28aka%29.jpg/1280px-Ancistrus_sp._%28aka%29.jpg","https://upload.wikimedia.org/wikipedia/commons/a/a9/Ancistrus_sp._%28aka%29.jpg","https://upload.wikimedia.org/wikipedia/commons/6/62/Antennenwels_auf_einer_Kokosnussschale_Ancistrus_dolichopterus_P1010134-1.jpg","https://upload.wikimedia.org/wikipedia/commons/7/75/Ancistrus_sp._--_NOT_dolichopterus_--_male.jpg","https://upload.wikimedia.org/wikipedia/commons/b/b8/Ancistrus_sp._--_NOT_dolichopterus_--_eggs.jpg"],
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 7,
@@ -1532,7 +1532,7 @@
   },
   {
     "id": "otocinclus",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/a/ad/Otocinclus_cocama.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/a/ad/Otocinclus_cocama.jpg","https://static.inaturalist.org/photos/372813865/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/271075125/large.jpg","https://static.inaturalist.org/photos/159083008/large.jpeg","https://static.inaturalist.org/photos/121906323/large.jpeg"],
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 5,
@@ -1760,7 +1760,7 @@
   },
   {
     "id": "lapradei-bichir",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/a/af/Lapradei.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/a/af/Lapradei.jpg","https://static.inaturalist.org/photos/31866262/large.jpeg","https://static.inaturalist.org/photos/383829471/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/386039518/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/147943726/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
@@ -1792,7 +1792,7 @@
   },
   {
     "id": "polli-bichir",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/53146355/large.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Polypterus_palmas_polli-Mus%C3%A9e_royal_de_l%27Afrique_centrale.jpg/1280px-Polypterus_palmas_polli-Mus%C3%A9e_royal_de_l%27Afrique_centrale.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/53146355/large.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Polypterus_palmas_polli-Mus%C3%A9e_royal_de_l%27Afrique_centrale.jpg/1280px-Polypterus_palmas_polli-Mus%C3%A9e_royal_de_l%27Afrique_centrale.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/180902658/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/205075857/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/53146350/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
@@ -1920,7 +1920,7 @@
   },
   {
     "id": "ansorgii-bichir",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/e/ef/Polypterus_ansorgii.jpg","https://upload.wikimedia.org/wikipedia/commons/1/17/Polypterus_ansorgii_Map.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/e/ef/Polypterus_ansorgii.jpg","https://upload.wikimedia.org/wikipedia/commons/1/17/Polypterus_ansorgii_Map.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/173478600/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 10,
@@ -2083,7 +2083,7 @@
   },
   {
     "id": "clown-killifish",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/6/69/Clown_killi.png"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/6/69/Clown_killi.png","https://inaturalist-open-data.s3.amazonaws.com/photos/347324178/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/87514763/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/653736/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/87514764/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "top",
     "lifeExpectancyYears": 3,
@@ -2180,7 +2180,7 @@
   },
   {
     "id": "south-american-puffer",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/8/81/Assel-Kugelfisch_2.jpg","https://upload.wikimedia.org/wikipedia/commons/c/c9/Colomesus_asellus_from_the_Lajeado_reservoir_%282_of_2%29_%28cropped%29.png"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/8/81/Assel-Kugelfisch_2.jpg","https://upload.wikimedia.org/wikipedia/commons/c/c9/Colomesus_asellus_from_the_Lajeado_reservoir_%282_of_2%29_%28cropped%29.png","https://inaturalist-open-data.s3.amazonaws.com/photos/31272383/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/340053096/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/562978805/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 5,
@@ -2310,7 +2310,7 @@
   },
   {
     "id": "bumblebee-goby",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/0/00/Brachygobius_xanthomelas.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/105495510/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/0/00/Brachygobius_xanthomelas.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/105495510/large.jpg","https://static.inaturalist.org/photos/204127058/large.jpg","https://static.inaturalist.org/photos/376065372/large.jpeg","https://static.inaturalist.org/photos/499136094/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "bottom",
     "lifeExpectancyYears": 3,
@@ -2505,7 +2505,7 @@
   },
   {
     "id": "beckfords-pencilfish",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/7/77/Nannostomus-beckfordi.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/7/77/Nannostomus-beckfordi.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/923588/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/196986440/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/196986446/large.jpg","https://static.inaturalist.org/photos/57890604/large.jpg"],
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 3,
@@ -2670,7 +2670,7 @@
   },
   {
     "id": "peacock-cichlid",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/f/f4/Aulonocara_jacobfreibergi_eureka_red.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/95369851/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/f/f4/Aulonocara_jacobfreibergi_eureka_red.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/95369851/large.jpg","https://static.inaturalist.org/photos/113289191/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/12466372/large.jpg","https://static.inaturalist.org/photos/181942205/large.jpeg"],
     "waterType": "freshwater",
     "tankRegion": "middle",
     "lifeExpectancyYears": 6,
@@ -3163,7 +3163,7 @@
   },
   {
     "id": "colombian-tetra",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Hyphessobrycon_colombianus.jpg/1280px-Hyphessobrycon_colombianus.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/131795545/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Hyphessobrycon_colombianus.jpg/1280px-Hyphessobrycon_colombianus.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/131795545/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/131795546/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/108179520/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/91033401/large.jpg"],
     "commonName": "Colombian tetra",
     "scientificName": "Hyphessobrycon columbianus",
     "adultSizeCm": 7,
@@ -3526,7 +3526,7 @@
   },
   {
     "id": "skunk-cory",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/e/e3/Corydoras_arcuatus_PiaH.jpg","https://upload.wikimedia.org/wikipedia/commons/9/90/Corydoras_arcuatus.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/e/e3/Corydoras_arcuatus_PiaH.jpg","https://upload.wikimedia.org/wikipedia/commons/9/90/Corydoras_arcuatus.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/571786755/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/94417003/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/626884444/large.jpg"],
     "commonName": "Skunk cory",
     "scientificName": "Corydoras arcuatus",
     "adultSizeCm": 5.5,
@@ -3724,7 +3724,7 @@
   },
   {
     "id": "spotted-raphael",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Dornwels.JPG/1280px-Dornwels.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/76421591/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Dornwels.JPG/1280px-Dornwels.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/76421591/large.jpg","https://static.inaturalist.org/photos/101781101/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/76421590/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/102418891/large.jpg"],
     "commonName": "Spotted raphael catfish",
     "scientificName": "Agamyxis pectinifrons",
     "adultSizeCm": 17,
@@ -3823,7 +3823,7 @@
   },
   {
     "id": "common-pleco",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/c/c1/Hypostomus_plecostomus_-_Rapha%C3%ABl_Covain.png","https://upload.wikimedia.org/wikipedia/commons/3/38/Sapu-sapu_%28Hypostomus_Plecostomus%29.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/c/c1/Hypostomus_plecostomus_-_Rapha%C3%ABl_Covain.png","https://upload.wikimedia.org/wikipedia/commons/3/38/Sapu-sapu_%28Hypostomus_Plecostomus%29.jpg","https://static.inaturalist.org/photos/32166242/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/33256805/large.jpg","https://static.inaturalist.org/photos/32050643/large.jpeg"],
     "commonName": "Common pleco",
     "scientificName": "Hypostomus plecostomus",
     "adultSizeCm": 50,
@@ -3856,7 +3856,7 @@
   },
   {
     "id": "clown-pleco",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/7/78/Panaqolus_maccus.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/7/78/Panaqolus_maccus.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/111046683/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/62660480/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/571897380/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/527628982/large.jpg"],
     "commonName": "Clown pleco",
     "scientificName": "Panaqolus maccus",
     "adultSizeCm": 10,
@@ -4054,7 +4054,7 @@
   },
   {
     "id": "gold-barb",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/9/9a/Puntius_semifasciolatus.png","https://inaturalist-open-data.s3.amazonaws.com/photos/362832500/large.png"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/9/9a/Puntius_semifasciolatus.png","https://inaturalist-open-data.s3.amazonaws.com/photos/362832500/large.png","https://static.inaturalist.org/photos/403146872/large.jpg","https://static.inaturalist.org/photos/403146817/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/782358/large.JPG"],
     "commonName": "Gold barb",
     "scientificName": "Barbodes semifasciolatus",
     "adultSizeCm": 7.5,
@@ -4186,7 +4186,7 @@
   },
   {
     "id": "five-banded-barb",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cyprinidae_Desmopuntius_pentazona_1.jpg/1280px-Cyprinidae_Desmopuntius_pentazona_1.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cyprinidae_Desmopuntius_pentazona_1.jpg/1280px-Cyprinidae_Desmopuntius_pentazona_1.jpg","https://static.inaturalist.org/photos/44534168/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/232800135/large.jpg","https://static.inaturalist.org/photos/44534181/large.jpg"],
     "commonName": "Five-banded barb",
     "scientificName": "Desmopuntius pentazona",
     "adultSizeCm": 9,
@@ -4285,7 +4285,7 @@
   },
   {
     "id": "exclamation-point-rasbora",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/LK-%E0%B8%8B%E0%B8%B4%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B8%B9.jpg/1280px-LK-%E0%B8%8B%E0%B8%B4%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B8%B9.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/LK-%E0%B8%8B%E0%B8%B4%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B8%B9.jpg/1280px-LK-%E0%B8%8B%E0%B8%B4%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B8%B9.jpg","https://static.inaturalist.org/photos/551404117/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/460903828/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/460903791/large.jpg","https://static.inaturalist.org/photos/306483343/large.jpg"],
     "commonName": "Exclamation point rasbora",
     "scientificName": "Boraras urophthalmoides",
     "adultSizeCm": 2,
@@ -4351,7 +4351,7 @@
   },
   {
     "id": "scissortail-rasbora",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/2/26/Rasbora_trilineata.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/15538565/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/2/26/Rasbora_trilineata.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/15538565/large.jpg","https://static.inaturalist.org/photos/188773415/large.jpg","https://static.inaturalist.org/photos/219192437/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/638960212/large.jpg"],
     "commonName": "Scissortail rasbora",
     "scientificName": "Rasbora trilineata",
     "adultSizeCm": 14,
@@ -4912,7 +4912,7 @@
   },
   {
     "id": "salvini-cichlid",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/2/2a/Salvini4a.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/2/2a/Salvini4a.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/605368178/large.jpg","https://static.inaturalist.org/photos/65209145/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/404924/large.JPG","https://static.inaturalist.org/photos/660639/large.JPG"],
     "commonName": "Salvini cichlid",
     "scientificName": "Trichromis salvini",
     "adultSizeCm": 22,
@@ -5238,7 +5238,7 @@
   },
   {
     "id": "red-empress",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/0/02/Protomelas_taeniolatus_by_Derek_Ramsey.jpg","https://upload.wikimedia.org/wikipedia/commons/6/66/Protomelas_taeniolatus_-_lac_Malawi.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/0/02/Protomelas_taeniolatus_by_Derek_Ramsey.jpg","https://upload.wikimedia.org/wikipedia/commons/6/66/Protomelas_taeniolatus_-_lac_Malawi.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/11496057/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/29030131/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/206281344/large.jpeg"],
     "commonName": "Red Empress cichlid",
     "scientificName": "Protomelas taeniolatus",
     "adultSizeCm": 20,
@@ -5469,7 +5469,7 @@
   },
   {
     "id": "blue-gularis",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Fundulopanchax_sjostedti_%27Red_dwarf%27.jpg/1280px-Fundulopanchax_sjostedti_%27Red_dwarf%27.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Fundulopanchax_sjostedti_%27Red_dwarf%27.jpg/1280px-Fundulopanchax_sjostedti_%27Red_dwarf%27.jpg","https://upload.wikimedia.org/wikipedia/commons/a/aa/Fundulopanchax_gularis.PNG","https://upload.wikimedia.org/wikipedia/commons/d/dd/Fundulopanchax_sjostedti_%27Red_dwarf%27.jpg","https://upload.wikimedia.org/wikipedia/commons/5/50/Fundulopanchax_sjostedti_%27Niger_Delta%27_male.png","https://upload.wikimedia.org/wikipedia/commons/5/5b/Blueg.jpg"],
     "commonName": "Blue gularis killifish",
     "scientificName": "Fundulopanchax sjoestedti",
     "adultSizeCm": 14,
@@ -5601,7 +5601,7 @@
   },
   {
     "id": "parkinsoni-rainbowfish",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Melanotaenia_parkinsoni_2.jpg/1280px-Melanotaenia_parkinsoni_2.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Melanotaenia_parkinsoni.jpg/1280px-Melanotaenia_parkinsoni.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Melanotaenia_parkinsoni_2.jpg/1280px-Melanotaenia_parkinsoni_2.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Melanotaenia_parkinsoni.jpg/1280px-Melanotaenia_parkinsoni.jpg","https://static.inaturalist.org/photos/216123464/large.jpg","https://static.inaturalist.org/photos/491720290/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/588677264/large.jpg"],
     "commonName": "Parkinsoni rainbowfish",
     "scientificName": "Melanotaenia parkinsoni",
     "adultSizeCm": 13,
@@ -6280,7 +6280,7 @@
   },
   {
     "id": "florida-gar",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Lepisosteus_platyrhincus.JPG/1280px-Lepisosteus_platyrhincus.JPG","https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Lepisosteus_platyrhincus_cranium.jpg/1280px-Lepisosteus_platyrhincus_cranium.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Lepisosteus_platyrhincus.JPG/1280px-Lepisosteus_platyrhincus.JPG","https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Lepisosteus_platyrhincus_cranium.jpg/1280px-Lepisosteus_platyrhincus_cranium.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/29155194/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/201992311/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/104542990/large.jpg"],
     "commonName": "Florida gar",
     "scientificName": "Lepisosteus platyrhincus",
     "adultSizeCm": 90,
@@ -6986,7 +6986,7 @@
   },
   {
     "id": "red-terror-cichlid",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/19315243/large.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/19315243/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/19315317/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/439318/large.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/103502518/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/86098397/large.jpg"],
     "commonName": "Red terror cichlid",
     "scientificName": "Mesoheros festae",
     "adultSizeCm": 45,
@@ -7210,7 +7210,7 @@
   },
   {
     "id": "tretocephalus",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Neolamprologus_tretocephalus.jpg/1280px-Neolamprologus_tretocephalus.jpg","https://upload.wikimedia.org/wikipedia/commons/c/c0/Neolamprologus_tretocephalus2.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Neolamprologus_tretocephalus.jpg/1280px-Neolamprologus_tretocephalus.jpg","https://upload.wikimedia.org/wikipedia/commons/c/c0/Neolamprologus_tretocephalus2.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/109699953/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/109699954/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/109699955/large.jpg"],
     "commonName": "Five-bar cichlid",
     "scientificName": "Neolamprologus tretocephalus",
     "adultSizeCm": 15,
@@ -7435,7 +7435,7 @@
   },
   {
     "id": "elongatus",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/0/0b/Pseudotropheus_elongatus1.jpg","https://upload.wikimedia.org/wikipedia/commons/f/f1/Pseudotropheus_elongatus_LikomaIsland.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/0/0b/Pseudotropheus_elongatus1.jpg","https://upload.wikimedia.org/wikipedia/commons/f/f1/Pseudotropheus_elongatus_LikomaIsland.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/183130219/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/637025955/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/637026554/large.jpg"],
     "commonName": "Elongatus mbuna",
     "scientificName": "Chindongo elongatus",
     "adultSizeCm": 14,
@@ -7500,7 +7500,7 @@
   },
   {
     "id": "leiarius-pictus",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/2/2f/Leiarius_pictus.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/2/2f/Leiarius_pictus.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/196926917/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/326323803/large.jpeg"],
     "commonName": "Sailfin pimelodus",
     "scientificName": "Leiarius pictus",
     "adultSizeCm": 60,
@@ -7757,7 +7757,7 @@
   },
   {
     "id": "nigrita-synodontis",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Synodontis_nigrita_The_fishes_of_the_Nile_%28Pl._LXXI%29_%286815507328%29_%28cropped%29.jpg/1280px-Synodontis_nigrita_The_fishes_of_the_Nile_%28Pl._LXXI%29_%286815507328%29_%28cropped%29.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Synodontis_nigrita.jpg/1280px-Synodontis_nigrita.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Synodontis_nigrita_The_fishes_of_the_Nile_%28Pl._LXXI%29_%286815507328%29_%28cropped%29.jpg/1280px-Synodontis_nigrita_The_fishes_of_the_Nile_%28Pl._LXXI%29_%286815507328%29_%28cropped%29.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Synodontis_nigrita.jpg/1280px-Synodontis_nigrita.jpg","https://static.inaturalist.org/photos/413608428/large.jpeg","https://static.inaturalist.org/photos/222982659/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/249231932/large.jpeg"],
     "commonName": "Black synodontis",
     "scientificName": "Synodontis nigrita",
     "adultSizeCm": 34,
@@ -7789,7 +7789,7 @@
   },
   {
     "id": "schoutedeni-synodontis",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/0/0a/Synodontis_schoutedeni_David%2C_1936_3044607443.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/53146408/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/0/0a/Synodontis_schoutedeni_David%2C_1936_3044607443.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/53146408/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/98880068/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/455277881/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/540868770/large.jpg"],
     "commonName": "Schouteden's synodontis",
     "scientificName": "Synodontis schoutedeni",
     "adultSizeCm": 17,
@@ -7916,7 +7916,7 @@
   },
   {
     "id": "brown-ghost-knifefish",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/2/28/Brownghostknifefish.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/2/28/Brownghostknifefish.jpg","https://static.inaturalist.org/photos/173911550/large.jpg"],
     "commonName": "Brown ghost knifefish",
     "scientificName": "Apteronotus leptorhynchus",
     "adultSizeCm": 27,
@@ -7980,7 +7980,7 @@
   },
   {
     "id": "halfbanded-spiny-eel",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/250802369/large.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Macrognathus_circumcinctus_%2810.3897-BDJ.11.e100337%29_Figure_22.jpg/1280px-Macrognathus_circumcinctus_%2810.3897-BDJ.11.e100337%29_Figure_22.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/250802369/large.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Macrognathus_circumcinctus_%2810.3897-BDJ.11.e100337%29_Figure_22.jpg/1280px-Macrognathus_circumcinctus_%2810.3897-BDJ.11.e100337%29_Figure_22.jpg","https://static.inaturalist.org/photos/590079682/large.jpg","https://static.inaturalist.org/photos/262747079/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/49869689/large.jpeg"],
     "commonName": "Half-banded spiny eel",
     "scientificName": "Macrognathus circumcinctus",
     "adultSizeCm": 29,
@@ -8012,7 +8012,7 @@
   },
   {
     "id": "wolf-cichlid",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Parachromis_dovii_guapote.JPG/1280px-Parachromis_dovii_guapote.JPG"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Parachromis_dovii_guapote.JPG/1280px-Parachromis_dovii_guapote.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/58074517/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/172409098/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/93368203/large.jpg","https://static.inaturalist.org/photos/606677782/large.jpg"],
     "commonName": "Wolf cichlid",
     "scientificName": "Parachromis dovii",
     "adultSizeCm": 72,
@@ -8044,7 +8044,7 @@
   },
   {
     "id": "umbee-cichlid",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/11223725/large.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/11223725/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/27748114/large.jpeg","https://static.inaturalist.org/photos/103257343/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/64554123/large.jpeg","https://static.inaturalist.org/photos/84584703/large.jpg"],
     "commonName": "Umbee cichlid",
     "scientificName": "Kronoheros umbrifer",
     "adultSizeCm": 54,
@@ -8337,7 +8337,7 @@
   },
   {
     "id": "blue-phantom-pleco",
-    "images": ["https://static.inaturalist.org/photos/142925628/large.jpeg"],
+        "images": ["https://static.inaturalist.org/photos/142925628/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/100616430/large.jpg","https://static.inaturalist.org/photos/40816754/large.jpg","https://static.inaturalist.org/photos/40918952/large.jpg"],
     "commonName": "Blue phantom pleco",
     "scientificName": "Baryancistrus beggini",
     "adultSizeCm": 9,
@@ -8433,7 +8433,7 @@
   },
   {
     "id": "sunshine-pleco",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/359882167/original.jpeg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/359882167/original.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/76843313/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/156422477/large.jpg","https://static.inaturalist.org/photos/25741066/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/76843314/large.jpg"],
     "commonName": "Sunshine pleco",
     "scientificName": "Scobinancistrus aureatus",
     "adultSizeCm": 30,
@@ -8529,7 +8529,7 @@
   },
   {
     "id": "similis-cory",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/94417040/large.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/94417040/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/94417041/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/195053913/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/545828209/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/584633252/large.jpg"],
     "commonName": "Smudge spot cory",
     "scientificName": "Hoplisoma simile",
     "adultSizeCm": 6,
@@ -8562,7 +8562,7 @@
   },
   {
     "id": "agassizii-cory",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Callichthyidae_Corydoras_agassizii_1.jpg/1280px-Callichthyidae_Corydoras_agassizii_1.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Callichthyidae_Corydoras_agassizii_1.jpg/1280px-Callichthyidae_Corydoras_agassizii_1.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/94416938/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/94416939/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/325642960/large.jpg","https://static.inaturalist.org/photos/101494980/large.jpg"],
     "commonName": "Agassiz's cory",
     "scientificName": "Brochis agassizii",
     "adultSizeCm": 7,
@@ -8628,7 +8628,7 @@
   },
   {
     "id": "rabauti-cory",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/2/28/Corydoras_rabauti.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/104635154/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/2/28/Corydoras_rabauti.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/104635154/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/25379566/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/104635155/large.jpg","https://static.inaturalist.org/photos/32389577/large.jpeg"],
     "commonName": "Rabauti cory",
     "scientificName": "Osteogaster rabauti",
     "adultSizeCm": 7,
@@ -8661,7 +8661,7 @@
   },
   {
     "id": "duplicareus-cory",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/334212197/large.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/334212197/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/589695879/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/617707667/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/617762049/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/617762081/large.jpg"],
     "commonName": "Duplicareus cory",
     "scientificName": "Hoplisoma duplicareum",
     "adultSizeCm": 5,
@@ -8694,7 +8694,7 @@
   },
   {
     "id": "gossei-cory",
-    "images": ["https://static.inaturalist.org/photos/304130144/large.jpeg"],
+        "images": ["https://static.inaturalist.org/photos/304130144/large.jpeg","https://static.inaturalist.org/photos/301962974/large.jpeg","https://static.inaturalist.org/photos/294713403/large.jpeg","https://static.inaturalist.org/photos/304130167/large.jpeg"],
     "commonName": "Gossei cory",
     "scientificName": "Hoplisoma gossei",
     "adultSizeCm": 6,
@@ -8826,7 +8826,7 @@
   },
   {
     "id": "weitzmani-cory",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Callichthyidae_Corydoras_weitzmani_1.jpg/1280px-Callichthyidae_Corydoras_weitzmani_1.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Callichthyidae_Corydoras_weitzmani_1.jpg/1280px-Callichthyidae_Corydoras_weitzmani_1.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/137914227/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/137914228/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/493838577/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/495087825/large.jpg"],
     "commonName": "Two-saddle cory",
     "scientificName": "Corydoras weitzmani",
     "adultSizeCm": 6,
@@ -8925,7 +8925,7 @@
   },
   {
     "id": "clown-rasbora",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Rasbora_kalochroma.jpg/1280px-Rasbora_kalochroma.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/71711523/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Rasbora_kalochroma.jpg/1280px-Rasbora_kalochroma.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/71711523/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/358132793/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/164328406/large.jpg","https://static.inaturalist.org/photos/351752044/large.jpg"],
     "commonName": "Clown rasbora",
     "scientificName": "Rasbora kalochroma",
     "adultSizeCm": 10,
@@ -9222,7 +9222,7 @@
   },
   {
     "id": "rainbow-emperor-tetra",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/97233469/large.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/97233469/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/97233470/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/97233471/large.jpg","https://static.inaturalist.org/photos/260242506/large.jpeg","https://static.inaturalist.org/photos/260242523/large.jpeg"],
     "commonName": "Rainbow emperor tetra",
     "scientificName": "Nematobrycon lacortei",
     "adultSizeCm": 5,
@@ -9486,7 +9486,7 @@
   },
   {
     "id": "flag-tetra",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/346722537/large.jpeg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/346722537/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/346706619/large.jpeg"],
     "commonName": "Flag tetra",
     "scientificName": "Hyphessobrycon heterorhabdus",
     "adultSizeCm": 4,
@@ -9618,7 +9618,7 @@
   },
   {
     "id": "red-base-tetra",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Hemigrammus_stictus.jpg/1280px-Hemigrammus_stictus.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Hemigrammus_stictus.jpg/1280px-Hemigrammus_stictus.jpg","https://static.inaturalist.org/photos/57595425/large.jpg"],
     "commonName": "Red-base tetra",
     "scientificName": "Hemigrammus stictus",
     "adultSizeCm": 6.0,
@@ -9849,7 +9849,7 @@
   },
   {
     "id": "dawn-tetra",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Aphyocharax_paraguayensis_illustration_%281915%29.jpg/1280px-Aphyocharax_paraguayensis_illustration_%281915%29.jpg","https://upload.wikimedia.org/wikipedia/commons/1/12/Aphyocharax_nattereri_%28ZFMK-ICH-010414%29.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Aphyocharax_paraguayensis_illustration_%281915%29.jpg/1280px-Aphyocharax_paraguayensis_illustration_%281915%29.jpg","https://upload.wikimedia.org/wikipedia/commons/1/12/Aphyocharax_nattereri_%28ZFMK-ICH-010414%29.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/127591238/large.jpeg"],
     "commonName": "Dawn tetra",
     "scientificName": "Aphyocharax nattereri",
     "adultSizeCm": 3.5,
@@ -14280,7 +14280,7 @@
   },
   {
     "id": "masked-cory",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Corydoras_Atropersonatus.jpg/1280px-Corydoras_Atropersonatus.jpg","https://upload.wikimedia.org/wikipedia/commons/9/95/Corydoras_atropersonatus_32396114.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Corydoras_Atropersonatus.jpg/1280px-Corydoras_Atropersonatus.jpg","https://upload.wikimedia.org/wikipedia/commons/9/95/Corydoras_atropersonatus_32396114.jpg","https://upload.wikimedia.org/wikipedia/commons/c/c4/Acuario.jpg","https://upload.wikimedia.org/wikipedia/commons/4/4f/04.Corydoras_panda.JPG","https://upload.wikimedia.org/wikipedia/commons/7/76/The_birds_of_eastern_North_America_-_known_to_occur_east_of_the_ninetieth_meridian_%281899%29_%2819763597124%29.jpg"],
     "commonName": "Masked cory",
     "scientificName": "Corydoras atropersonatus",
     "adultSizeCm": 5,
@@ -14429,7 +14429,7 @@
   },
   {
     "id": "sychri-cory",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/351248474/large.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/351248474/large.jpg","https://static.inaturalist.org/photos/222136133/large.jpeg"],
     "commonName": "Sychr's cory",
     "scientificName": "Corydoras sychri",
     "adultSizeCm": 5,
@@ -14488,7 +14488,7 @@
   },
   {
     "id": "blue-leopard-cory",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/2/2e/Corydoras_nattereri.JPG","https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Corydoras_nattereri_45975398.jpg/1280px-Corydoras_nattereri_45975398.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/2/2e/Corydoras_nattereri.JPG","https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Corydoras_nattereri_45975398.jpg/1280px-Corydoras_nattereri_45975398.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/344901625/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/45975398/large.jpeg"],
     "commonName": "Blue leopard cory",
     "scientificName": "Corydoras nattereri",
     "adultSizeCm": 6.5,
@@ -14518,7 +14518,7 @@
   },
   {
     "id": "ambiacus-cory",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/%E9%BC%A0%E9%AD%9A001.JPG/1280px-%E9%BC%A0%E9%AD%9A001.JPG"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/%E9%BC%A0%E9%AD%9A001.JPG/1280px-%E9%BC%A0%E9%AD%9A001.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/76419913/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/76419914/large.jpeg"],
     "commonName": "Spotted ambiacus cory",
     "scientificName": "Corydoras ambiacus",
     "adultSizeCm": 6.5,
@@ -14578,7 +14578,7 @@
   },
   {
     "id": "dwarf-aspidoras",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/c/cd/Aspidoras_pauciradiatus_3_DSC_0908.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/c/cd/Aspidoras_pauciradiatus_3_DSC_0908.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/76419552/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/76419553/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/76419554/large.jpeg","https://inaturalist-open-data.s3.amazonaws.com/photos/76419555/large.jpg"],
     "commonName": "Dwarf aspidoras",
     "scientificName": "Aspidoras pauciradiatus",
     "adultSizeCm": 3.5,
@@ -20484,7 +20484,7 @@
   },
   {
     "id": "banded-betta",
-    "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/110682922/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/110682923/large.jpg"],
+        "images": ["https://inaturalist-open-data.s3.amazonaws.com/photos/110682922/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/110682923/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/110680451/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/336271411/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/350170473/large.jpg"],
     "commonName": "Banded betta",
     "scientificName": "Betta taeniata",
     "adultSizeCm": 6,
@@ -20573,7 +20573,7 @@
   },
   {
     "id": "selangor-betta",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Betta_livida_250688684.jpg/1280px-Betta_livida_250688684.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Betta_livida_250688684.jpg/1280px-Betta_livida_250688684.jpg","https://upload.wikimedia.org/wikipedia/commons/d/da/Betta_livida_250688684.jpg"],
     "commonName": "Selangor red betta",
     "scientificName": "Betta livida",
     "adultSizeCm": 4,
@@ -20662,7 +20662,7 @@
   },
   {
     "id": "persephone-betta",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Betta_persephone_1.jpg/1280px-Betta_persephone_1.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/261844655/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Betta_persephone_1.jpg/1280px-Betta_persephone_1.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/261844655/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/359522503/large.jpg","https://static.inaturalist.org/photos/186329715/large.jpg","https://static.inaturalist.org/photos/186329724/large.jpg"],
     "commonName": "Persephone betta",
     "scientificName": "Betta persephone",
     "adultSizeCm": 3,
@@ -26661,7 +26661,7 @@
   },
   {
     "id": "elephant-trunk-mormyrid",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Campylomormyrus_rhynchophorus_-_GRB.JPG/1280px-Campylomormyrus_rhynchophorus_-_GRB.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/242548733/large.jpeg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Campylomormyrus_rhynchophorus_-_GRB.JPG/1280px-Campylomormyrus_rhynchophorus_-_GRB.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/242548733/large.jpeg","https://upload.wikimedia.org/wikipedia/commons/8/87/Electric_fish_and_EODs.png","https://upload.wikimedia.org/wikipedia/commons/d/d8/Campylomormyrus_rhynchophorus_-_GRB.JPG","https://upload.wikimedia.org/wikipedia/commons/b/b2/Mat%C3%A9riaux_pour_la_faune_du_Congo_%286299123032%29.jpg"],
     "commonName": "Elephant-Trunk Mormyrid",
     "scientificName": "Campylomormyrus rhynchophorus",
     "adultSizeCm": 22,
@@ -26838,7 +26838,7 @@
   },
   {
     "id": "giant-wolf-fish",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Aymara.JPG/1280px-Aymara.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/58731412/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Aymara.JPG/1280px-Aymara.JPG","https://inaturalist-open-data.s3.amazonaws.com/photos/58731412/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/251373288/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/506259333/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/100329171/large.jpg"],
     "commonName": "Giant Wolf Fish",
     "scientificName": "Hoplias aimara",
     "adultSizeCm": 90,
@@ -26868,7 +26868,7 @@
   },
   {
     "id": "humphead-glassfish",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Parambassis_pulcinella_%2801%29.jpg/1280px-Parambassis_pulcinella_%2801%29.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Parambassis_pulcinella_%2801%29.jpg/1280px-Parambassis_pulcinella_%2801%29.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/109729644/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/109729645/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/60610199/large.jpg","https://upload.wikimedia.org/wikipedia/commons/7/7b/Parambassis_pulcinella_%2801%29.jpg"],
     "commonName": "Humphead Glassfish",
     "scientificName": "Parambassis pulcinella",
     "adultSizeCm": 9,
@@ -26898,7 +26898,7 @@
   },
   {
     "id": "red-badis",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/7/7d/Badis_ruber_%28Schreitm%C3%BCller%2C_1923%29.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/53698459/large.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/7/7d/Badis_ruber_%28Schreitm%C3%BCller%2C_1923%29.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/53698459/large.jpg","https://static.inaturalist.org/photos/95151375/large.jpeg"],
     "commonName": "Red Badis",
     "scientificName": "Badis ruber",
     "adultSizeCm": 6,
@@ -27849,7 +27849,7 @@
   },
   {
     "id": "caudopunctatus-cichlid",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/e/e2/Neolamprologus_caudopunctatus_Kapampa_1837.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/e/e2/Neolamprologus_caudopunctatus_Kapampa_1837.jpg","https://upload.wikimedia.org/wikipedia/commons/c/c0/%D0%9E%D0%B1%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%BF%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%9E%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC%D0%B0_07.jpg","https://upload.wikimedia.org/wikipedia/commons/0/08/%D0%9E%D0%B1%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%BF%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%9E%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC%D0%B0_07_%28cropped%29.jpg"],
     "commonName": "Caudopunctatus Cichlid",
     "scientificName": "Neolamprologus caudopunctatus",
     "adultSizeCm": 7,
@@ -27965,7 +27965,7 @@
   },
   {
     "id": "chalinochromis",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/f/f4/Chalinochromis_Brichardi_pair.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/f/f4/Chalinochromis_Brichardi_pair.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/271515919/large.jpg","https://static.inaturalist.org/photos/12735077/large.jpg","https://static.inaturalist.org/photos/74194730/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/116733258/large.jpg"],
     "commonName": "Brichard's Chalinochromis",
     "scientificName": "Chalinochromis brichardi",
     "adultSizeCm": 12,
@@ -27994,7 +27994,7 @@
   },
   {
     "id": "annectens-tropheus",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/f/fc/Tropheus_annectens.jpg"],
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/f/fc/Tropheus_annectens.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/106522766/large.jpg","https://inaturalist-open-data.s3.amazonaws.com/photos/106522595/large.jpg"],
     "commonName": "Annectens Tropheus",
     "scientificName": "Tropheus annectens",
     "adultSizeCm": 8,
