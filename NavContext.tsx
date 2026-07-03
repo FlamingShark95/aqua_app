@@ -17,6 +17,8 @@ type NavValue = {
   suggestFishForTank: (tankId: string) => void;
   // Open a tank's maintenance screen (rendered as an overlay, like the details).
   openTankCare: (tankId: string) => void;
+  // Open the fish comparison overlay for the current compare selection.
+  openCompare: () => void;
   suggestion: Suggestion | null;
 };
 
@@ -27,6 +29,7 @@ export function NavProvider({
   openPlant,
   suggestFishForTank,
   openTankCare,
+  openCompare,
   suggestion,
   children,
 }: {
@@ -34,12 +37,27 @@ export function NavProvider({
   openPlant: (plant: Plant) => void;
   suggestFishForTank: (tankId: string) => void;
   openTankCare: (tankId: string) => void;
+  openCompare: () => void;
   suggestion: Suggestion | null;
   children: ReactNode;
 }) {
   const value = useMemo(
-    () => ({ openFish, openPlant, suggestFishForTank, openTankCare, suggestion }),
-    [openFish, openPlant, suggestFishForTank, openTankCare, suggestion]
+    () => ({
+      openFish,
+      openPlant,
+      suggestFishForTank,
+      openTankCare,
+      openCompare,
+      suggestion,
+    }),
+    [
+      openFish,
+      openPlant,
+      suggestFishForTank,
+      openTankCare,
+      openCompare,
+      suggestion,
+    ]
   );
   return <NavContext.Provider value={value}>{children}</NavContext.Provider>;
 }

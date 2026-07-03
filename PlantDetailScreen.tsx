@@ -11,6 +11,7 @@ import { Plant } from "./plantData";
 import { PLANT_IMAGE_CREDITS, PLANT_THUMBS } from "./plantImages.generated";
 import { useTanks } from "./TankContext";
 import { useUnits } from "./UnitContext";
+import { useFavorites } from "./FavoritesContext";
 import { Counter } from "./Counter";
 import { FishImage } from "./FishImage";
 import { plantWarnings } from "./rules";
@@ -29,6 +30,8 @@ export default function PlantDetailScreen({
 }) {
   const { system } = useUnits();
   const { tanks, addPlantToTank, removePlantFromTank } = useTanks();
+  const { isFavoritePlant, toggleFavoritePlant } = useFavorites();
+  const favorite = isFavoritePlant(plant.id);
   const [page, setPage] = useState(0);
   const slideWidth = useWindowDimensions().width - 40;
   // 3:2 landscape gallery (height = ⅔ width); width drives horizontal paging.
@@ -65,9 +68,23 @@ export default function PlantDetailScreen({
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Pressable style={styles.backButton} onPress={onBack} hitSlop={8}>
-        <Text style={styles.backChevron}>‹</Text>
-      </Pressable>
+      <View style={styles.headerRow}>
+        <Pressable style={styles.backButton} onPress={onBack} hitSlop={8}>
+          <Text style={styles.backChevron}>‹</Text>
+        </Pressable>
+        <Pressable
+          style={styles.heartButton}
+          onPress={() => toggleFavoritePlant(plant.id)}
+          hitSlop={8}
+          accessibilityLabel={
+            favorite ? "Remove from favorites" : "Add to favorites"
+          }
+        >
+          <Text style={[styles.heart, favorite && styles.heartOn]}>
+            {favorite ? "♥" : "♡"}
+          </Text>
+        </Pressable>
+      </View>
 
       <View style={[styles.gallery, { height: slideHeight }]}>
         <ScrollView
@@ -207,6 +224,11 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingBottom: 48,
   },
+  headerRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
   backButton: {
     width: 40,
     height: 40,
@@ -221,6 +243,23 @@ const styles = StyleSheet.create({
     fontSize: 26,
     lineHeight: 28,
     marginTop: -2,
+  },
+  heartButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: COLORS.surface,
+    alignItems: "center",
+    justifyContent: "center",
+    marginBottom: 14,
+  },
+  heart: {
+    color: COLORS.muted,
+    fontSize: 22,
+    lineHeight: 24,
+  },
+  heartOn: {
+    color: COLORS.red,
   },
   gallery: {
     marginBottom: 16,

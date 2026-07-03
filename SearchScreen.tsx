@@ -1,4 +1,4 @@
-import { memo, useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Pressable,
   SectionList,
@@ -13,6 +13,10 @@ import { Counter } from "./Counter";
 import { FishImage } from "./FishImage";
 import { COLORS } from "./fishDisplay";
 import { useNav } from "./NavContext";
+import { useFavorites } from "./FavoritesContext";
+import { useCompare } from "./CompareContext";
+import { scoreEntry } from "./search";
+import { useRecentSearches } from "./recentSearches";
 import { FilterSheet } from "./FilterSheet";
 import { EmptyResults } from "./EmptyResults";
 import {
@@ -37,17 +41,27 @@ const FishRow = memo(function FishRow({
   count,
   issues,
   activeTank,
+  favorite,
+  inCompare,
+  compareDisabled,
   onOpen,
   onAdd,
   onRemove,
+  onToggleFavorite,
+  onToggleCompare,
 }: {
   fish: Fish;
   count: number;
   issues: string[] | null;
   activeTank: Tank | null;
+  favorite: boolean;
+  inCompare: boolean;
+  compareDisabled: boolean;
   onOpen: (fish: Fish) => void;
   onAdd: (tankId: string, fish: Fish) => void;
   onRemove: (tankId: string, fish: Fish) => void;
+  onToggleFavorite: (id: string) => void;
+  onToggleCompare: (id: string) => void;
 }) {
   return (
     <Pressable style={styles.row} onPress={() => onOpen(fish)}>
@@ -72,6 +86,37 @@ const FishRow = memo(function FishRow({
           </Text>
         )}
       </View>
+      <Pressable
+        style={styles.heartTap}
+        onPress={() => onToggleFavorite(fish.id)}
+        hitSlop={8}
+        accessibilityLabel={
+          favorite ? "Remove from favorites" : "Add to favorites"
+        }
+      >
+        <Text style={[styles.heart, favorite && styles.heartOn]}>
+          {favorite ? "♥" : "♡"}
+        </Text>
+      </Pressable>
+      <Pressable
+        style={styles.compareTap}
+        onPress={() => onToggleCompare(fish.id)}
+        disabled={compareDisabled}
+        hitSlop={8}
+        accessibilityLabel={
+          inCompare ? "Remove from comparison" : "Add to comparison"
+        }
+      >
+        <Text
+          style={[
+            styles.compareIcon,
+            inCompare && styles.compareIconOn,
+            compareDisabled && styles.compareIconDisabled,
+          ]}
+        >
+          ⇄
+        </Text>
+      </Pressable>
       {activeTank && (
         <Counter
           style={styles.addCluster}
@@ -104,13 +149,20 @@ const TIER_ORDER = { great: 0, workable: 1, poor: 2 } as const;
 
 export default function SearchScreen() {
   const [query, setQuery] = useState("");
+  const { recents, record, remove } = useRecentSearches(
+    "aqua_app.recentFishSearches"
+  );
   const [filters, setFilters] = useState<SelectedFilters>({});
   const [showFilters, setShowFilters] = useState(false);
   const [sortId, setSortId] = useState<SortId>("name");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
   const [fitsOnly, setFitsOnly] = useState(false);
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
   const { system } = useUnits();
   const { openFish, suggestion } = useNav();
+  const { isFavoriteFish, toggleFavoriteFish, favoriteFishIds } = useFavorites();
+  const { has: inCompare, toggle: toggleCompare, canAdd: canCompareMore } =
+    useCompare();
   const {
     tanks,
     activeTank,
@@ -150,19 +202,47 @@ export default function SearchScreen() {
     );
   }, [activeTank, system]);
 
-  // Substring match on either name, AND every active filter category, AND
-  // (when the fits-only chip is on) zero compatibility issues.
+  // Fuzzy relevance score per fish for the current query (typo-tolerant, ranks
+  // exact > prefix > substring > close typo). Null map when the box is empty —
+  // then everything matches and the chosen sort mode applies. Rebuilt only on
+  // query change.
+  const scoreById = useMemo(() => {
+    const q = query.trim();
+    if (!q) return null;
+    const map = new Map<string, number>();
+    for (const fish of AVAILABLE_FISH) {
+      const s = scoreEntry(q, fish.commonName, fish.scientificName);
+      if (s != null) map.set(fish.id, s);
+    }
+    return map;
+  }, [query]);
+
+  // A fish passes when it matches the query (fuzzy), AND every active filter
+  // category, AND (when the chips are on) fits the tank / is a favorite.
   const filteredFish = useMemo(() => {
-    const q = query.trim().toLowerCase();
     return AVAILABLE_FISH.filter(
       (fish) =>
-        (fish.commonName.toLowerCase().includes(q) ||
-          fish.scientificName.toLowerCase().includes(q)) &&
+        (!scoreById || scoreById.has(fish.id)) &&
         matchesFilters(fish, filters) &&
-        (!fitsOnly || !issuesById || issuesById.get(fish.id)?.length === 0)
+        (!fitsOnly || !issuesById || issuesById.get(fish.id)?.length === 0) &&
+        (!favoritesOnly || favoriteFishIds.has(fish.id))
     );
-  }, [query, filters, fitsOnly, issuesById]);
+  }, [scoreById, filters, fitsOnly, favoritesOnly, favoriteFishIds, issuesById]);
   const activeCount = countActiveFilters(filters);
+
+  // Remember the term when a search actually leads somewhere (a result opened).
+  // Read the live query from a ref so the row callback stays referentially
+  // stable — otherwise every keystroke would re-render all rows.
+  const queryRef = useRef(query);
+  queryRef.current = query;
+  const openFishAndRecord = useCallback(
+    (fish: Fish) => {
+      const q = queryRef.current.trim();
+      if (q) record(q);
+      openFish(fish);
+    },
+    [record, openFish]
+  );
 
   // "Surprise me": open a random fish from the current result set (or the whole
   // catalog if the search/filters match nothing), for browsing inspiration.
@@ -184,6 +264,15 @@ export default function SearchScreen() {
 
   // Sort by the active mode, then group into sections by that mode's key.
   const sections = useMemo(() => {
+    // A query is active → order by relevance (best matches first) in a single
+    // section, overriding the sort chips (that's the point of searching).
+    if (scoreById) {
+      const sorted = [...filteredFish].sort((a, b) => {
+        const d = (scoreById.get(b.id) ?? 0) - (scoreById.get(a.id) ?? 0);
+        return d !== 0 ? d : a.commonName.localeCompare(b.commonName);
+      });
+      return [{ key: "Best matches", data: sorted }];
+    }
     if (fitScores) {
       const sorted = [...filteredFish].sort((a, b) => {
         const fa = fitScores.get(a.id)!;
@@ -205,7 +294,7 @@ export default function SearchScreen() {
       sortDir === "asc" ? sortMode.compare(a, b) : -sortMode.compare(a, b)
     );
     return groupSections(sorted, sortMode.sectionKey);
-  }, [filteredFish, effectiveSortId, sortDir, fitScores]);
+  }, [filteredFish, effectiveSortId, sortDir, fitScores, scoreById]);
 
   // Per-species count in the active tank, so rows don't scan the stock list.
   const countBySpeciesId = useMemo(
@@ -277,7 +366,43 @@ export default function SearchScreen() {
         )}
       </View>
 
+      {query.trim() === "" && recents.length > 0 && (
+        <View style={styles.recentRow}>
+          <Text style={styles.sortLabel}>Recent</Text>
+          {recents.map((term) => (
+            <Pressable
+              key={term}
+              style={styles.recentChip}
+              onPress={() => setQuery(term)}
+            >
+              <Text style={styles.recentChipText}>{term}</Text>
+              <Pressable
+                onPress={() => remove(term)}
+                hitSlop={8}
+                accessibilityLabel={`Remove ${term} from recent searches`}
+              >
+                <Text style={styles.recentX}>✕</Text>
+              </Pressable>
+            </Pressable>
+          ))}
+        </View>
+      )}
+
       <View style={styles.sortRow}>
+        <Pressable
+          style={[styles.sortChip, favoritesOnly && styles.favChipActive]}
+          onPress={() => setFavoritesOnly((v) => !v)}
+        >
+          <Text
+            style={[
+              styles.sortChipText,
+              favoritesOnly && styles.sortChipTextActive,
+            ]}
+          >
+            {favoritesOnly ? "♥" : "♡"} Favorites
+            {favoriteFishIds.size > 0 ? ` (${favoriteFishIds.size})` : ""}
+          </Text>
+        </Pressable>
         <Text style={styles.sortLabel}>Sort</Text>
         {SORT_MODES.map((mode) => {
           const active = mode.id === effectiveSortId;
@@ -374,11 +499,12 @@ export default function SearchScreen() {
               : "No fish match these filters"
           }
           onClear={
-            query.trim() || activeCount > 0 || fitsOnly
+            query.trim() || activeCount > 0 || fitsOnly || favoritesOnly
               ? () => {
                   setQuery("");
                   setFilters({});
                   setFitsOnly(false);
+                  setFavoritesOnly(false);
                 }
               : undefined
           }
@@ -393,9 +519,14 @@ export default function SearchScreen() {
           count={countBySpeciesId.get(item.id) ?? 0}
           issues={issuesById?.get(item.id) ?? null}
           activeTank={activeTank}
-          onOpen={openFish}
+          favorite={isFavoriteFish(item.id)}
+          inCompare={inCompare(item.id)}
+          compareDisabled={!inCompare(item.id) && !canCompareMore}
+          onOpen={openFishAndRecord}
           onAdd={addFishToTank}
           onRemove={removeFishFromTank}
+          onToggleFavorite={toggleFavoriteFish}
+          onToggleCompare={toggleCompare}
         />
       )}
     />
@@ -522,6 +653,32 @@ const styles = StyleSheet.create({
     gap: 8,
     marginBottom: 8,
   },
+  recentRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    flexWrap: "wrap",
+    gap: 8,
+    marginBottom: 10,
+  },
+  recentChip: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+    paddingVertical: 6,
+    paddingHorizontal: 12,
+    borderRadius: 999,
+    backgroundColor: COLORS.surface,
+  },
+  recentChipText: {
+    color: COLORS.soft,
+    fontSize: 13,
+    fontWeight: "600",
+  },
+  recentX: {
+    color: COLORS.muted,
+    fontSize: 12,
+    fontWeight: "bold",
+  },
   sortLabel: {
     color: COLORS.muted,
     fontSize: 13,
@@ -590,6 +747,36 @@ const styles = StyleSheet.create({
   },
   addCluster: {
     marginLeft: 8,
+  },
+  heartTap: {
+    paddingHorizontal: 4,
+    marginLeft: 4,
+  },
+  heart: {
+    color: COLORS.muted,
+    fontSize: 20,
+  },
+  heartOn: {
+    color: COLORS.red,
+  },
+  compareTap: {
+    paddingHorizontal: 4,
+    marginLeft: 2,
+  },
+  compareIcon: {
+    color: COLORS.muted,
+    fontSize: 19,
+    fontWeight: "bold",
+  },
+  compareIconOn: {
+    color: COLORS.accent,
+  },
+  compareIconDisabled: {
+    opacity: 0.3,
+  },
+  favChipActive: {
+    backgroundColor: COLORS.red,
+    borderColor: COLORS.red,
   },
   chevron: {
     color: COLORS.muted,

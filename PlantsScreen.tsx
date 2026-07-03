@@ -1,4 +1,4 @@
-import { memo, useMemo, useState } from "react";
+import { memo, useCallback, useMemo, useRef, useState } from "react";
 import {
   Pressable,
   SectionList,
@@ -29,6 +29,9 @@ import {
   PlantSortId,
 } from "./plantSort";
 import { useNav } from "./NavContext";
+import { useFavorites } from "./FavoritesContext";
+import { scoreEntry } from "./search";
+import { useRecentSearches } from "./recentSearches";
 import { useUnits } from "./UnitContext";
 import { useTanks } from "./TankContext";
 import { plantWarnings, scorePlantForTank } from "./rules";
@@ -40,17 +43,21 @@ const PlantRow = memo(function PlantRow({
   count,
   issues,
   activeTank,
+  favorite,
   onOpen,
   onAdd,
   onRemove,
+  onToggleFavorite,
 }: {
   plant: Plant;
   count: number;
   issues: string[] | null;
   activeTank: Tank | null;
+  favorite: boolean;
   onOpen: (plant: Plant) => void;
   onAdd: (tankId: string, plant: Plant) => void;
   onRemove: (tankId: string, plant: Plant) => void;
+  onToggleFavorite: (id: string) => void;
 }) {
   return (
     <Pressable style={styles.row} onPress={() => onOpen(plant)}>
@@ -76,6 +83,18 @@ const PlantRow = memo(function PlantRow({
           </Text>
         )}
       </View>
+      <Pressable
+        style={styles.heartTap}
+        onPress={() => onToggleFavorite(plant.id)}
+        hitSlop={8}
+        accessibilityLabel={
+          favorite ? "Remove from favorites" : "Add to favorites"
+        }
+      >
+        <Text style={[styles.heart, favorite && styles.heartOn]}>
+          {favorite ? "♥" : "♡"}
+        </Text>
+      </Pressable>
       {activeTank && (
         <Counter
           style={styles.addCluster}
@@ -108,13 +127,19 @@ const TIER_ORDER = { great: 0, workable: 1, poor: 2 } as const;
 
 export default function PlantsScreen() {
   const [query, setQuery] = useState("");
+  const { recents, record, remove } = useRecentSearches(
+    "aqua_app.recentPlantSearches"
+  );
   const [filters, setFilters] = useState<SelectedPlantFilters>({});
   const [showFilters, setShowFilters] = useState(false);
   const [sortId, setSortId] = useState<PlantSortId>("name");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
   const [suitsOnly, setSuitsOnly] = useState(false);
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
   const { system } = useUnits();
   const { openPlant } = useNav();
+  const { isFavoritePlant, toggleFavoritePlant, favoritePlantIds } =
+    useFavorites();
   const {
     tanks,
     activeTank,
@@ -136,18 +161,44 @@ export default function PlantsScreen() {
   const effectiveSortId: PlantSortId =
     sortId === "fit" && !activeTank ? "name" : sortId;
 
-  // Name substring + active filter chips (OR within a category, AND across) +
-  // (when the suits-only chip is on) zero suitability issues for the tank.
+  // Fuzzy relevance score per plant for the current query (typo-tolerant).
+  // Null map when the box is empty — then everything matches and the chosen
+  // sort mode applies. Rebuilt only on query change.
+  const scoreById = useMemo(() => {
+    const q = query.trim();
+    if (!q) return null;
+    const map = new Map<string, number>();
+    for (const p of AVAILABLE_PLANTS) {
+      const s = scoreEntry(q, p.commonName, p.scientificName);
+      if (s != null) map.set(p.id, s);
+    }
+    return map;
+  }, [query]);
+
+  // Fuzzy query match + active filter chips (OR within a category, AND across)
+  // + (when the chips are on) suits-tank / is-favorite.
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
     return AVAILABLE_PLANTS.filter(
       (p) =>
-        (p.commonName.toLowerCase().includes(q) ||
-          p.scientificName.toLowerCase().includes(q)) &&
+        (!scoreById || scoreById.has(p.id)) &&
         matchesPlantFilters(p, filters) &&
-        (!suitsOnly || !issuesById || issuesById.get(p.id)?.length === 0)
+        (!suitsOnly || !issuesById || issuesById.get(p.id)?.length === 0) &&
+        (!favoritesOnly || favoritePlantIds.has(p.id))
     );
-  }, [query, filters, suitsOnly, issuesById]);
+  }, [scoreById, filters, suitsOnly, favoritesOnly, favoritePlantIds, issuesById]);
+
+  // Remember the term when a search leads to opening a result. Live query via a
+  // ref so the row callback stays stable (no re-render per keystroke).
+  const queryRef = useRef(query);
+  queryRef.current = query;
+  const openPlantAndRecord = useCallback(
+    (plant: Plant) => {
+      const q = queryRef.current.trim();
+      if (q) record(q);
+      openPlant(plant);
+    },
+    [record, openPlant]
+  );
 
   // "Surprise me": open a random plant from the current result set (or the
   // whole catalog if nothing matches), for browsing inspiration.
@@ -166,6 +217,15 @@ export default function PlantsScreen() {
 
   // Sort by the active mode, then group into sections by that mode's key.
   const sections = useMemo(() => {
+    // A query is active → order by relevance (best matches first) in a single
+    // section, overriding the sort chips.
+    if (scoreById) {
+      const sorted = [...filtered].sort((a, b) => {
+        const d = (scoreById.get(b.id) ?? 0) - (scoreById.get(a.id) ?? 0);
+        return d !== 0 ? d : a.commonName.localeCompare(b.commonName);
+      });
+      return [{ key: "Best matches", data: sorted }];
+    }
     if (fitScores) {
       const sorted = [...filtered].sort((a, b) => {
         const fa = fitScores.get(a.id)!;
@@ -188,7 +248,7 @@ export default function PlantsScreen() {
       sortDir === "asc" ? sortMode.compare(a, b) : -sortMode.compare(a, b)
     );
     return groupSections(sorted, sortMode.sectionKey);
-  }, [filtered, effectiveSortId, sortDir, fitScores]);
+  }, [filtered, effectiveSortId, sortDir, fitScores, scoreById]);
 
   const countByPlantId = useMemo(
     () => new Map(activeTank?.plants.map((e) => [e.plantId, e.count]) ?? []),
@@ -256,7 +316,43 @@ export default function PlantsScreen() {
         </Pressable>
       </View>
 
+      {query.trim() === "" && recents.length > 0 && (
+        <View style={styles.recentRow}>
+          <Text style={styles.sortLabel}>Recent</Text>
+          {recents.map((term) => (
+            <Pressable
+              key={term}
+              style={styles.recentChip}
+              onPress={() => setQuery(term)}
+            >
+              <Text style={styles.recentChipText}>{term}</Text>
+              <Pressable
+                onPress={() => remove(term)}
+                hitSlop={8}
+                accessibilityLabel={`Remove ${term} from recent searches`}
+              >
+                <Text style={styles.recentX}>✕</Text>
+              </Pressable>
+            </Pressable>
+          ))}
+        </View>
+      )}
+
       <View style={styles.sortRow}>
+        <Pressable
+          style={[styles.sortChip, favoritesOnly && styles.favChipActive]}
+          onPress={() => setFavoritesOnly((v) => !v)}
+        >
+          <Text
+            style={[
+              styles.sortChipText,
+              favoritesOnly && styles.sortChipTextActive,
+            ]}
+          >
+            {favoritesOnly ? "♥" : "♡"} Favorites
+            {favoritePlantIds.size > 0 ? ` (${favoritePlantIds.size})` : ""}
+          </Text>
+        </Pressable>
         <Text style={styles.sortLabel}>Sort</Text>
         {PLANT_SORT_MODES.map((mode) => {
           const active = mode.id === effectiveSortId;
@@ -353,11 +449,15 @@ export default function PlantsScreen() {
                 : "No plants match these filters"
             }
             onClear={
-              query.trim() || activeFilterCount > 0 || suitsOnly
+              query.trim() ||
+              activeFilterCount > 0 ||
+              suitsOnly ||
+              favoritesOnly
                 ? () => {
                     setQuery("");
                     setFilters({});
                     setSuitsOnly(false);
+                    setFavoritesOnly(false);
                   }
                 : undefined
             }
@@ -372,9 +472,11 @@ export default function PlantsScreen() {
             count={countByPlantId.get(item.id) ?? 0}
             issues={issuesById?.get(item.id) ?? null}
             activeTank={activeTank}
-            onOpen={openPlant}
+            favorite={isFavoritePlant(item.id)}
+            onOpen={openPlantAndRecord}
             onAdd={addPlantToTank}
             onRemove={removePlantFromTank}
+            onToggleFavorite={toggleFavoritePlant}
           />
         )}
       />
@@ -496,6 +598,32 @@ const styles = StyleSheet.create({
     gap: 8,
     marginBottom: 8,
   },
+  recentRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    flexWrap: "wrap",
+    gap: 8,
+    marginBottom: 10,
+  },
+  recentChip: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+    paddingVertical: 6,
+    paddingHorizontal: 12,
+    borderRadius: 999,
+    backgroundColor: COLORS.surface,
+  },
+  recentChipText: {
+    color: COLORS.soft,
+    fontSize: 13,
+    fontWeight: "600",
+  },
+  recentX: {
+    color: COLORS.muted,
+    fontSize: 12,
+    fontWeight: "bold",
+  },
   sortLabel: {
     color: COLORS.muted,
     fontSize: 13,
@@ -564,6 +692,21 @@ const styles = StyleSheet.create({
   },
   addCluster: {
     marginLeft: 8,
+  },
+  heartTap: {
+    paddingHorizontal: 4,
+    marginLeft: 4,
+  },
+  heart: {
+    color: COLORS.muted,
+    fontSize: 20,
+  },
+  heartOn: {
+    color: COLORS.red,
+  },
+  favChipActive: {
+    backgroundColor: COLORS.red,
+    borderColor: COLORS.red,
   },
   chevron: {
     color: COLORS.muted,

@@ -3,6 +3,8 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { TankProvider } from "./TankContext";
 import { UnitProvider } from "./UnitContext";
 import { MaintenanceProvider } from "./MaintenanceContext";
+import { FavoritesProvider } from "./FavoritesContext";
+import { CompareProvider } from "./CompareContext";
 import { NavProvider, Suggestion } from "./NavContext";
 import { Fish } from "./fishData";
 import { Plant } from "./plantData";
@@ -15,6 +17,8 @@ import SettingsScreen from "./SettingsScreen";
 import FishDetailScreen from "./FishDetailScreen";
 import PlantDetailScreen from "./PlantDetailScreen";
 import TankMaintenanceScreen from "./TankMaintenanceScreen";
+import CompareScreen from "./CompareScreen";
+import { CompareBar } from "./CompareBar";
 
 type Tab = "tanks" | "fish" | "plants" | "care" | "settings";
 
@@ -35,6 +39,8 @@ export default function App() {
   const [selectedPlant, setSelectedPlant] = useState<Plant | null>(null);
   // The open tank-maintenance overlay, if any (by tank id).
   const [careTankId, setCareTankId] = useState<string | null>(null);
+  // Whether the fish comparison overlay is open.
+  const [compareOpen, setCompareOpen] = useState(false);
   // Pending "suggest fish for tank X" request, consumed by SearchScreen.
   const [suggestion, setSuggestion] = useState<Suggestion | null>(null);
 
@@ -42,6 +48,7 @@ export default function App() {
     setSelectedFish(null);
     setSelectedPlant(null);
     setCareTankId(null);
+    setCompareOpen(false);
   };
 
   // Switching tabs also dismisses an open detail.
@@ -68,6 +75,8 @@ export default function App() {
     setCareTankId(tankId);
   }, []);
 
+  const openCompare = useCallback(() => setCompareOpen(true), []);
+
   const suggestFishForTank = useCallback((tankId: string) => {
     setSelectedFish(null);
     setSelectedPlant(null);
@@ -79,11 +88,14 @@ export default function App() {
     <UnitProvider>
       <TankProvider>
         <MaintenanceProvider>
+          <FavoritesProvider>
+          <CompareProvider>
           <NavProvider
             openFish={openFish}
             openPlant={openPlant}
             suggestFishForTank={suggestFishForTank}
             openTankCare={openTankCare}
+            openCompare={openCompare}
             suggestion={suggestion}
           >
           <View style={styles.app}>
@@ -99,6 +111,9 @@ export default function App() {
               ) : (
                 <SettingsScreen />
               )}
+              {/* Floating compare bar, over the list tabs. Rendered before the
+                  detail overlays so their absoluteFill covers it. */}
+              <CompareBar />
               {selectedFish && (
                 <View style={StyleSheet.absoluteFill}>
                   <FishDetailScreen
@@ -123,6 +138,11 @@ export default function App() {
                   />
                 </View>
               )}
+              {compareOpen && (
+                <View style={StyleSheet.absoluteFill}>
+                  <CompareScreen onBack={() => setCompareOpen(false)} />
+                </View>
+              )}
             </View>
 
             <View style={styles.tabBar}>
@@ -145,6 +165,8 @@ export default function App() {
             </View>
           </View>
           </NavProvider>
+          </CompareProvider>
+          </FavoritesProvider>
         </MaintenanceProvider>
       </TankProvider>
     </UnitProvider>

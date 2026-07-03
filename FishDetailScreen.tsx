@@ -11,6 +11,8 @@ import { Fish, FISH_BY_ID } from "./fishData";
 import { FISH_IMAGE_CREDITS, FISH_THUMBS } from "./fishImages.generated";
 import { useTanks } from "./TankContext";
 import { useUnits } from "./UnitContext";
+import { useFavorites } from "./FavoritesContext";
+import { useCompare } from "./CompareContext";
 import { Counter } from "./Counter";
 import { FishImage } from "./FishImage";
 import { previewFishInTank } from "./rules";
@@ -35,6 +37,11 @@ export default function FishDetailScreen({
 }) {
   const { system } = useUnits();
   const { tanks, addFishToTank, removeFishFromTank } = useTanks();
+  const { isFavoriteFish, toggleFavoriteFish } = useFavorites();
+  const favorite = isFavoriteFish(fish.id);
+  const { has: inCompareSet, toggle: toggleCompare, canAdd } = useCompare();
+  const inCompare = inCompareSet(fish.id);
+  const compareDisabled = !inCompare && !canAdd;
   const [page, setPage] = useState(0);
   // Slide width = screen width minus content padding (drives horizontal paging).
   // From the hook (not a module constant) so rotation re-sizes the gallery.
@@ -98,9 +105,44 @@ export default function FishDetailScreen({
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Pressable style={styles.backButton} onPress={onBack} hitSlop={8}>
-        <Text style={styles.backChevron}>‹</Text>
-      </Pressable>
+      <View style={styles.headerRow}>
+        <Pressable style={styles.backButton} onPress={onBack} hitSlop={8}>
+          <Text style={styles.backChevron}>‹</Text>
+        </Pressable>
+        <View style={styles.headerActions}>
+          <Pressable
+            style={[
+              styles.compareButton,
+              inCompare && styles.compareButtonOn,
+              compareDisabled && styles.compareButtonDisabled,
+            ]}
+            onPress={() => toggleCompare(fish.id)}
+            disabled={compareDisabled}
+            hitSlop={8}
+            accessibilityLabel={
+              inCompare ? "Remove from comparison" : "Add to comparison"
+            }
+          >
+            <Text
+              style={[styles.compareText, inCompare && styles.compareTextOn]}
+            >
+              ⇄ {inCompare ? "Comparing" : "Compare"}
+            </Text>
+          </Pressable>
+          <Pressable
+            style={styles.heartButton}
+            onPress={() => toggleFavoriteFish(fish.id)}
+            hitSlop={8}
+            accessibilityLabel={
+              favorite ? "Remove from favorites" : "Add to favorites"
+            }
+          >
+            <Text style={[styles.heart, favorite && styles.heartOn]}>
+              {favorite ? "♥" : "♡"}
+            </Text>
+          </Pressable>
+        </View>
+      </View>
 
       <View style={[styles.gallery, { height: slideHeight }]}>
         <ScrollView
@@ -255,6 +297,39 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingBottom: 48,
   },
+  headerRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
+  headerActions: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    marginBottom: 14,
+  },
+  compareButton: {
+    height: 40,
+    paddingHorizontal: 14,
+    borderRadius: 20,
+    backgroundColor: COLORS.surface,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  compareButtonOn: {
+    backgroundColor: COLORS.accent,
+  },
+  compareButtonDisabled: {
+    opacity: 0.4,
+  },
+  compareText: {
+    color: COLORS.link,
+    fontSize: 14,
+    fontWeight: "bold",
+  },
+  compareTextOn: {
+    color: "white",
+  },
   backButton: {
     width: 40,
     height: 40,
@@ -269,6 +344,22 @@ const styles = StyleSheet.create({
     fontSize: 26,
     lineHeight: 28,
     marginTop: -2,
+  },
+  heartButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: COLORS.surface,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  heart: {
+    color: COLORS.muted,
+    fontSize: 22,
+    lineHeight: 24,
+  },
+  heartOn: {
+    color: COLORS.red,
   },
   gallery: {
     marginBottom: 16,

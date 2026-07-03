@@ -12,5 +12,5 @@
     "skipLibCheck": true,
     "outDir": ".test-dist"
   },
-  "include": ["rules.ts", "maintenance.ts"]
+  "include": ["rules.ts", "maintenance.ts", "search.ts"]
 }
