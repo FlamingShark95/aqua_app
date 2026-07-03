@@ -19,7 +19,11 @@ type TankContextValue = {
   activeTankId: string | null;
   activeTank: Tank | null;
   setActiveTankId: (id: string) => void;
-  createTank: (props: Omit<Tank, "id" | "stock" | "plants">) => void;
+  createTank: (
+    props: Omit<Tank, "id" | "stock" | "plants">,
+    initialStock?: StockEntry[],
+    initialPlants?: PlantEntry[]
+  ) => void;
   updateTank: (
     id: string,
     patch: Partial<Omit<Tank, "id" | "stock" | "plants">>
@@ -133,9 +137,18 @@ export function TankProvider({ children }: { children: ReactNode }) {
   }, [tanks, loaded]);
 
   const createTank = useCallback(
-    (props: Omit<Tank, "id" | "stock" | "plants">) => {
+    (
+      props: Omit<Tank, "id" | "stock" | "plants">,
+      initialStock: StockEntry[] = [],
+      initialPlants: PlantEntry[] = []
+    ) => {
       const id = `tank-${nextId.current++}`;
-      const tank: Tank = { ...props, id, stock: [], plants: [] };
+      const tank: Tank = {
+        ...props,
+        id,
+        stock: initialStock,
+        plants: initialPlants,
+      };
       setTanks((prev) => [...prev, tank]);
       setActiveTankId(id);
     },

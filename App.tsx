@@ -19,6 +19,7 @@ import PlantDetailScreen from "./PlantDetailScreen";
 import TankMaintenanceScreen from "./TankMaintenanceScreen";
 import CompareScreen from "./CompareScreen";
 import { CompareBar } from "./CompareBar";
+import TankWizardScreen from "./TankWizardScreen";
 
 type Tab = "tanks" | "fish" | "plants" | "care" | "settings";
 
@@ -41,6 +42,8 @@ export default function App() {
   const [careTankId, setCareTankId] = useState<string | null>(null);
   // Whether the fish comparison overlay is open.
   const [compareOpen, setCompareOpen] = useState(false);
+  // Whether the guided tank-setup wizard overlay is open.
+  const [wizardOpen, setWizardOpen] = useState(false);
   // Pending "suggest fish for tank X" request, consumed by SearchScreen.
   const [suggestion, setSuggestion] = useState<Suggestion | null>(null);
 
@@ -49,6 +52,7 @@ export default function App() {
     setSelectedPlant(null);
     setCareTankId(null);
     setCompareOpen(false);
+    setWizardOpen(false);
   };
 
   // Switching tabs also dismisses an open detail.
@@ -76,6 +80,7 @@ export default function App() {
   }, []);
 
   const openCompare = useCallback(() => setCompareOpen(true), []);
+  const openTankWizard = useCallback(() => setWizardOpen(true), []);
 
   const suggestFishForTank = useCallback((tankId: string) => {
     setSelectedFish(null);
@@ -96,6 +101,7 @@ export default function App() {
             suggestFishForTank={suggestFishForTank}
             openTankCare={openTankCare}
             openCompare={openCompare}
+            openTankWizard={openTankWizard}
             suggestion={suggestion}
           >
           <View style={styles.app}>
@@ -141,6 +147,11 @@ export default function App() {
               {compareOpen && (
                 <View style={StyleSheet.absoluteFill}>
                   <CompareScreen onBack={() => setCompareOpen(false)} />
+                </View>
+              )}
+              {wizardOpen && (
+                <View style={StyleSheet.absoluteFill}>
+                  <TankWizardScreen onBack={() => setWizardOpen(false)} />
                 </View>
               )}
             </View>

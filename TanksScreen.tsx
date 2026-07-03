@@ -10,6 +10,7 @@ import {
 import { LightLevel } from "./fishData";
 import { useTanks } from "./TankContext";
 import { useUnits } from "./UnitContext";
+import { useNav } from "./NavContext";
 import { TankCard } from "./TankCard";
 import { COLORS } from "./fishDisplay";
 import {
@@ -23,6 +24,7 @@ import {
 export default function TanksScreen() {
   const { tanks, createTank } = useTanks();
   const { system } = useUnits();
+  const { openTankWizard } = useNav();
   const labels = unitLabels(system);
 
   // Local form state for the "New tank" form. Kept as strings because that's
@@ -68,6 +70,13 @@ export default function TanksScreen() {
       {tanks.map((tank) => (
         <TankCard key={tank.id} tank={tank} />
       ))}
+
+      <Pressable style={styles.wizardButton} onPress={openTankWizard}>
+        <Text style={styles.wizardButtonText}>✨ Guided setup</Text>
+        <Text style={styles.wizardButtonSub}>
+          Build a tank + a matched starter stocking
+        </Text>
+      </Pressable>
 
       <Text style={styles.subtitle}>New tank</Text>
       <TextInput
@@ -172,6 +181,25 @@ const styles = StyleSheet.create({
     color: "white",
     marginTop: 24,
     marginBottom: 8,
+  },
+  wizardButton: {
+    backgroundColor: COLORS.surface,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: COLORS.accent,
+    paddingVertical: 14,
+    paddingHorizontal: 16,
+    marginTop: 4,
+  },
+  wizardButtonText: {
+    color: COLORS.accent,
+    fontSize: 16,
+    fontWeight: "bold",
+  },
+  wizardButtonSub: {
+    color: COLORS.soft,
+    fontSize: 13,
+    marginTop: 3,
   },
   lightRow: {
     flexDirection: "row",

@@ -19,6 +19,8 @@ type NavValue = {
   openTankCare: (tankId: string) => void;
   // Open the fish comparison overlay for the current compare selection.
   openCompare: () => void;
+  // Open the guided tank-setup wizard overlay.
+  openTankWizard: () => void;
   suggestion: Suggestion | null;
 };
 
@@ -30,6 +32,7 @@ export function NavProvider({
   suggestFishForTank,
   openTankCare,
   openCompare,
+  openTankWizard,
   suggestion,
   children,
 }: {
@@ -38,6 +41,7 @@ export function NavProvider({
   suggestFishForTank: (tankId: string) => void;
   openTankCare: (tankId: string) => void;
   openCompare: () => void;
+  openTankWizard: () => void;
   suggestion: Suggestion | null;
   children: ReactNode;
 }) {
@@ -48,6 +52,7 @@ export function NavProvider({
       suggestFishForTank,
       openTankCare,
       openCompare,
+      openTankWizard,
       suggestion,
     }),
     [
@@ -56,6 +61,7 @@ export function NavProvider({
       suggestFishForTank,
       openTankCare,
       openCompare,
+      openTankWizard,
       suggestion,
     ]
   );
