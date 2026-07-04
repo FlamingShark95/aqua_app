@@ -9,6 +9,7 @@ import {
   View,
 } from "react-native";
 import { useUnits } from "./UnitContext";
+import { useNav } from "./NavContext";
 import { COLORS } from "./fishDisplay";
 import {
   applyFeedReminder,
@@ -37,6 +38,7 @@ const DAYS: { n: number; label: string }[] = [
 
 export default function SettingsScreen() {
   const { system, setSystem } = useUnits();
+  const { openOnboarding } = useNav();
 
   const [reminder, setReminder] = useState<FeedReminder>(DEFAULT_REMINDER);
   const [customTime, setCustomTime] = useState("");
@@ -233,6 +235,12 @@ export default function SettingsScreen() {
           </Text>
         )}
       </View>
+
+      <Text style={styles.sectionTitle}>About</Text>
+      <Pressable style={styles.linkRow} onPress={openOnboarding}>
+        <Text style={styles.linkRowText}>Show intro again</Text>
+        <Text style={styles.linkRowChevron}>›</Text>
+      </Pressable>
     </ScrollView>
   );
 }
@@ -291,6 +299,24 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: 14,
     marginBottom: 16,
+  },
+  linkRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    backgroundColor: COLORS.surface,
+    borderRadius: 12,
+    paddingVertical: 14,
+    paddingHorizontal: 14,
+  },
+  linkRowText: {
+    color: COLORS.link,
+    fontSize: 16,
+    fontWeight: "600",
+  },
+  linkRowChevron: {
+    color: COLORS.muted,
+    fontSize: 22,
   },
   switchRow: {
     flexDirection: "row",

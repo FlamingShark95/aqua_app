@@ -21,6 +21,8 @@ type NavValue = {
   openCompare: () => void;
   // Open the guided tank-setup wizard overlay.
   openTankWizard: () => void;
+  // Replay the first-run onboarding intro (from Settings).
+  openOnboarding: () => void;
   suggestion: Suggestion | null;
 };
 
@@ -33,6 +35,7 @@ export function NavProvider({
   openTankCare,
   openCompare,
   openTankWizard,
+  openOnboarding,
   suggestion,
   children,
 }: {
@@ -42,6 +45,7 @@ export function NavProvider({
   openTankCare: (tankId: string) => void;
   openCompare: () => void;
   openTankWizard: () => void;
+  openOnboarding: () => void;
   suggestion: Suggestion | null;
   children: ReactNode;
 }) {
@@ -53,6 +57,7 @@ export function NavProvider({
       openTankCare,
       openCompare,
       openTankWizard,
+      openOnboarding,
       suggestion,
     }),
     [
@@ -62,6 +67,7 @@ export function NavProvider({
       openTankCare,
       openCompare,
       openTankWizard,
+      openOnboarding,
       suggestion,
     ]
   );

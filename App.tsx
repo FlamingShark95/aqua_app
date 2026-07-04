@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { TankProvider } from "./TankContext";
 import { UnitProvider } from "./UnitContext";
@@ -20,6 +20,8 @@ import TankMaintenanceScreen from "./TankMaintenanceScreen";
 import CompareScreen from "./CompareScreen";
 import { CompareBar } from "./CompareBar";
 import TankWizardScreen from "./TankWizardScreen";
+import OnboardingScreen from "./OnboardingScreen";
+import { loadOnboardingSeen, markOnboardingSeen } from "./onboarding";
 
 type Tab = "tanks" | "fish" | "plants" | "care" | "settings";
 
@@ -44,8 +46,23 @@ export default function App() {
   const [compareOpen, setCompareOpen] = useState(false);
   // Whether the guided tank-setup wizard overlay is open.
   const [wizardOpen, setWizardOpen] = useState(false);
+  // First-run intro: shown once (until dismissed) on a fresh install, replayable
+  // from Settings. Stays hidden until the saved flag loads, to avoid a flash.
+  const [onboardingVisible, setOnboardingVisible] = useState(false);
   // Pending "suggest fish for tank X" request, consumed by SearchScreen.
   const [suggestion, setSuggestion] = useState<Suggestion | null>(null);
+
+  useEffect(() => {
+    loadOnboardingSeen().then((seen) => {
+      if (!seen) setOnboardingVisible(true);
+    });
+  }, []);
+
+  const dismissOnboarding = useCallback(() => {
+    setOnboardingVisible(false);
+    markOnboardingSeen();
+  }, []);
+  const openOnboarding = useCallback(() => setOnboardingVisible(true), []);
 
   const closeDetails = () => {
     setSelectedFish(null);
@@ -102,6 +119,7 @@ export default function App() {
             openTankCare={openTankCare}
             openCompare={openCompare}
             openTankWizard={openTankWizard}
+            openOnboarding={openOnboarding}
             suggestion={suggestion}
           >
           <View style={styles.app}>
@@ -174,6 +192,13 @@ export default function App() {
                 </Pressable>
               ))}
             </View>
+
+            {/* First-run intro, over everything including the tab bar. */}
+            {onboardingVisible && (
+              <View style={StyleSheet.absoluteFill}>
+                <OnboardingScreen onDone={dismissOnboarding} />
+              </View>
+            )}
           </View>
           </NavProvider>
           </CompareProvider>
