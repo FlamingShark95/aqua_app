@@ -11,6 +11,7 @@ import { useTanks } from "./TankContext";
 import { useUnits } from "./UnitContext";
 import { useMaintenance } from "./MaintenanceContext";
 import { TrendChart } from "./TrendChart";
+import { WaterChangeCalculator } from "./WaterChangeCalculator";
 import { COLORS } from "./fishDisplay";
 import {
   dueLabel,
@@ -378,6 +379,19 @@ export default function TankMaintenanceScreen({
             </View>
           );
         })
+      )}
+
+      {/* ---------------------------------------------------------------- */}
+      {/* Water change calculator */}
+      {/* ---------------------------------------------------------------- */}
+      {tank && (
+        <>
+          <Text style={styles.sectionTitle}>Water change</Text>
+          <WaterChangeCalculator
+            tankVolumeL={tank.volumeL}
+            initialCurrent={latestValue(tm.readings, "nitrate")}
+          />
+        </>
       )}
 
       {/* ---------------------------------------------------------------- */}
